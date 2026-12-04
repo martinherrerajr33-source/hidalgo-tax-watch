@@ -51647,9 +51647,9 @@
  },
  "court:563654": {
   "candidates": [],
-  "confidence": "medium",
+  "confidence": "low",
   "geo_id": "A1800-00-033-0006-05",
-  "method": "name",
+  "method": "rejected-by-tax-office",
   "n_candidates": 1,
   "person": "CABRALES MAURO",
   "tried": "2026-10-30"
