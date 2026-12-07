@@ -1,0 +1,74 @@
+name: Export Leads
+
+# On-demand: pull every lead the crawler added in a date window, tax-check each
+# one live, and commit output/export_<tag>_all.csv and _delinquent.csv.
+# Defaults = Dec 4-6 (Central). Re-run with the same tag to resume.
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Window start (UTC). 2026-12-04T06:00:00Z = Dec 4 midnight Central"
+        default: "2026-12-04T06:00:00Z"
+      until:
+        description: "Window end (UTC). 2026-12-07T06:00:00Z = end of Dec 6 Central"
+        default: "2026-12-07T06:00:00Z"
+      tag:
+        description: "Name for the output files"
+        default: "dec4-6"
+      workers:
+        description: "Parallel workers"
+        default: "8"
+      max_minutes:
+        description: "Minutes to spend checking (max ~330)"
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      SINCE: ${{ github.event.inputs.since }}
+      UNTIL: ${{ github.event.inputs.until }}
+      TAG: ${{ github.event.inputs.tag }}
+      WORKERS: ${{ github.event.inputs.workers }}
+      MAXMIN: ${{ github.event.inputs.max_minutes }}
+    steps:
+      - name: Checkout (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build and check export
+        run: python export_leads.py --since "$SINCE" --until "$UNTIL" --tag "$TAG" --workers "$WORKERS" --max-minutes "$MAXMIN"
+
+      - name: Commit export files
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f "output/export_${TAG}_all.csv" "output/export_${TAG}_delinquent.csv"
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Lead export ${TAG}"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 10
+            done
+          fi
