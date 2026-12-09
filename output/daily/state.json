@@ -1,0 +1,13 @@
+{
+ "last_sha": "9ec4462edb463389774df25dbdff2d8f327599af",
+ "pending": [],
+ "last_run": "2026-12-09T03:28:24.585700+00:00",
+ "last_file": "2026-12-08_dealmachine.csv",
+ "last_counts": {
+  "leads": 25930,
+  "delinquent": 2774,
+  "ready": 2403,
+  "needs_address": 371,
+  "carried_over": 0
+ }
+}
