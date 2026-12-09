@@ -1,0 +1,65 @@
+name: Daily DealMachine Export
+
+# Weekday mornings after the overnight crawl: newest delinquent leads ->
+# output/daily/<date>_dealmachine.csv (+ latest_dealmachine.csv).
+# 12:20 UTC = 6:20am CST. The DealMachine -> ReadyMode step picks the file up
+# ~7:30am so Juan's list is loaded well before 9am.
+# Monday's run covers everything added since Friday's.
+
+on:
+  schedule:
+    - cron: "20 12 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "Minutes allowed for live tax checks"
+        default: "240"
+  push:
+    branches: [main]
+    paths:
+      - daily_dealmachine.py
+      - .github/workflows/daily_dealmachine.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-dealmachine
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build DealMachine file
+        run: python daily_dealmachine.py --max-minutes "${{ github.event.inputs.max_minutes || '240' }}"
+
+      - name: Commit export
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f output/daily/
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Daily DealMachine export $(TZ=America/Chicago date +%F)"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 10
+            done
+          fi

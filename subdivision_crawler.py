@@ -52,6 +52,11 @@ TOKEN_MAX_AGE_SECONDS = 240
 GEO_IDS_CSV = os.path.join("input", "geo_ids.csv")
 PROGRESS_JSON = os.path.join("input", "subdivision_progress.json")
 CSV_HEADER = ["Geo ID", "Owner Name", "Property Address", "City"]
+# Tax status of every lead the crawler adds, so daily_dealmachine.py doesn't
+# have to re-check them.
+STATUS_CSV = os.path.join("input", "crawl_status.csv")
+STATUS_HEADER = ["Geo ID", "Status", "Total Due", "Prior Year Due", "Current Due", "Owner Name",
+                 "Property Address", "Checked At"]
 
 FLUSH_EVERY = 50          # properties between disk flushes
 MAX_CONSEC_ERRORS = 5     # abort the run if the tax site keeps erroring
@@ -147,6 +152,17 @@ def append_rows_to_csv(rows: list[list[str]]) -> None:
         w.writerows(rows)
 
 
+def append_status_rows(rows: list[list[str]]) -> None:
+    if not rows:
+        return
+    exists = os.path.exists(STATUS_CSV) and os.path.getsize(STATUS_CSV) > 0
+    with open(STATUS_CSV, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if not exists:
+            w.writerow(STATUS_HEADER)
+        w.writerows(rows)
+
+
 def derive_code_from_geo_id(geo_id: str) -> str | None:
     geo_id = geo_id.strip()
     return geo_id[:5] + "00" if len(geo_id) >= 5 else None
@@ -208,12 +224,15 @@ def main():
 
     checker = HidalgoTaxChecker()
     pending_rows: list[list[str]] = []
+    pending_status: list[list[str]] = []
     checked = added = codes_done_run = since_flush = consec_err = 0
     aborted = False
 
     def flush():
-        nonlocal pending_rows, since_flush
+        nonlocal pending_rows, pending_status, since_flush
         append_rows_to_csv(pending_rows)
+        append_status_rows(pending_status)
+        pending_status = []
         progress["processed_codes"] = sorted(done)
         save_progress(progress)
         pending_rows = []
@@ -260,6 +279,9 @@ def main():
             if rec.status.replace("_multi_match", "") in ("delinquent", "current_due"):
                 pending_rows.append([gid, prop.get("name") or "", prop.get("streetPrimary") or "",
                                      prop.get("city") or ""])
+                pending_status.append([gid, rec.status, f"{rec.total_amount_due:.2f}",
+                                       f"{rec.prior_year_amount_due:.2f}", f"{rec.current_amount_due:.2f}",
+                                       rec.owner_name or "", rec.property_site_address or "", rec.checked_at])
                 existing.add(gid)
                 added += 1
             if since_flush >= FLUSH_EVERY:
