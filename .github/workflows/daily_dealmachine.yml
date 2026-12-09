@@ -1,14 +1,17 @@
 name: Daily DealMachine Export
 
-# Weekday mornings after the overnight crawl: newest delinquent leads ->
-# output/daily/<date>_dealmachine.csv (+ latest_dealmachine.csv).
-# 12:20 UTC = 6:20am CST. The DealMachine -> ReadyMode step picks the file up
-# ~7:30am so Juan's list is loaded well before 9am.
-# Monday's run covers everything added since Friday's.
+# Runs right after every crawl finishes (GitHub's own clock runs scheduled jobs
+# hours late, so we don't rely on it). New delinquent leads are added to the
+# batch for the next dialing morning: output/daily/<date>_dealmachine.csv.
+# The DealMachine -> ReadyMode step picks that batch up ~7:30am CST.
+# A 4:30am CST schedule is kept only as a backup.
 
 on:
+  workflow_run:
+    workflows: ["Crawl County Subdivisions"]
+    types: [completed]
   schedule:
-    - cron: "20 12 * * 1-5"
+    - cron: "30 10 * * *"
   workflow_dispatch:
     inputs:
       max_minutes:
@@ -35,6 +38,7 @@ jobs:
       - name: Checkout (full history)
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python

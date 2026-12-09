@@ -13,10 +13,12 @@ Every morning (see .github/workflows/daily_dealmachine.yml):
   3. Keep delinquent only. Drop government / public owners (not callable).
   4. Fill in missing cities from neighbours in the same subdivision, then get
      zip codes from the free US Census batch geocoder.
-  5. Write, sorted by total owed (highest first):
+  5. Add them, sorted by total owed (highest first), to the batch for the next
+     dialing morning (leads found after 7:00am CST roll to the next weekday;
+     weekends roll to Monday). Several runs a day all land in the same batch:
         output/daily/<date>_dealmachine.csv        ready to import to DealMachine
         output/daily/<date>_needs_address.csv      no city/zip found - check by hand
-        output/daily/latest_dealmachine.csv        copy of today's file (fixed URL)
+        output/daily/latest_dealmachine.csv        copy of the newest batch (fixed URL)
 
 USAGE
     python daily_dealmachine.py [--since 2026-12-07T06:00:00Z] [--workers 8] [--max-minutes 240]
@@ -33,7 +35,7 @@ import subprocess
 import threading
 import time
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, time as dtime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -193,6 +195,29 @@ def owner_type(name: str) -> str:
     return "company" if ENTITY.search(n) else "person"
 
 
+CUTOFF = dtime(7, 0)   # leads found after 7:00am CST go into the next morning's file
+
+
+def batch_date(now: datetime) -> str:
+    """The weekday morning this run's leads are dialed: today before 7am, else the next weekday."""
+    d = now.date() if now.time() < CUTOFF else now.date() + timedelta(days=1)
+    while d.weekday() >= 5:            # Sat/Sun -> Monday
+        d += timedelta(days=1)
+    return d.isoformat()
+
+
+def merge_into(path: Path, rows: list[dict]) -> list[dict]:
+    """Add rows to an existing batch file (one row per Geo ID), most owed first."""
+    old = []
+    if path.exists():
+        with path.open(newline="", encoding="utf-8-sig") as f:
+            old = list(csv.DictReader(f))
+    seen = {r["Geo ID"] for r in old}
+    merged = old + [r for r in rows if r["Geo ID"] not in seen]
+    merged.sort(key=lambda r: -float(r["Total Due"] or 0))
+    return merged
+
+
 def write_csv(path: Path, rows: list[dict]) -> None:
     with path.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=HEADER, lineterminator="\r\n", extrasaction="ignore")
@@ -244,20 +269,24 @@ def main():
     def good(r):
         return r["Property Address"] and not STREET_ONLY.match(r["Property Address"]) and (r["City"] or r["Zip"])
 
-    rows.sort(key=lambda r: -float(r["Total Due"] or 0))
     ready = [r for r in rows if good(r)]
     needs = [r for r in rows if not good(r)]
 
-    today = datetime.now(CENTRAL).date().isoformat()
-    if rows:
-        write_csv(OUT_DIR / f"{today}_dealmachine.csv", ready)
-        write_csv(OUT_DIR / f"{today}_needs_address.csv", needs)
-        write_csv(OUT_DIR / "latest_dealmachine.csv", ready)
+    batch = batch_date(datetime.now(CENTRAL))
+    ready_path = OUT_DIR / f"{batch}_dealmachine.csv"
+    needs_path = OUT_DIR / f"{batch}_needs_address.csv"
+    ready_all = merge_into(ready_path, ready)
+    needs_all = merge_into(needs_path, needs)
+    if ready_all or needs_all:
+        write_csv(ready_path, ready_all)
+        write_csv(needs_path, needs_all)
+        write_csv(OUT_DIR / "latest_dealmachine.csv", ready_all)
 
     state = {"last_sha": head_sha, "pending": unchecked, "last_run": datetime.now(timezone.utc).isoformat(),
-             "last_file": f"{today}_dealmachine.csv" if rows else state.get("last_file"),
+             "last_file": ready_path.name,
              "last_counts": {"leads": len(leads), "delinquent": len(rows), "ready": len(ready),
-                             "needs_address": len(needs), "carried_over": len(unchecked)}}
+                             "needs_address": len(needs), "carried_over": len(unchecked),
+                             "batch_total": len(ready_all)}}
     STATE.write_text(json.dumps(state, indent=1))
     print(json.dumps(state["last_counts"]))
 
