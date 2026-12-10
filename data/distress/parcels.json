@@ -114334,7 +114334,7 @@
   "city": "",
   "geo_id": "C0100-01-000-0001-01",
   "legal": "C H & G LAND CO LOT 1 UNIT 1, E 20ACS",
-  "market_value": 599945.0,
+  "market_value": 558500.0,
   "owner": "PENA JESUS M",
   "pid": "128922",
   "prop_type": "R"
@@ -144044,7 +144044,7 @@
   "city": "EDINBURG",
   "geo_id": "C1825-02-000-0149-00",
   "legal": "CARMEN AVILA PH 2 LOT 149",
-  "market_value": 104177.0,
+  "market_value": 55733.0,
   "owner": "GARZA FRANCISCO",
   "pid": "1306420",
   "prop_type": "R"
@@ -484704,7 +484704,7 @@
   "city": "",
   "geo_id": "L1650-01-003-0021-00",
   "legal": "LA PALOMA UNIT NO. 1 LOT 21 BLK 3",
-  "market_value": 67362.0,
+  "market_value": 154481.0,
   "owner": "CANTU MARTHA",
   "pid": "212412",
   "prop_type": "R"
@@ -631344,7 +631344,7 @@
   "city": "",
   "geo_id": "M7030-95-000-0157-01",
   "legal": "MUNIZ LOT 157 - IMPROVEMENTS ONLY FOR 2023",
-  "market_value": 0.0,
+  "market_value": 47984.0,
   "owner": "GARZA GILBERTO S & ERNESTINA",
   "pid": "364392",
   "prop_type": "MH"
@@ -853694,7 +853694,7 @@
   "city": "",
   "geo_id": "S3011-00-000-0026-00",
   "legal": "SHARY VILLAS LOT 26",
-  "market_value": 426200.0,
+  "market_value": 351000.0,
   "owner": "GARZA ERICK",
   "pid": "672829",
   "prop_type": "R"
@@ -974669,6 +974669,16 @@
   "pid": "20873425",
   "prop_type": "MH"
  },
+ "T6650-97-00M-0012-03": {
+  "address": "1005 N STEWART RD",
+  "city": "MISSION",
+  "geo_id": "T6650-97-00M-0012-03",
+  "legal": "TRADEWINDS TRAILER PARK, SPACE # M12 14X41 CENTURY, LABEL # TEX0231278,SERIAL # C12264 / NEW ACCT 2027",
+  "market_value": 25015.0,
+  "owner": "MARTINEZ MARIA E",
+  "pid": "362481",
+  "prop_type": "MH"
+ },
  "T6650-97-00M-0031-03": {
   "address": "1005 N STEWART RD",
   "city": "MISSION",
@@ -1089644,7 +1089654,7 @@
   "city": "PALMVIEW",
   "geo_id": "W7400-00-014-0012-00",
   "legal": "WOOD LOTS 12 & 13 BLK 14",
-  "market_value": 323494.0,
+  "market_value": 330667.0,
   "owner": "ORTIZ JUAN JR & ARACELIA M",
   "pid": "330687",
   "prop_type": "R"
