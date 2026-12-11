@@ -17135,7 +17135,7 @@
   "geo_id": "A0800-00-000-1114-12",
   "legal": "ADAMS TRACT E126.23'-W681.6'-N690.15' FT 1114 2.00AC GR 1.94AC NET",
   "market_value": 247900.0,
-  "owner": "SALTO ANA ISABEL",
+  "owner": "SALTO ALBERTO",
   "pid": "458565",
   "prop_type": "R"
  },
@@ -36774,7 +36774,7 @@
   "city": "",
   "geo_id": "A1800-00-042-0008-01",
   "legal": "ALAMO LAND & SUGAR CO BLK 42 E 5 AC W 1/2 - W 1/2 OF LT 8",
-  "market_value": 485680.0,
+  "market_value": 231033.0,
   "owner": "REYES ISMAEL LOZANO & MARTHA SONIA GONZALEZ DE REYES",
   "pid": "112515",
   "prop_type": "R"
@@ -282525,7 +282525,7 @@
   "geo_id": "E5400-00-037-0001-02",
   "legal": "ELSA TOWNSITE BLK 37 LT E50' OF 1 & W50' OF 2",
   "market_value": 160000.0,
-  "owner": "RUIZ MARGARITA & ROGELIO SANCHEZ",
+  "owner": "SANCHEZ ROGELIO & VALERIA R ALVAREZ",
   "pid": "169452",
   "prop_type": "R"
  },
@@ -444544,7 +444544,7 @@
   "city": "",
   "geo_id": "K2400-00-000-0116-01",
   "legal": "KELLY PHARR TRACT 9.39AC BEING W1246.4'-S354.24' EXC E135'-S245'-LOT 116 9.39AC GR 8.49AC NET",
-  "market_value": 2770175.0,
+  "market_value": 1484678.0,
   "owner": "281 DISTRIBUTION CENTER LP",
   "pid": "202368",
   "prop_type": "R"
@@ -448124,7 +448124,7 @@
   "city": "",
   "geo_id": "K2400-00-000-0244-03",
   "legal": "KELLY PHARR TRACT N336.57'-W475' LOT 244 3.67AC GR 3.28AC NET",
-  "market_value": 471493.0,
+  "market_value": 424344.0,
   "owner": "MADKRIS LTD",
   "pid": "203048",
   "prop_type": "R"
@@ -636024,7 +636024,7 @@
   "city": "MCALLEN",
   "geo_id": "N1350-03-000-0028-00",
   "legal": "NEW MONTE CRISTO PH 3 LOT 28",
-  "market_value": 220438.0,
+  "market_value": 138487.0,
   "owner": "GONZALEZ ARMANDO",
   "pid": "653402",
   "prop_type": "R"
@@ -696604,7 +696604,7 @@
   "city": "PHARR",
   "geo_id": "P6400-00-003-0031-00",
   "legal": "PHARR ORIGINAL TOWNSITE LOTS 31-32 BLK 3",
-  "market_value": 82428.0,
+  "market_value": 70001.0,
   "owner": "ROBLES ROMEO R JR",
   "pid": "258939",
   "prop_type": "R"
@@ -703514,7 +703514,7 @@
   "city": "",
   "geo_id": "P6400-00-065-0004-00",
   "legal": "PHARR ORIGINAL TOWNSITE LOT 4, BLK 65",
-  "market_value": 90146.0,
+  "market_value": 56887.0,
   "owner": "GARZA NELLY",
   "pid": "259666",
   "prop_type": "R"
@@ -803724,7 +803724,7 @@
   "city": "SAN JUAN",
   "geo_id": "S1000-00-028-0013-00",
   "legal": "SAN JUAN ORIGINAL TOWNSITE LOT 13-15 & N 3.8' LOT 16 BLK 28",
-  "market_value": 516151.0,
+  "market_value": 300000.0,
   "owner": "CEPEDA JOSE G",
   "pid": "276139",
   "prop_type": "R"
@@ -804754,7 +804754,7 @@
   "city": "SAN JUAN",
   "geo_id": "S1000-00-043-0001-00",
   "legal": "SAN JUAN ORIGINAL TOWNSITE LOT 1 BLK 43",
-  "market_value": 49000.0,
+  "market_value": 45000.0,
   "owner": "CEPEDA JOSE MARIA",
   "pid": "276257",
   "prop_type": "R"
@@ -812625,7 +812625,7 @@
   "geo_id": "S1545-00-000-0004-00",
   "legal": "SANTA CRUZ PALMS LOT 4",
   "market_value": 218195.0,
-  "owner": "YADA CONSTRUCTION LLC",
+  "owner": "VALDEZ BRANDON CARLOS",
   "pid": "1565388",
   "prop_type": "R"
  },
@@ -812684,7 +812684,7 @@
   "city": "EDINBURG",
   "geo_id": "S1545-00-000-000A-00",
   "legal": "SANTA CRUZ PALMS COMMON LOT \"A\"",
-  "market_value": 193495.0,
+  "market_value": 5181.0,
   "owner": "SANTA CRUZ PALMS HOA INC",
   "pid": "1565384",
   "prop_type": "R"
@@ -1056925,7 +1056925,7 @@
   "geo_id": "W2300-00-053-0009-00",
   "legal": "WESLACO ORIGINAL TOWNSITE BLK 53 LT 9",
   "market_value": 173738.0,
-  "owner": "CORONADO DAVID JR",
+  "owner": "LAKEVIEW LOAN SERVICING LLC",
   "pid": "322092",
   "prop_type": "R"
  },
@@ -1063994,7 +1063994,7 @@
   "city": "",
   "geo_id": "W3800-00-000-1507-04",
   "legal": "WEST TRACT BLK FT 1507 .70 LOT 4",
-  "market_value": 205936.0,
+  "market_value": 170022.0,
   "owner": "ALANIS HUMBERTO ET AL",
   "pid": "324037",
   "prop_type": "R"

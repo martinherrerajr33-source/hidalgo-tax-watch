@@ -108,7 +108,7 @@
   "total_due": 56.62
  },
  "A0113-00-000-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -389,19 +389,19 @@
   "total_due": 442.34
  },
  "A1000-95-000-0172-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "602 2ND AVE #41 SPRINGVILLE, IA 52336",
   "owner_name": "BARNES WILLIAM & MARLENE BARNES",
-  "prior_year_due": 877.0,
-  "status": "delinquent",
-  "total_due": 1495.03
+  "prior_year_due": 0.0,
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "A1100-01-000-0028-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -451,7 +451,7 @@
   "total_due": 796.5
  },
  "A1460-00-000-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -573,7 +573,7 @@
   "total_due": 2083.41
  },
  "A1765-02-000-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -613,7 +613,7 @@
   "total_due": 205.92
  },
  "A1800-00-021-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -625,7 +625,7 @@
   "total_due": 0.0
  },
  "A1800-00-025-0003-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -663,7 +663,7 @@
   "total_due": 1895.15
  },
  "A1800-00-029-0005-24": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -763,7 +763,7 @@
   "total_due": 1765.45
  },
  "A1800-00-043-0002-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DEFERRAL\nHOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -839,7 +839,7 @@
   "total_due": 6888.95
  },
  "A1800-00-060-0001-02": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -875,7 +875,7 @@
   "total_due": 8031.4
  },
  "A1800-00-061-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -987,7 +987,7 @@
   "total_due": 11037.63
  },
  "A2100-00-079-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1171,7 +1171,7 @@
   "total_due": 14242.87
  },
  "A3481-00-000-0004-00": {
-  "checked": "2026-10-29",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1335,7 +1335,7 @@
   "total_due": 1144.78
  },
  "A4400-00-000-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -1487,7 +1487,7 @@
   "total_due": 1585.62
  },
  "A5708-00-000-0028-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1720,7 +1720,7 @@
   "total_due": 1826.94
  },
  "B0300-00-022-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -1744,7 +1744,7 @@
   "total_due": 5883.09
  },
  "B0300-00-026-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -1938,7 +1938,7 @@
   "total_due": 2839.75
  },
  "B1612-02-000-0043-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2000,7 +2000,7 @@
   "total_due": 0.0
  },
  "B1900-14-000-0030-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -2358,7 +2358,7 @@
   "total_due": 3697.05
  },
  "B3254-00-000-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2382,7 +2382,7 @@
   "total_due": 1355.75
  },
  "B3270-00-003-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2408,7 +2408,7 @@
   "total_due": 4106.49
  },
  "B3300-00-001-0004-05": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2422,7 +2422,7 @@
   "total_due": 2174.28
  },
  "B3333-01-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2652,7 +2652,7 @@
   "total_due": 2410.09
  },
  "B4080-00-000-0087-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2664,7 +2664,7 @@
   "total_due": 2110.05
  },
  "B4235-01-000-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2700,7 +2700,7 @@
   "total_due": 2678.56
  },
  "B4235-02-000-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2738,7 +2738,7 @@
   "total_due": 16148.35
  },
  "B4350-00-012-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2750,7 +2750,7 @@
   "total_due": 3411.17
  },
  "B4443-03-000-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2952,7 +2952,7 @@
   "total_due": 17237.21
  },
  "B5025-00-000-0051-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3132,7 +3132,7 @@
   "total_due": 24677.49
  },
  "B5400-00-002-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3244,7 +3244,7 @@
   "total_due": 17094.74
  },
  "C0300-00-189-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3268,7 +3268,7 @@
   "total_due": 724.45
  },
  "C0300-00-191-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3306,7 +3306,7 @@
   "total_due": 3946.38
  },
  "C0348-00-000-0072-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3354,7 +3354,7 @@
   "total_due": 2331.76
  },
  "C0635-00-000-0063-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3534,7 +3534,7 @@
   "total_due": 2190.03
  },
  "C0830-00-000-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3544,8 +3544,8 @@
   "owner_mailing": "209 CAMPO VERDE CIR SAN JUAN, TX 78589-2696",
   "owner_name": "TREVINO ROEL B & BELINDA S",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 9488.49
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "C0850-00-530-0025-00": {
   "checked": "2026-12-04",
@@ -3602,7 +3602,7 @@
   "total_due": 21240.13
  },
  "C1180-02-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3614,7 +3614,7 @@
   "total_due": 2168.04
  },
  "C1260-01-000-0026-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3674,7 +3674,7 @@
   "total_due": 0.0
  },
  "C1400-00-032-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -3724,7 +3724,7 @@
   "total_due": 602.07
  },
  "C1400-00-064-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3864,7 +3864,7 @@
   "total_due": 1264.72
  },
  "C1614-00-000-0053-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4016,7 +4016,7 @@
   "total_due": 836.03
  },
  "C1850-00-005-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4234,7 +4234,7 @@
   "total_due": 4386.31
  },
  "C2666-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4416,7 +4416,7 @@
   "total_due": 8536.97
  },
  "C4050-00-011-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4506,7 +4506,7 @@
   "total_due": 41872.42
  },
  "C4440-03-018-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4604,7 +4604,7 @@
   "total_due": 702.43
  },
  "C4700-00-022-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4720,7 +4720,7 @@
   "total_due": 13847.23
  },
  "C5830-00-000-0054-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -4748,7 +4748,7 @@
   "total_due": 3032.89
  },
  "C6000-04-001-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4838,7 +4838,7 @@
   "total_due": 458.58
  },
  "C6400-00-000-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4912,7 +4912,7 @@
   "total_due": 1149.63
  },
  "C6760-00-000-0089-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4924,7 +4924,7 @@
   "total_due": 351.7
  },
  "C6760-00-000-0305-00": {
-  "checked": "2026-10-30",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4936,7 +4936,7 @@
   "total_due": 268.52
  },
  "C6800-02-000-0019-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5004,7 +5004,7 @@
   "total_due": 56123.77
  },
  "C7000-00-006-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5016,7 +5016,7 @@
   "total_due": 185.44
  },
  "C7000-00-006-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5122,7 +5122,7 @@
   "total_due": 2975.73
  },
  "C7130-01-000-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5248,7 +5248,7 @@
   "total_due": 3835.35
  },
  "C7400-00-003-0026-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5260,7 +5260,7 @@
   "total_due": 1785.15
  },
  "C7500-00-001-0026-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5401,7 +5401,7 @@
   "total_due": 26670.75
  },
  "C8152-00-000-0077-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5463,7 +5463,7 @@
   "total_due": 994.21
  },
  "C8850-00-024-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\n100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5501,7 +5501,7 @@
   "total_due": 23597.16
  },
  "C9032-92-000-0049-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5641,7 +5641,7 @@
   "total_due": 298.61
  },
  "C9450-00-000-0032-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5681,16 +5681,16 @@
   "total_due": 14002.71
  },
  "C9538-02-000-0137-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "PO BOX 592 EDINBURG, TX 78540-0592",
   "owner_name": "MARIN LESLEY ANDREA",
-  "prior_year_due": 1591.65,
+  "prior_year_due": 1191.68,
   "status": "delinquent",
-  "total_due": 2914.96
+  "total_due": 2514.99
  },
  "C9538-02-000-0193-00": {
   "checked": "2026-12-10",
@@ -5719,7 +5719,7 @@
   "total_due": 4476.1
  },
  "C9600-01-002-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5731,7 +5731,7 @@
   "total_due": 2061.89
  },
  "C9600-02-004-0037-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5767,7 +5767,7 @@
   "total_due": 130012.16
  },
  "C9800-00-002-0005-65": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5833,7 +5833,7 @@
   "total_due": 3502.18
  },
  "D0600-06-000-0049-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6063,7 +6063,7 @@
   "total_due": 18427.63
  },
  "D2949-03-000-0313-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6203,7 +6203,7 @@
   "total_due": 11086.12
  },
  "D4100-00-000-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6294,16 +6294,16 @@
   "total_due": 1616.81
  },
  "D5370-00-000-0034-00": {
-  "checked": "2026-10-16",
-  "exemptions": "None",
+  "checked": "2026-12-11",
+  "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "1004 S BORDER AVE WESLACO, TX 78596-7424",
   "owner_name": "CASTRO HERIBERTO BURNIAS & ENNA VELA CAS",
-  "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 30.19
+  "prior_year_due": 30.19,
+  "status": "delinquent",
+  "total_due": 7143.06
  },
  "D6000-01-000-0103-00": {
   "checked": "2026-12-05",
@@ -6330,7 +6330,7 @@
   "total_due": 3563.53
  },
  "D6000-03-000-0032-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6458,7 +6458,7 @@
   "total_due": 3381.93
  },
  "D6755-01-003-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6536,7 +6536,7 @@
   "total_due": 1471.03
  },
  "D7800-00-002-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6600,7 +6600,7 @@
   "total_due": 5283.3
  },
  "E0157-00-000-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6667,7 +6667,7 @@
   "total_due": 9991.54
  },
  "E1200-00-000-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6719,7 +6719,7 @@
   "total_due": 1629.5
  },
  "E1700-02-000-0123-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6795,7 +6795,7 @@
   "total_due": 5810.66
  },
  "E2600-00-00B-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -6903,7 +6903,7 @@
   "total_due": 10049.14
  },
  "E3100-00-027-0008-00": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7079,7 +7079,7 @@
   "total_due": 15633.27
  },
  "E3300-00-168-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7181,7 +7181,7 @@
   "total_due": 19375.85
  },
  "E3300-00-289-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7390,7 +7390,7 @@
   "total_due": 1135.62
  },
  "E3345-95-000-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7430,7 +7430,7 @@
   "total_due": 6908.7
  },
  "E4050-02-016-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7478,7 +7478,7 @@
   "total_due": 997.76
  },
  "E4254-00-000-0134-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7514,7 +7514,7 @@
   "total_due": 1027.24
  },
  "E4257-00-000-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7642,7 +7642,7 @@
   "total_due": 2413.72
  },
  "E4560-00-000-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7704,7 +7704,7 @@
   "total_due": 1113.09
  },
  "E4645-00-000-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7728,7 +7728,7 @@
   "total_due": 4798.2
  },
  "E4825-01-000-0065-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7740,16 +7740,16 @@
   "total_due": 784.45
  },
  "E4826-01-000-0089-00": {
-  "checked": "2026-12-04",
-  "exemptions": "HOMESTEAD",
+  "checked": "2026-12-11",
+  "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
-  "owner_mailing": "4002 SANTA OLIVIA MISSION, TX 78572-8617",
-  "owner_name": "CSANYI ZOLTAN F",
+  "owner_mailing": "4002 SANTA OLIVIA ST MISSION, TX 78572-8617",
+  "owner_name": "MILLAN WILLIAM",
   "prior_year_due": 0.0,
   "status": "current_due",
-  "total_due": 6510.18
+  "total_due": 7566.16
  },
  "E4940-02-000-0012-00": {
   "checked": "2026-12-10",
@@ -7942,7 +7942,7 @@
   "total_due": 41841.35
  },
  "E5600-00-002-0013-05": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8028,7 +8028,7 @@
   "total_due": 2750.13
  },
  "E6450-00-000-0077-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8052,7 +8052,7 @@
   "total_due": 6838.7
  },
  "E6600-00-005-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8066,7 +8066,7 @@
   "total_due": 2776.27
  },
  "E6600-00-005-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8164,7 +8164,7 @@
   "total_due": 9075.45
  },
  "E7200-00-004-0005-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -8216,7 +8216,7 @@
   "total_due": 676.67
  },
  "E7240-00-000-0034-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "VETERAN",
   "found": true,
   "homestead": false,
@@ -8314,7 +8314,7 @@
   "total_due": 1443.6
  },
  "E8000-00-112-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8362,7 +8362,7 @@
   "total_due": 1812.26
  },
  "E8000-00-116-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8488,7 +8488,7 @@
   "total_due": 9298.07
  },
  "E8250-03-000-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8778,7 +8778,7 @@
   "total_due": 44220.01
  },
  "F1800-00-006-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8814,7 +8814,7 @@
   "total_due": 155.78
  },
  "F2100-00-012-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8892,7 +8892,7 @@
   "total_due": 0.0
  },
  "F3450-00-150-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8904,7 +8904,7 @@
   "total_due": 0.0
  },
  "F3450-00-155-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8942,7 +8942,7 @@
   "total_due": 0.0
  },
  "F3450-00-160-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8994,7 +8994,7 @@
   "total_due": 6080.4
  },
  "F4050-00-010-0000-30": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9070,7 +9070,7 @@
   "total_due": 90371.6
  },
  "F5250-00-001-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9082,7 +9082,7 @@
   "total_due": 0.0
  },
  "F5270-00-000-0020-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9094,7 +9094,7 @@
   "total_due": 4292.24
  },
  "F5270-00-000-0064-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9130,7 +9130,7 @@
   "total_due": 971.39
  },
  "F6021-95-000-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9156,7 +9156,7 @@
   "total_due": 5376.43
  },
  "F6750-08-000-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9244,7 +9244,7 @@
   "total_due": 18802.15
  },
  "F7200-00-101-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9256,7 +9256,7 @@
   "total_due": 2429.93
  },
  "F7200-00-102-0019-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9322,7 +9322,7 @@
   "total_due": 3919.72
  },
  "F7665-02-000-0049-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9434,7 +9434,7 @@
   "total_due": 1582.82
  },
  "G0800-00-019-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9458,7 +9458,7 @@
   "total_due": 66455.09
  },
  "G0900-02-007-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9575,7 +9575,7 @@
   "total_due": 0.0
  },
  "G1210-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9743,7 +9743,7 @@
   "total_due": 11064.67
  },
  "G4100-00-006-0026-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9855,7 +9855,7 @@
   "total_due": 5441.44
  },
  "G5046-00-000-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9903,7 +9903,7 @@
   "total_due": 3691.59
  },
  "G5200-03-000-0036-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9995,7 +9995,7 @@
   "total_due": 8085.2
  },
  "G5975-02-000-0146-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10110,7 +10110,7 @@
   "total_due": 0.0
  },
  "G7565-00-000-0198-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10122,7 +10122,7 @@
   "total_due": 0.0
  },
  "G7565-00-000-0287-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10134,7 +10134,7 @@
   "total_due": 1077.65
  },
  "G7850-00-000-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10198,7 +10198,7 @@
   "total_due": 0.0
  },
  "G8050-00-000-0161-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -10234,7 +10234,7 @@
   "total_due": 4319.19
  },
  "G8555-00-000-0055-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10378,7 +10378,7 @@
   "total_due": 8203.52
  },
  "G9700-00-003-0005-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10438,7 +10438,7 @@
   "total_due": 5428.52
  },
  "H0360-02-000-0037-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10566,7 +10566,7 @@
   "total_due": 16428.45
  },
  "H0520-00-000-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10590,7 +10590,7 @@
   "total_due": 1298.11
  },
  "H0800-00-200-0000-10": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10602,7 +10602,7 @@
   "total_due": 887.15
  },
  "H0800-00-224-0000-16": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10724,7 +10724,7 @@
   "total_due": 455.89
  },
  "H1200-00-054-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -10935,7 +10935,7 @@
   "total_due": 0.0
  },
  "H2050-02-000-0051-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10947,7 +10947,7 @@
   "total_due": 6203.35
  },
  "H2400-00-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11011,7 +11011,7 @@
   "total_due": 4772.05
  },
  "H2650-00-001-0045-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11139,7 +11139,7 @@
   "total_due": 6598.62
  },
  "H2661-00-000-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11237,7 +11237,7 @@
   "total_due": 1704.71
  },
  "H2900-00-000-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11275,7 +11275,7 @@
   "total_due": 6762.46
  },
  "H3053-00-000-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11287,7 +11287,7 @@
   "total_due": 0.0
  },
  "H3055-00-007-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11337,7 +11337,7 @@
   "total_due": 5018.29
  },
  "H3450-00-000-0027-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11399,7 +11399,7 @@
   "total_due": 0.0
  },
  "H3475-00-176-0000-08": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11527,7 +11527,7 @@
   "total_due": 10875.41
  },
  "H4195-00-000-0027-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11539,7 +11539,7 @@
   "total_due": 931.11
  },
  "H4220-00-000-0008-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11547,8 +11547,8 @@
   "owner_mailing": "811 1/2 NEVADA ST MERCEDES, TX 78570-3243",
   "owner_name": "BANDA FRANK",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 1971.38
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "H4400-00-000-0089-00": {
   "checked": "2026-12-10",
@@ -11841,7 +11841,7 @@
   "total_due": 5905.69
  },
  "I4046-00-000-0024-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11891,7 +11891,7 @@
   "total_due": 0.0
  },
  "I7050-02-000-0053-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11971,7 +11971,7 @@
   "total_due": 1131.75
  },
  "J1835-03-000-0053-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11983,7 +11983,7 @@
   "total_due": 2847.76
  },
  "J2001-00-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -11995,7 +11995,7 @@
   "total_due": 0.0
  },
  "J2160-01-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12059,7 +12059,7 @@
   "total_due": 0.0
  },
  "J2800-00-000-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12453,7 +12453,7 @@
   "total_due": 4587.19
  },
  "K2400-00-000-0237-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12525,7 +12525,7 @@
   "total_due": 4268.35
  },
  "K2400-00-000-0340-21": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12911,7 +12911,7 @@
   "total_due": 1583.99
  },
  "L0750-02-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12937,7 +12937,7 @@
   "total_due": 16172.73
  },
  "L0800-00-017-0003-04": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -13031,7 +13031,7 @@
   "total_due": 852.71
  },
  "L0930-00-001-0004-00": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13266,7 +13266,7 @@
   "total_due": 2422.83
  },
  "L1150-00-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -13280,7 +13280,7 @@
   "total_due": 898.2
  },
  "L1150-00-000-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13372,7 +13372,7 @@
   "total_due": 0.0
  },
  "L1351-00-003-000E-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13494,7 +13494,7 @@
   "total_due": 3278.42
  },
  "L1770-01-000-0098-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13688,7 +13688,7 @@
   "total_due": 11978.66
  },
  "L2208-02-000-0028-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -13852,7 +13852,7 @@
   "total_due": 390.34
  },
  "L2700-02-001-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13876,7 +13876,7 @@
   "total_due": 0.0
  },
  "L2800-00-002-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13926,7 +13926,7 @@
   "total_due": 5626.37
  },
  "L2847-00-000-0073-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -13986,7 +13986,7 @@
   "total_due": 1569.94
  },
  "L2950-00-004-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14106,7 +14106,7 @@
   "total_due": 4048.18
  },
  "L3151-00-000-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14166,7 +14166,7 @@
   "total_due": 1802.79
  },
  "L3164-07-000-0033-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14274,7 +14274,7 @@
   "total_due": 1138.78
  },
  "L3180-03-000-0268-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14358,7 +14358,7 @@
   "total_due": 1139.05
  },
  "L3183-00-000-0037-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14424,7 +14424,7 @@
   "total_due": 1290.36
  },
  "L3195-02-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14436,7 +14436,7 @@
   "total_due": 0.0
  },
  "L3198-00-001-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14448,7 +14448,7 @@
   "total_due": 1401.63
  },
  "L3200-00-003-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14460,7 +14460,7 @@
   "total_due": 5160.13
  },
  "L3200-00-005-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14634,7 +14634,7 @@
   "total_due": 5779.1
  },
  "L3355-00-000-0087-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14646,7 +14646,7 @@
   "total_due": 4839.7
  },
  "L3365-00-000-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14698,7 +14698,7 @@
   "total_due": 10500.65
  },
  "L3387-00-000-0038-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14736,7 +14736,7 @@
   "total_due": 7171.88
  },
  "L3397-2A-000-0145-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15064,7 +15064,7 @@
   "total_due": 0.0
  },
  "L5140-02-000-0082-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15154,7 +15154,7 @@
   "total_due": 10637.89
  },
  "L5260-01-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15271,7 +15271,7 @@
   "total_due": 58490.03
  },
  "L5620-00-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15502,7 +15502,7 @@
   "total_due": 290.83
  },
  "L6050-00-000-0322-22": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15554,7 +15554,7 @@
   "total_due": 9335.79
  },
  "L6115-00-000-0058-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15640,7 +15640,7 @@
   "total_due": 1797.84
  },
  "L6150-00-000-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15652,7 +15652,7 @@
   "total_due": 9730.47
  },
  "L6155-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15704,7 +15704,7 @@
   "total_due": 1752.95
  },
  "L6225-5A-000-0068-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15816,7 +15816,7 @@
   "total_due": 1147.48
  },
  "L6278-00-000-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15988,7 +15988,7 @@
   "total_due": 1380.63
  },
  "L6453-00-000-0080-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16012,7 +16012,7 @@
   "total_due": 6439.69
  },
  "L6700-00-002-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -16166,7 +16166,7 @@
   "total_due": 35037.28
  },
  "M0150-00-046-0010-05": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -16302,7 +16302,7 @@
   "total_due": 224.53
  },
  "M0590-05-000-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "PRORATED",
   "found": true,
   "homestead": false,
@@ -16506,7 +16506,7 @@
   "total_due": 1545.36
  },
  "M1905-00-000-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16585,7 +16585,7 @@
   "total_due": 17483.02
  },
  "M2225-00-00A-0108-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16653,7 +16653,7 @@
   "total_due": 7972.89
  },
  "M2600-02-000-0034-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16691,7 +16691,7 @@
   "total_due": 47792.09
  },
  "M2800-00-003-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -16755,7 +16755,7 @@
   "total_due": 731.78
  },
  "M3175-1B-010-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16767,7 +16767,7 @@
   "total_due": 1629.68
  },
  "M3175-1B-010-0032-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16883,7 +16883,7 @@
   "total_due": 0.0
  },
  "M3225-00-000-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16961,7 +16961,7 @@
   "total_due": 5686.41
  },
  "M3531-00-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16973,7 +16973,7 @@
   "total_due": 197154.9
  },
  "M3550-00-028-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17085,7 +17085,7 @@
   "total_due": 7109.66
  },
  "M3550-00-104-0019-10": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17111,7 +17111,7 @@
   "total_due": 23631.64
  },
  "M3550-00-134-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17149,7 +17149,7 @@
   "total_due": 0.0
  },
  "M3550-00-146-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17237,7 +17237,7 @@
   "total_due": 15403.11
  },
  "M3576-01-000-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -17275,7 +17275,7 @@
   "total_due": 8901.22
  },
  "M3576-01-000-0042-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17323,7 +17323,7 @@
   "total_due": 2055.76
  },
  "M3730-00-000-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -17389,7 +17389,7 @@
   "total_due": 16703.27
  },
  "M3920-00-002-0039-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17518,7 +17518,7 @@
   "total_due": 2443.33
  },
  "M4658-00-000-0020-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17594,7 +17594,7 @@
   "total_due": 7850.07
  },
  "M4735-00-002-0036-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17606,7 +17606,7 @@
   "total_due": 6251.27
  },
  "M4750-00-002-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17680,7 +17680,7 @@
   "total_due": 4885.05
  },
  "M4900-00-000-0009-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17718,7 +17718,7 @@
   "total_due": 4607.76
  },
  "M4900-00-000-0086-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -17864,7 +17864,7 @@
   "total_due": 2931.22
  },
  "M5200-00-193-0009-00": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17873,7 +17873,7 @@
   "owner_name": "OCHOA JANIE M",
   "prior_year_due": 0.0,
   "status": "current_due",
-  "total_due": 4514.05
+  "total_due": 2514.0
  },
  "M5200-00-203-0006-00": {
   "checked": "2026-12-09",
@@ -17990,7 +17990,7 @@
   "total_due": 17541.32
  },
  "M5650-00-002-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -18002,7 +18002,7 @@
   "total_due": 285.23
  },
  "M5679-01-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -18038,7 +18038,7 @@
   "total_due": 28922.03
  },
  "M5679-01-000-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -18050,7 +18050,7 @@
   "total_due": 20432.0
  },
  "M5679-01-000-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18164,7 +18164,7 @@
   "total_due": 14180.95
  },
  "M5942-02-000-0151-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18172,8 +18172,8 @@
   "owner_mailing": "1005 BOSTON EDINBURG, TX 78541-7619",
   "owner_name": "MOYA DORINA & JAIME J",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 2012.6
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "M5943-00-000-0014-00": {
   "checked": "2026-12-10",
@@ -18238,7 +18238,7 @@
   "total_due": 3416.4
  },
  "M5948-00-000-0028-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18402,7 +18402,7 @@
   "total_due": 2520.69
  },
  "M6462-00-00A-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18438,7 +18438,7 @@
   "total_due": 1143.06
  },
  "M7003-01-000-0069-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18474,7 +18474,7 @@
   "total_due": 0.0
  },
  "M7030-00-000-0039-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -18552,7 +18552,7 @@
   "total_due": 668.93
  },
  "N0270-92-000-0040-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18732,7 +18732,7 @@
   "total_due": 6454.33
  },
  "N1350-03-000-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18744,7 +18744,7 @@
   "total_due": 896.7
  },
  "N1500-00-000-0035-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18752,8 +18752,8 @@
   "owner_mailing": "3010 NEW YORK DR EDINBURG, TX 78542-0971",
   "owner_name": "MONTOYA RAFAEL V & JOSE LUIS AYALA OYERV",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 541.05
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "N1600-00-001-0007-34": {
   "checked": "2026-12-10",
@@ -18770,7 +18770,7 @@
   "total_due": 9156.83
  },
  "N2960-00-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18848,7 +18848,7 @@
   "total_due": 12173.54
  },
  "N3400-00-000-2120-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18965,7 +18965,7 @@
   "total_due": 6912.94
  },
  "N4600-00-000-0029-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19145,7 +19145,7 @@
   "total_due": 3938.85
  },
  "N5020-00-000-0022-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19169,7 +19169,7 @@
   "total_due": 364.87
  },
  "N5400-00-018-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19181,7 +19181,7 @@
   "total_due": 3709.78
  },
  "N6400-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19193,7 +19193,7 @@
   "total_due": 1920.89
  },
  "N6600-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19293,7 +19293,7 @@
   "total_due": 1197.17
  },
  "N7330-00-000-0037-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19331,7 +19331,7 @@
   "total_due": 730.35
  },
  "N7800-00-000-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19355,7 +19355,7 @@
   "total_due": 3909.92
  },
  "N8000-02-003-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19393,7 +19393,7 @@
   "total_due": 525.14
  },
  "N8400-00-001-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19429,7 +19429,7 @@
   "total_due": 0.0
  },
  "N8400-00-007-0021-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -19443,7 +19443,7 @@
   "total_due": 16773.79
  },
  "N8540-00-001-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19483,7 +19483,7 @@
   "total_due": 1336.98
  },
  "N8613-02-000-0065-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19999,7 +19999,7 @@
   "total_due": 1215.59
  },
  "P0070-00-000-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20141,7 +20141,7 @@
   "total_due": 7376.32
  },
  "P1000-02-000-0208-03": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20153,7 +20153,7 @@
   "total_due": 1167.99
  },
  "P1000-02-000-0227-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20410,7 +20410,7 @@
   "total_due": 5960.09
  },
  "P3000-03-000-000A-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -20422,7 +20422,7 @@
   "total_due": 1816.37
  },
  "P3111-00-000-0022-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20474,7 +20474,7 @@
   "total_due": 8962.93
  },
  "P3112-03-000-0211-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -20486,7 +20486,7 @@
   "total_due": 1493.15
  },
  "P3112-03-000-0220-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20526,7 +20526,7 @@
   "total_due": 0.0
  },
  "P3650-01-000-0053-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20538,7 +20538,7 @@
   "total_due": 1876.18
  },
  "P3650-02-000-0007-00": {
-  "checked": "2026-10-30",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20704,7 +20704,7 @@
   "total_due": 1590.38
  },
  "P5000-04-000-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20756,7 +20756,7 @@
   "total_due": 44512.52
  },
  "P5260-00-000-0036-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20971,7 +20971,7 @@
   "total_due": 5334.88
  },
  "P6400-00-008-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21009,7 +21009,7 @@
   "total_due": 21718.63
  },
  "P6400-00-016-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -21021,7 +21021,7 @@
   "total_due": 8197.25
  },
  "P6400-00-018-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21045,7 +21045,7 @@
   "total_due": 3379.84
  },
  "P6400-00-019-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -21085,7 +21085,7 @@
   "total_due": 17560.37
  },
  "P6400-00-064-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21185,7 +21185,7 @@
   "total_due": 1029.47
  },
  "P6960-00-000-0151-00": {
-  "checked": "2026-10-30",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21237,7 +21237,7 @@
   "total_due": 4269.72
  },
  "P7170-01-011-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21249,7 +21249,7 @@
   "total_due": 4104.28
  },
  "P7170-01-015-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21273,7 +21273,7 @@
   "total_due": 2867.01
  },
  "P7170-02-010-0034-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21285,7 +21285,7 @@
   "total_due": 4492.86
  },
  "P7170-02-011-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21297,7 +21297,7 @@
   "total_due": 1210.09
  },
  "P7170-02-011-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21309,7 +21309,7 @@
   "total_due": 3173.28
  },
  "P7170-02-011-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21357,7 +21357,7 @@
   "total_due": 5137.01
  },
  "P7170-06-001-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21369,7 +21369,7 @@
   "total_due": 0.0
  },
  "P7170-06-014-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21377,8 +21377,8 @@
   "owner_mailing": "305 ASHLEY DR PHARR, TX 78577-6940",
   "owner_name": "GARZA LUIS & ANA MARIA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 2666.21
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "P7170-06-014-0009-00": {
   "checked": "2026-12-04",
@@ -21393,7 +21393,7 @@
   "total_due": 2435.24
  },
  "P7170-06-023-0004-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21405,7 +21405,7 @@
   "total_due": 2320.25
  },
  "P7170-07-016-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21431,7 +21431,7 @@
   "total_due": 13436.86
  },
  "P7170-13-035-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21507,7 +21507,7 @@
   "total_due": 5313.13
  },
  "P7170-14-027-0024-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21519,7 +21519,7 @@
   "total_due": 2410.14
  },
  "P7170-14-027-0037-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21531,7 +21531,7 @@
   "total_due": 3701.55
  },
  "P7170-14-027-0045-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21685,7 +21685,7 @@
   "total_due": 9840.25
  },
  "P8110-00-000-0036-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21797,16 +21797,16 @@
   "total_due": 10430.11
  },
  "P8500-00-000-0211-06": {
-  "checked": "2026-12-04",
-  "exemptions": "None",
+  "checked": "2026-12-11",
+  "exemptions": "HOMESTEAD",
   "found": true,
-  "homestead": false,
+  "homestead": true,
   "lawsuits": [],
-  "owner_mailing": "501 N BRIDGE ST STE 660 HIDALGO, TX 78557-2530",
+  "owner_mailing": "7724 N BENTSEN RD MCALLEN, TX 78504",
   "owner_name": "ZAMORANO EDGAR",
   "prior_year_due": 0.0,
   "status": "current_due",
-  "total_due": 12354.92
+  "total_due": 11047.38
  },
  "P8500-00-000-0214-01": {
   "checked": "2026-12-09",
@@ -21845,7 +21845,7 @@
   "total_due": 804.03
  },
  "P8500-00-000-0235-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -21881,7 +21881,7 @@
   "total_due": 2370.12
  },
  "P8555-00-000-0049-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21893,7 +21893,7 @@
   "total_due": 635.69
  },
  "P8600-00-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22009,7 +22009,7 @@
   "total_due": 1454.52
  },
  "P9277-09-000-0800-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -22085,7 +22085,7 @@
   "total_due": 1035.02
  },
  "P9288-00-000-0119-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -22273,7 +22273,7 @@
   "total_due": 11017.0
  },
  "Q3000-00-001-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22311,7 +22311,7 @@
   "total_due": 1046.95
  },
  "Q3000-00-004-0006-00": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22361,7 +22361,7 @@
   "total_due": 4783.98
  },
  "Q4010-02-003-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22373,7 +22373,7 @@
   "total_due": 711.22
  },
  "Q7010-02-000-0093-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22477,7 +22477,7 @@
   "total_due": 3407.53
  },
  "R0550-01-000-0019-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22527,7 +22527,7 @@
   "total_due": 15562.01
  },
  "R0800-01-000-0050-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22553,7 +22553,7 @@
   "total_due": 11126.16
  },
  "R0940-01-000-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22565,7 +22565,7 @@
   "total_due": 3880.53
  },
  "R0945-03-000-0100-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22603,7 +22603,7 @@
   "total_due": 7097.59
  },
  "R1000-00-000-0017-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22665,7 +22665,7 @@
   "total_due": 1386.0
  },
  "R1150-00-000-0045-00": {
-  "checked": "2026-10-16",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22674,9 +22674,9 @@
   ],
   "owner_mailing": "1904 N TERRY RD EDINBURG, TX 78542-7177",
   "owner_name": "MONCIVAIS ELEAZAR & EMMA",
-  "prior_year_due": 6233.55,
+  "prior_year_due": 8053.22,
   "status": "delinquent",
-  "total_due": 7951.16
+  "total_due": 9325.07
  },
  "R1150-95-000-0012-01": {
   "checked": "2026-12-07",
@@ -22691,7 +22691,7 @@
   "total_due": 294.63
  },
  "R1155-00-000-0035-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22743,7 +22743,7 @@
   "total_due": 9425.66
  },
  "R1400-00-000-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22767,7 +22767,7 @@
   "total_due": 0.0
  },
  "R1420-01-003-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22791,7 +22791,7 @@
   "total_due": 4223.19
  },
  "R1420-02-000-0038-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22803,7 +22803,7 @@
   "total_due": 8708.83
  },
  "R1420-03-000-0039-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22815,7 +22815,7 @@
   "total_due": 1105.34
  },
  "R1420-03-000-0041-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22827,7 +22827,7 @@
   "total_due": 2591.63
  },
  "R1650-00-000-2005-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22863,7 +22863,7 @@
   "total_due": 1713.33
  },
  "R1755-04-000-0043-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -22887,7 +22887,7 @@
   "total_due": 676.58
  },
  "R1900-00-163-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -22899,7 +22899,7 @@
   "total_due": 2344.46
  },
  "R1950-02-000-0014-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23133,7 +23133,7 @@
   "total_due": 8262.47
  },
  "R3114-04-000-0236-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23157,7 +23157,7 @@
   "total_due": 0.0
  },
  "R3200-03-142-0016-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23371,7 +23371,7 @@
   "total_due": 285.84
  },
  "R4180-00-000-0043-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23485,7 +23485,7 @@
   "total_due": 20628.84
  },
  "R4405-00-000-0013-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23497,7 +23497,7 @@
   "total_due": 0.0
  },
  "R4530-00-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23523,7 +23523,7 @@
   "total_due": 11502.05
  },
  "R4570-03-000-0047-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23791,7 +23791,7 @@
   "total_due": 1160.14
  },
  "S0225-00-000-0027-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23815,7 +23815,7 @@
   "total_due": 1823.18
  },
  "S0353-01-000-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23931,7 +23931,7 @@
   "total_due": 2115.0
  },
  "S0610-01-000-0087-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23957,7 +23957,7 @@
   "total_due": 1686.16
  },
  "S0610-01-000-0133-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -24043,7 +24043,7 @@
   "total_due": 3894.87
  },
  "S1000-00-001-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24131,7 +24131,7 @@
   "total_due": 1282.13
  },
  "S1100-00-009-0017-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -24291,16 +24291,16 @@
   "total_due": 628.29
  },
  "S1440-00-000-0065-00": {
-  "checked": "2026-12-04",
-  "exemptions": "None",
+  "checked": "2026-12-11",
+  "exemptions": "",
   "found": true,
   "homestead": false,
   "lawsuits": [],
-  "owner_mailing": "PO BOX 291191 SAN ANTONIO, TX 78229-1791",
-  "owner_name": "OLIVO REYES & ENEDINA",
-  "prior_year_due": 5139.87,
-  "status": "delinquent",
-  "total_due": 6662.82
+  "owner_mailing": "",
+  "owner_name": "",
+  "prior_year_due": 0.0,
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S1445-00-000-0003-00": {
   "checked": "2026-12-04",
@@ -24549,7 +24549,7 @@
   "total_due": 3841.59
  },
  "S1753-04-00B-0175-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24603,7 +24603,7 @@
   "total_due": 79899.44
  },
  "S2150-00-003-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24655,7 +24655,7 @@
   "total_due": 13574.62
  },
  "S2200-00-03C-0002-06": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24663,8 +24663,8 @@
   "owner_mailing": "1618 E GASTEL MISSION, TX 78572",
   "owner_name": "CHAPA ALBERTO X & ET AL",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 14.99
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S2240-00-000-0002-00": {
   "checked": "2026-10-16",
@@ -24731,7 +24731,7 @@
   "total_due": 2915.35
  },
  "S2440-00-000-0057-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24743,7 +24743,7 @@
   "total_due": 874.45
  },
  "S2440-02-000-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24843,7 +24843,7 @@
   "total_due": 42523.73
  },
  "S2462-01-000-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24921,7 +24921,7 @@
   "total_due": 9283.33
  },
  "S2750-02-000-0010-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24933,7 +24933,7 @@
   "total_due": 1649.15
  },
  "S2755-01-000-0073-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24981,7 +24981,7 @@
   "total_due": 6389.16
  },
  "S2950-00-000-0092-10": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25067,7 +25067,7 @@
   "total_due": 53.39
  },
  "S2950-00-000-0458-45": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25093,7 +25093,7 @@
   "total_due": 1007.98
  },
  "S2950-00-000-0514-56": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25169,7 +25169,7 @@
   "total_due": 8902.24
  },
  "S3006-00-000-0005-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25183,7 +25183,7 @@
   "total_due": 21649.81
  },
  "S3010-00-000-022A-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25195,7 +25195,7 @@
   "total_due": 8766.37
  },
  "S3011-00-000-0062-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25371,7 +25371,7 @@
   "total_due": 0.0
  },
  "S3450-01-013-0023-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25383,7 +25383,7 @@
   "total_due": 1043.37
  },
  "S3450-95-007-0028-03": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25535,7 +25535,7 @@
   "total_due": 1780.4
  },
  "S3593-02-000-0046-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -25587,7 +25587,7 @@
   "total_due": 6873.35
  },
  "S3600-00-000-0061-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25815,7 +25815,7 @@
   "total_due": 1535.68
  },
  "S3975-04-000-0462-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25973,7 +25973,7 @@
   "total_due": 1357.05
  },
  "S4080-00-000-0029-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26074,7 +26074,7 @@
   "total_due": 7349.16
  },
  "S4270-00-000-0069-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26218,7 +26218,7 @@
   "total_due": 10429.45
  },
  "S4770-00-000-0161-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26424,7 +26424,7 @@
   "total_due": 5751.23
  },
  "S5300-02-000-0029-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26608,7 +26608,7 @@
   "total_due": 1991.34
  },
  "S6000-00-004-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26750,7 +26750,7 @@
   "total_due": 4323.32
  },
  "S6812-02-000-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26762,7 +26762,7 @@
   "total_due": 3901.59
  },
  "S6830-00-000-0148-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -26802,7 +26802,7 @@
   "total_due": 44775.81
  },
  "S6859-00-000-0022-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26814,7 +26814,7 @@
   "total_due": 1285.08
  },
  "S6859-00-000-0045-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26904,7 +26904,7 @@
   "total_due": 29328.82
  },
  "S7280-02-000-0050-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26916,7 +26916,7 @@
   "total_due": 0.0
  },
  "S7350-00-003-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27190,7 +27190,7 @@
   "total_due": 2220.49
  },
  "T0945-12-00A-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27202,7 +27202,7 @@
   "total_due": 3455.86
  },
  "T0945-12-00B-0061-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27290,7 +27290,7 @@
   "total_due": 2139.34
  },
  "T1231-05-000-0018-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27366,7 +27366,7 @@
   "total_due": 649.69
  },
  "T2000-00-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27402,7 +27402,7 @@
   "total_due": 4769.3
  },
  "T2100-00-234-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27466,7 +27466,7 @@
   "total_due": 0.0
  },
  "T2100-00-239-0011-48": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27520,7 +27520,7 @@
   "total_due": 6569.25
  },
  "T2100-00-248-0005-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27546,7 +27546,7 @@
   "total_due": 17066.17
  },
  "T2100-00-251-0004-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27648,7 +27648,7 @@
   "total_due": 5470.02
  },
  "T2200-00-007-0019-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27712,7 +27712,7 @@
   "total_due": 0.0
  },
  "T2200-00-021-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27764,7 +27764,7 @@
   "total_due": 3992.38
  },
  "T2200-00-038-0024-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27892,7 +27892,7 @@
   "total_due": 70232.02
  },
  "T3137-00-000-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27966,7 +27966,7 @@
   "total_due": 168.63
  },
  "T3510-00-000-0060-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28088,7 +28088,7 @@
   "total_due": 20294.1
  },
  "T4065-00-000-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28100,7 +28100,7 @@
   "total_due": 7354.1
  },
  "T4370-00-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28226,7 +28226,7 @@
   "total_due": 1931.87
  },
  "T4900-03-000-0001-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28238,7 +28238,7 @@
   "total_due": 4272.21
  },
  "T5000-01-001-0030-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28250,7 +28250,7 @@
   "total_due": 1236.69
  },
  "T5200-00-002-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -28350,7 +28350,7 @@
   "total_due": 8501.58
  },
  "T5270-02-000-0033-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28412,7 +28412,7 @@
   "total_due": 0.0
  },
  "T5438-01-02A-0017-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28782,7 +28782,7 @@
   "total_due": 7775.38
  },
  "T6840-00-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28872,7 +28872,7 @@
   "total_due": 2123.89
  },
  "T6863-02-000-0064-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28932,7 +28932,7 @@
   "total_due": 3221.95
  },
  "T7400-00-000-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29022,7 +29022,7 @@
   "total_due": 349.33
  },
  "T7920-00-000-0041-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29048,7 +29048,7 @@
   "total_due": 1150.11
  },
  "T7940-00-000-0108-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29060,7 +29060,7 @@
   "total_due": 0.0
  },
  "T8000-00-003-0008-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29111,7 +29111,7 @@
   "total_due": 3895.3
  },
  "T8565-00-000-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29211,7 +29211,7 @@
   "total_due": 0.0
  },
  "U3000-02-000-0089-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29317,7 +29317,7 @@
   "total_due": 3508.4
  },
  "V0250-00-000-0050-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29341,7 +29341,7 @@
   "total_due": 826.48
  },
  "V0355-01-000-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29482,7 +29482,7 @@
   "total_due": 9260.03
  },
  "V0560-02-000-0227-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\n100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29548,7 +29548,7 @@
   "total_due": 1930.7
  },
  "V0563-08-000-0431-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29598,7 +29598,7 @@
   "total_due": 5266.83
  },
  "V0569-00-000-0009-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29624,7 +29624,7 @@
   "total_due": 23365.01
  },
  "V0630-02-000-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29664,7 +29664,7 @@
   "total_due": 9867.61
  },
  "V0810-00-000-0003-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29842,7 +29842,7 @@
   "total_due": 6678.08
  },
  "V3053-02-000-0153-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29878,7 +29878,7 @@
   "total_due": 1050.93
  },
  "V3220-00-000-0031-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30094,7 +30094,7 @@
   "total_due": 11519.23
  },
  "V3555-00-000-0047-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30224,7 +30224,7 @@
   "total_due": 8176.76
  },
  "V3590-02-000-0032-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30324,7 +30324,7 @@
   "total_due": 3132.47
  },
  "V3690-01-000-0080-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30348,7 +30348,7 @@
   "total_due": 1588.19
  },
  "V3690-01-000-0097-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30426,7 +30426,7 @@
   "total_due": 8711.27
  },
  "V3808-00-000-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30462,7 +30462,7 @@
   "total_due": 2047.16
  },
  "V3815-00-000-0025-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30516,7 +30516,7 @@
   "total_due": 48713.48
  },
  "V3820-00-000-0135-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30528,7 +30528,7 @@
   "total_due": 484.96
  },
  "V3820-00-000-0174-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30552,7 +30552,7 @@
   "total_due": 3929.63
  },
  "V3845-03-000-0124-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30614,7 +30614,7 @@
   "total_due": 0.0
  },
  "V3933-00-000-0111-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30650,7 +30650,7 @@
   "total_due": 7901.72
  },
  "V4335-01-000-0053-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30686,7 +30686,7 @@
   "total_due": 21990.88
  },
  "V4343-00-000-0035-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30740,7 +30740,7 @@
   "total_due": 19876.33
  },
  "V4345-03-000-0116-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30892,7 +30892,7 @@
   "total_due": 9916.27
  },
  "W0100-00-032-0003-15": {
-  "checked": "2026-10-30",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30904,7 +30904,7 @@
   "total_due": 2030.84
  },
  "W0100-00-033-0006-02": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30916,7 +30916,7 @@
   "total_due": 203.91
  },
  "W0100-00-037-0010-20": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31062,7 +31062,7 @@
   "total_due": 3603.71
  },
  "W0200-02-00E-0029-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31070,8 +31070,8 @@
   "owner_mailing": "MILLER FAM REV TRUST 13313 11 MILE RD GREENVILLE, MI 48838-9310",
   "owner_name": "MILLER RICHARD CHARLES JR & SHERYL L TRS",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 479.79
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "W0200-02-00J-0001-00": {
   "checked": "2026-12-04",
@@ -31202,7 +31202,7 @@
   "total_due": 26970.6
  },
  "W2247-00-000-0061-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31280,7 +31280,7 @@
   "total_due": 3852.92
  },
  "W2400-00-002-0015-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31316,7 +31316,7 @@
   "total_due": 2792.15
  },
  "W2600-00-267-0007-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31408,7 +31408,7 @@
   "total_due": 3095.13
  },
  "W3800-00-232-0000-01": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31420,7 +31420,7 @@
   "total_due": 5424.0
  },
  "W3800-00-232-0000-07": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31512,7 +31512,7 @@
   "total_due": 3198.42
  },
  "W3800-00-529-0000-00": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31636,7 +31636,7 @@
   "total_due": 12220.23
  },
  "W4400-00-000-0035-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31676,7 +31676,7 @@
   "total_due": 13535.22
  },
  "W4600-02-007-0010-00": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31700,7 +31700,7 @@
   "total_due": 729.3
  },
  "W4600-02-008-0011-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31736,7 +31736,7 @@
   "total_due": 2144.8
  },
  "W5150-00-000-0012-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31764,7 +31764,7 @@
   "total_due": 2382.57
  },
  "W5300-00-000-0006-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31816,7 +31816,7 @@
   "total_due": 15382.6
  },
  "W6650-00-000-0034-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31952,7 +31952,7 @@
   "total_due": 572.01
  },
  "W7400-00-11B-0002-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -31992,7 +31992,7 @@
   "total_due": 2000.03
  },
  "Y3000-00-001-0019-00": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
