@@ -1,14 +1,14 @@
 {
- "last_sha": "748e879abeb19c1fd119d61d1537f83e45ee4d06",
+ "last_sha": "9a53712c6f83e90a14cdb8fdeb34bff00498c04f",
  "pending": [],
- "last_run": "2026-12-12T03:33:07.091925+00:00",
+ "last_run": "2026-12-12T04:44:02.907311+00:00",
  "last_file": "2026-12-14_dealmachine.csv",
  "last_counts": {
-  "leads": 0,
-  "delinquent": 0,
-  "ready": 0,
-  "needs_address": 0,
+  "leads": 6087,
+  "delinquent": 683,
+  "ready": 636,
+  "needs_address": 47,
   "carried_over": 0,
-  "batch_total": 326
+  "batch_total": 962
  }
 }
