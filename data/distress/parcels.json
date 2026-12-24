@@ -13445,7 +13445,7 @@
   "geo_id": "A0800-00-000-1036-01",
   "legal": "ADAMS TRACT E100'-W720.23'-S217.80'-N247.80' FT 1036 .50AC NET",
   "market_value": 102778.0,
-  "owner": "HERNANDEZ MA DE JESUS & ANGEL G",
+  "owner": "HERNANDEZ MARIA DE JESUS & ANGEL GABRIEL",
   "pid": "108367",
   "prop_type": "R"
  },
@@ -262594,7 +262594,7 @@
   "city": "MISSION",
   "geo_id": "E4361-02-000-0105-00",
   "legal": "SHARYLAND PLANTATION VILLAGE EL JARDIN DE LAS FLORES PH 2 LOT 105",
-  "market_value": 430032.0,
+  "market_value": 398471.0,
   "owner": "PINEDA GRISELDA ROMERO",
   "pid": "650787",
   "prop_type": "R"
@@ -307334,7 +307334,7 @@
   "city": "",
   "geo_id": "F1050-01-000-0036-00",
   "legal": "FAIRWAY GRANDE VILLAGE UT NO. 1 LOT 36",
-  "market_value": 161889.0,
+  "market_value": 150000.0,
   "owner": "CASTILLO MARIA SILVIA",
   "pid": "173334",
   "prop_type": "R"
@@ -577344,7 +577344,7 @@
   "city": "",
   "geo_id": "M0150-00-060-0009-05",
   "legal": "MISSOURI TEXAS LAND & IRRIGATION CO 20 AC -FOR IMPS LOT 9 BLK 60 20 AC NET",
-  "market_value": 838180.0,
+  "market_value": 736325.0,
   "owner": "GARZA ROGELIO C & MARIA DEL ROSARIO",
   "pid": "696960",
   "prop_type": "R"
@@ -710664,7 +710664,7 @@
   "city": "SAN JUAN",
   "geo_id": "P7080-00-000-0082-00",
   "legal": "PLANTATION HEIGHTS LOT 82",
-  "market_value": 451422.0,
+  "market_value": 225154.0,
   "owner": "GARCIA JOSE III",
   "pid": "1564213",
   "prop_type": "R"
@@ -766929,6 +766929,16 @@
   "pid": "569053",
   "prop_type": "R"
  },
+ "R2847-04-000-0030-00": {
+  "address": "6903 BEDUINO AVE",
+  "city": "",
+  "geo_id": "R2847-04-000-0030-00",
+  "legal": "RINCON DEL VALLE NO. 4 LOT 30",
+  "market_value": 124598.0,
+  "owner": "GARCIA RICARDO & VIRGINIA",
+  "pid": "569055",
+  "prop_type": "R"
+ },
  "R2848-05-000-0004-00": {
   "address": "1427 PINTO DR",
   "city": "",
@@ -812184,7 +812194,7 @@
   "city": "",
   "geo_id": "S1510-00-000-0046-00",
   "legal": "SANTA BARBARA LOT 46 (2.65AC FOR STORM WATER DETENTION AREA)",
-  "market_value": 23087.0,
+  "market_value": 500.0,
   "owner": "GUERRA HECTOR SR & REAL SOLUTIONS LP",
   "pid": "1311291",
   "prop_type": "R"
@@ -974674,7 +974684,7 @@
   "city": "MISSION",
   "geo_id": "T6650-97-00M-0012-03",
   "legal": "TRADEWINDS TRAILER PARK, SPACE # M12 14X41 CENTURY, LABEL # TEX0231278,SERIAL # C12264 / NEW ACCT 2027",
-  "market_value": 25015.0,
+  "market_value": 25543.0,
   "owner": "MARTINEZ MARIA E",
   "pid": "362481",
   "prop_type": "MH"
@@ -1089654,7 +1089664,7 @@
   "city": "PALMVIEW",
   "geo_id": "W7400-00-014-0012-00",
   "legal": "WOOD LOTS 12 & 13 BLK 14",
-  "market_value": 330667.0,
+  "market_value": 323494.0,
   "owner": "ORTIZ JUAN JR & ARACELIA M",
   "pid": "330687",
   "prop_type": "R"
