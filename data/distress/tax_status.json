@@ -313,7 +313,7 @@
   "total_due": 0.0
  },
  "A0700-00-000-0022-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -651,7 +651,7 @@
   "total_due": 0.0
  },
  "A1800-00-029-0005-01": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -687,7 +687,7 @@
   "total_due": 37982.57
  },
  "A1800-00-032-0009-03": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -751,7 +751,7 @@
   "total_due": 71665.26
  },
  "A1800-00-042-0001-06": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nIMMED RESIDENTIAL HOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -1025,7 +1025,7 @@
   "total_due": 8647.89
  },
  "A2250-00-000-0001-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1263,7 +1263,7 @@
   "total_due": 24424.71
  },
  "A4133-00-003-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1782,7 +1782,7 @@
   "total_due": 0.0
  },
  "B0400-00-000-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2088,7 +2088,7 @@
   "total_due": 0.0
  },
  "B2065-02-000-0058-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2448,7 +2448,7 @@
   "total_due": 4541.97
  },
  "B3333-02-000-0024-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2590,7 +2590,7 @@
   "total_due": 1773.93
  },
  "B3960-01-000-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2688,7 +2688,7 @@
   "total_due": 2678.86
  },
  "B4235-02-000-0030-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2836,7 +2836,7 @@
   "total_due": 0.0
  },
  "B4810-00-000-0081-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3282,7 +3282,7 @@
   "total_due": 15687.76
  },
  "C0300-00-192-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3486,7 +3486,7 @@
   "total_due": 4025.45
  },
  "C0730-00-000-0008-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3498,7 +3498,7 @@
   "total_due": 3784.09
  },
  "C0730-00-000-0013-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4042,7 +4042,7 @@
   "total_due": 17620.77
  },
  "C2050-00-000-0010-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4338,7 +4338,7 @@
   "total_due": 2116.67
  },
  "C4020-00-000-0006-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -4350,7 +4350,7 @@
   "total_due": 851.31
  },
  "C4020-00-000-0007-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -4530,7 +4530,7 @@
   "total_due": 941.6
  },
  "C4550-00-001-0009-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4758,7 +4758,7 @@
   "total_due": 3780.79
  },
  "C6155-00-000-0021-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5038,7 +5038,7 @@
   "total_due": 15773.67
  },
  "C7000-00-006-0029-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "DEFERRAL",
   "found": true,
   "homestead": false,
@@ -5078,7 +5078,7 @@
   "total_due": 16755.31
  },
  "C7100-00-001-0003-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5337,7 +5337,7 @@
   "total_due": 0.0
  },
  "C7886-00-000-0058-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD\nNHS CAP LOSS",
   "found": true,
   "homestead": true,
@@ -5449,7 +5449,7 @@
   "total_due": 0.0
  },
  "C8800-00-019-0005-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "DEFERRAL\nHOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -5959,7 +5959,7 @@
   "total_due": 6757.98
  },
  "D2200-02-002-0013-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5983,7 +5983,7 @@
   "total_due": 1033.51
  },
  "D2600-00-000-0015-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -6414,7 +6414,7 @@
   "total_due": 6916.07
  },
  "D6200-00-000-0036-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6422,8 +6422,8 @@
   "owner_mailing": "208 S 25TH ST DONNA, TX 78537-3520",
   "owner_name": "SAUCEDA ESTHER & JUAN P",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 3148.66
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "D6435-01-002-0027-00": {
   "checked": "2026-12-24",
@@ -6739,7 +6739,7 @@
   "total_due": 0.0
  },
  "E1800-00-000-0005-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6973,7 +6973,7 @@
   "total_due": 74173.94
  },
  "E3300-00-110-0006-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7135,7 +7135,7 @@
   "total_due": 1777.95
  },
  "E3300-00-249-0015-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7199,7 +7199,7 @@
   "total_due": 5868.07
  },
  "E3300-00-326-0004-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7211,7 +7211,7 @@
   "total_due": 3563.94
  },
  "E3300-00-329-0012-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "DISABLED\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7303,7 +7303,7 @@
   "total_due": 14200.0
  },
  "E3300-00-377-0012-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7398,7 +7398,7 @@
   "total_due": 2750.85
  },
  "E3480-00-000-0025-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7532,7 +7532,7 @@
   "total_due": 0.0
  },
  "E4350-01-000-0023-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7572,7 +7572,7 @@
   "total_due": 28592.77
  },
  "E4361-00-000-0053-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7996,7 +7996,7 @@
   "total_due": 1220.02
  },
  "E6270-00-000-0039-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8392,7 +8392,7 @@
   "total_due": 7214.03
  },
  "E8000-00-129-0006-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "DISABLED\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8608,7 +8608,7 @@
   "total_due": 4238.06
  },
  "F0457-00-000-0118-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8620,7 +8620,7 @@
   "total_due": 1544.34
  },
  "F0650-00-000-0002-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9098,7 +9098,7 @@
   "total_due": 0.0
  },
  "F5270-00-000-0089-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9136,7 +9136,7 @@
   "total_due": 11725.01
  },
  "F6750-07-000-0047-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9871,7 +9871,7 @@
   "total_due": 0.0
  },
  "G5140-02-000-0128-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\n100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9933,7 +9933,7 @@
   "total_due": 643.82
  },
  "G5900-01-003-0011-01": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10264,7 +10264,7 @@
   "total_due": 24609.45
  },
  "G8800-00-007-0005-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10829,7 +10829,7 @@
   "total_due": 778.77
  },
  "H1850-00-168-0008-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10853,7 +10853,7 @@
   "total_due": 2813.34
  },
  "H1850-00-175-0016-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11093,7 +11093,7 @@
   "total_due": 1158.29
  },
  "H2650-00-022-0015-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11167,7 +11167,7 @@
   "total_due": 0.0
  },
  "H2670-00-000-0055-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11419,7 +11419,7 @@
   "total_due": 7802.69
  },
  "H3570-00-000-0002-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11471,7 +11471,7 @@
   "total_due": 5199.28
  },
  "H3944-00-000-0003-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11771,7 +11771,7 @@
   "total_due": 7473.27
  },
  "I2000-03-000-0128-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11799,7 +11799,7 @@
   "total_due": 32440.44
  },
  "I2219-00-000-0031-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11807,8 +11807,8 @@
   "owner_mailing": "321 N MINNESOTA ST ALTON, TX 78573-2746",
   "owner_name": "RAYO ALAN ALBERTO & LEONELA ALELY MARTIN",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 4378.75
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "I4042-00-000-0066-00": {
   "checked": "2026-12-23",
@@ -12158,7 +12158,7 @@
   "total_due": 13545.64
  },
  "J5700-00-008-0007-21": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12253,7 +12253,7 @@
   "total_due": 9814.67
  },
  "J8130-00-000-0012-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12879,7 +12879,7 @@
   "total_due": 366.19
  },
  "L0650-02-006-0019-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -13087,7 +13087,7 @@
   "total_due": 1095.63
  },
  "L1066-02-000-0015-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -13151,7 +13151,7 @@
   "total_due": 9788.97
  },
  "L1069-05-000-0013-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13159,8 +13159,8 @@
   "owner_mailing": "2400 MARGOT DR MISSION, TX 78574-5596",
   "owner_name": "REYES EPIFANIO & PRISCA J",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 326.29
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "L1070-0B-000-0009-00": {
   "checked": "2026-12-25",
@@ -13189,7 +13189,7 @@
   "total_due": 9156.54
  },
  "L1100-01-003-0074-06": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -13340,7 +13340,7 @@
   "total_due": 5242.34
  },
  "L1300-00-000-0104-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -13600,7 +13600,7 @@
   "total_due": 3426.61
  },
  "L2099-00-000-000A-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14026,7 +14026,7 @@
   "total_due": 0.0
  },
  "L3100-00-00A-0002-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14110,7 +14110,7 @@
   "total_due": 7022.52
  },
  "L3151-00-000-0048-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14122,7 +14122,7 @@
   "total_due": 5920.47
  },
  "L3164-04-000-0035-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14182,7 +14182,7 @@
   "total_due": 0.0
  },
  "L3165-02-000-0187-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14278,7 +14278,7 @@
   "total_due": 1603.2
  },
  "L3180-03-000-0270-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14302,7 +14302,7 @@
   "total_due": 1139.05
  },
  "L3180-03-000-0289-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14612,7 +14612,7 @@
   "total_due": 3126.93
  },
  "L3353-00-000-0008-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15245,7 +15245,7 @@
   "total_due": 817.37
  },
  "L5610-00-000-0030-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15554,7 +15554,7 @@
   "total_due": 755.93
  },
  "L6115-00-000-0157-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15562,8 +15562,8 @@
   "owner_mailing": "3620 PAULA AVE MCALLEN, TX 78503-8765",
   "owner_name": "CASTILLO LAURA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 1615.42
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "L6115-00-000-0168-00": {
   "checked": "2026-12-25",
@@ -15604,7 +15604,7 @@
   "total_due": 0.0
  },
  "L6125-00-000-0137-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15868,7 +15868,7 @@
   "total_due": 2092.96
  },
  "L6360-00-000-0065-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -15916,7 +15916,7 @@
   "total_due": 2767.72
  },
  "L6446-05-000-0519-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -16036,7 +16036,7 @@
   "total_due": 3205.75
  },
  "L6700-00-004-0034-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "DISABLED\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -16266,7 +16266,7 @@
   "total_due": 35280.94
  },
  "M0450-02-001-0012-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17173,7 +17173,7 @@
   "total_due": 6047.03
  },
  "M3550-00-162-0005-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17181,8 +17181,8 @@
   "owner_mailing": "140 SAN RAMON DR SAN JOSE, CA 95111-3614",
   "owner_name": "POMPA JOSE JUAN B",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 1352.69
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "M3550-00-162-0020-00": {
   "checked": "2026-12-24",
@@ -17413,7 +17413,7 @@
   "total_due": 6299.78
  },
  "M4173-03-000-0218-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17466,7 +17466,7 @@
   "total_due": 12896.78
  },
  "M4600-00-006-0025-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17530,7 +17530,7 @@
   "total_due": 918.47
  },
  "M4660-00-000-0091-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17570,7 +17570,7 @@
   "total_due": 5770.05
  },
  "M4725-00-000-0076-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17578,8 +17578,8 @@
   "owner_mailing": "2206 MIRABELLE ST MISSION, TX 78572-9128",
   "owner_name": "GARCIA ABIGALY & MARCO A DORIA JR",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 7850.07
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "M4735-00-002-0036-00": {
   "checked": "2026-12-25",
@@ -17632,7 +17632,7 @@
   "total_due": 11297.23
  },
  "M4754-00-000-0011-00": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17838,7 +17838,7 @@
   "total_due": 14162.87
  },
  "M5200-00-169-0003-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18100,7 +18100,7 @@
   "total_due": 0.0
  },
  "M5790-01-000-0077-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18108,8 +18108,8 @@
   "owner_mailing": "5151 COLLINS AVE APT 528 MIAMI BEACH, FL 33140",
   "owner_name": "IZQUIERDO GILBERTO",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 6174.9
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "M5790-01-000-0145-00": {
   "checked": "2026-12-25",
@@ -18188,7 +18188,7 @@
   "total_due": 0.0
  },
  "M5945-00-000-0094-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18248,7 +18248,7 @@
   "total_due": 532.72
  },
  "M5951-02-000-0070-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18350,7 +18350,7 @@
   "total_due": 32061.05
  },
  "M6255-03-000-0007-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18512,7 +18512,7 @@
   "total_due": 1377.97
  },
  "M7060-00-000-0059-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18628,7 +18628,7 @@
   "total_due": 11744.91
  },
  "N1250-00-000-0022-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18636,8 +18636,8 @@
   "owner_mailing": "4914 DONNA PLAZA CIR E DONNA, TX 78537-6582",
   "owner_name": "ALEMAN RUBEN & JOSE JR",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 3385.95
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "N1350-00-000-0012-00": {
   "checked": "2026-12-25",
@@ -18794,7 +18794,7 @@
   "total_due": 14041.93
  },
  "N3300-00-000-0054-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19041,7 +19041,7 @@
   "total_due": 4056.04
  },
  "N4820-00-000-0006-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19049,8 +19049,8 @@
   "owner_mailing": "313 PELICAN AVE MCALLEN, TX 78504",
   "owner_name": "GONZALES MARCUS",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 15180.46
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "N4847-02-000-0007-00": {
   "checked": "2026-12-24",
@@ -19239,7 +19239,7 @@
   "total_due": 7819.07
  },
  "N6870-00-000-0038-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19247,8 +19247,8 @@
   "owner_mailing": "3805 PLANTATION GROVE BLVD STE D MISSION, TX 78572",
   "owner_name": "NORTH VIA CANTERA LLC",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 837.54
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "N7308-00-000-0012-00": {
   "checked": "2026-12-24",
@@ -19265,7 +19265,7 @@
   "total_due": 7268.81
  },
  "N7310-00-000-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19389,7 +19389,7 @@
   "total_due": 0.0
  },
  "N8400-00-002-0001-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19479,7 +19479,7 @@
   "total_due": 1353.2
  },
  "O0555-00-000-0052-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19487,8 +19487,8 @@
   "owner_mailing": "1108 ANALISA AVE ALAMO, TX 78516-7230",
   "owner_name": "SALAZAR KEVIN ADRIAN HERNANDEZ & CELENE",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 6076.69
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "O0557-01-000-0034-00": {
   "checked": "2026-12-25",
@@ -19555,7 +19555,7 @@
   "total_due": 0.0
  },
  "O0651-00-000-0076-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20159,7 +20159,7 @@
   "total_due": 4864.18
  },
  "P1000-04-000-0343-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20263,7 +20263,7 @@
   "total_due": 13875.96
  },
  "P2000-00-007-0001-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20368,7 +20368,7 @@
   "total_due": 3384.75
  },
  "P2935-00-000-0008-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20418,7 +20418,7 @@
   "total_due": 8918.88
  },
  "P3111-00-000-0039-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20662,7 +20662,7 @@
   "total_due": 7374.88
  },
  "P4870-00-000-0005-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20698,7 +20698,7 @@
   "total_due": 0.0
  },
  "P5000-04-000-0030-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20706,8 +20706,8 @@
   "owner_mailing": "PO BOX 949 SAN JUAN, TX 78589-0949",
   "owner_name": "SALAZAR GUADALUPE F",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 4947.39
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "P5200-00-004-0005-00": {
   "checked": "2026-12-24",
@@ -20878,7 +20878,7 @@
   "total_due": 3713.36
  },
  "P6200-00-00Q-0000-13": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20965,7 +20965,7 @@
   "total_due": 5389.34
  },
  "P6400-00-012-0017-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21115,7 +21115,7 @@
   "total_due": 0.0
  },
  "P6500-00-000-0178-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21753,7 +21753,7 @@
   "total_due": 0.0
  },
  "P8340-00-000-0033-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -21977,7 +21977,7 @@
   "total_due": 8237.36
  },
  "P9277-09-000-0724-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21985,8 +21985,8 @@
   "owner_mailing": "16630 SABAL PALM DR PENITAS, TX 78576-5011",
   "owner_name": "VARGAS GABRIEL JR",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 1454.52
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "P9277-09-000-0800-00": {
   "checked": "2026-12-25",
@@ -22089,7 +22089,7 @@
   "total_due": 2215.36
  },
  "P9300-01-001-0004-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22241,7 +22241,7 @@
   "total_due": 2880.99
  },
  "Q2900-00-000-0001-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -22365,7 +22365,7 @@
   "total_due": 17381.53
  },
  "Q7010-02-000-0105-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22373,8 +22373,8 @@
   "owner_mailing": "2701 SANTA ERICA ST MISSION, TX 78572",
   "owner_name": "ANIDU SYLVANUS OBLAYUA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 7653.75
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "R0150-00-000-0080-00": {
   "checked": "2026-12-24",
@@ -22469,7 +22469,7 @@
   "total_due": 7619.7
  },
  "R0600-00-000-0026-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -22819,7 +22819,7 @@
   "total_due": 0.0
  },
  "R1700-00-000-0017-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23223,7 +23223,7 @@
   "total_due": 62.19
  },
  "R3450-00-000-0016-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23289,7 +23289,7 @@
   "total_due": 36868.47
  },
  "R3800-00-014-0007-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23631,7 +23631,7 @@
   "total_due": 1210.43
  },
  "R5610-00-001-0016-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23987,7 +23987,7 @@
   "total_due": 5108.94
  },
  "S0850-00-000-0044-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -24259,7 +24259,7 @@
   "total_due": 9468.08
  },
  "S1440-00-000-0036-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24503,7 +24503,7 @@
   "total_due": 2719.86
  },
  "S1753-04-00A-0064-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24593,7 +24593,7 @@
   "total_due": 3595.43
  },
  "S2150-00-004-0022-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -24605,7 +24605,7 @@
   "total_due": 2689.61
  },
  "S2150-00-005-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -24783,7 +24783,7 @@
   "total_due": 2971.14
  },
  "S2461-00-000-0016-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24947,7 +24947,7 @@
   "total_due": 0.0
  },
  "S2770-02-000-0011-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24955,8 +24955,8 @@
   "owner_mailing": "3003 FOREST CIR MISSION, TX 78574",
   "owner_name": "FUENTES REYNOL JR & IRMA LAURA GARZA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 6389.16
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S2950-00-000-0092-10": {
   "checked": "2026-12-25",
@@ -25133,7 +25133,7 @@
   "total_due": 0.0
  },
  "S3000-00-000-0099-10": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25197,7 +25197,7 @@
   "total_due": 0.0
  },
  "S3055-01-000-0032-00": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25205,8 +25205,8 @@
   "owner_mailing": "3337 STATE HIGHWAY 55 BYP APT 10107 ROCKPORT, TX 78382-7569",
   "owner_name": "OSORIO ARMANDO & BETSAIDA MEDINA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 5299.16
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S3090-00-000-0038-00": {
   "checked": "2026-12-22",
@@ -25273,7 +25273,7 @@
   "total_due": 4666.02
  },
  "S3255-02-000-0002-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25285,7 +25285,7 @@
   "total_due": 935.21
  },
  "S3300-00-000-0070-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25463,7 +25463,7 @@
   "total_due": 1188.51
  },
  "S3567-00-000-0161-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25471,8 +25471,8 @@
   "owner_mailing": "7702 WESTERN VIEW DR MISSION, TX 78572-7963",
   "owner_name": "CORTEZ MAGDALENO & AGUSTINA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 832.11
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S3570-00-000-0019-00": {
   "checked": "2026-12-26",
@@ -25655,7 +25655,7 @@
   "total_due": 671.49
  },
  "S3974-01-000-0128-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25691,7 +25691,7 @@
   "total_due": 1770.57
  },
  "S3974-02-000-0186-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25715,7 +25715,7 @@
   "total_due": 1397.43
  },
  "S3974-02-000-0220-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25767,7 +25767,7 @@
   "total_due": 2273.44
  },
  "S3975-02-000-0219-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25819,7 +25819,7 @@
   "total_due": 6925.74
  },
  "S3975-05-000-0093-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25977,7 +25977,7 @@
   "total_due": 6918.29
  },
  "S4100-00-002-0016-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26013,7 +26013,7 @@
   "total_due": 2178.53
  },
  "S4225-02-000-0051-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26412,7 +26412,7 @@
   "total_due": 1280.73
  },
  "S5303-00-000-0023-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26596,7 +26596,7 @@
   "total_due": 8996.23
  },
  "S6000-00-005-0021-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27106,7 +27106,7 @@
   "total_due": 1631.62
  },
  "T0940-02-000-0150-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27844,7 +27844,7 @@
   "total_due": 8944.58
  },
  "T3055-02-000-0114-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27852,8 +27852,8 @@
   "owner_mailing": "2400 N 25 1/2 ST MCALLEN, TX 78501-6308",
   "owner_name": "OGWYNN EDNA ADRIANA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 6547.04
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "T3078-1A-000-0001-00": {
   "checked": "2026-12-26",
@@ -27892,7 +27892,7 @@
   "total_due": 56049.78
  },
  "T3252-00-000-0007-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28088,7 +28088,7 @@
   "total_due": 0.0
  },
  "T4580-00-000-0001-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28426,7 +28426,7 @@
   "total_due": 1245.86
  },
  "T5440-00-000-0045-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29339,7 +29339,7 @@
   "total_due": 1506.95
  },
  "V0500-00-001-0002-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -29347,8 +29347,8 @@
   "owner_mailing": "313 POLK AVE PHARR, TX 78577-2920",
   "owner_name": "SANTA-ANA RAUL R",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 2108.88
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "V0500-00-002-0024-00": {
   "checked": "2026-12-24",
@@ -29742,7 +29742,7 @@
   "total_due": 9367.49
  },
  "V2322-00-000-0030-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29750,11 +29750,11 @@
   "owner_mailing": "9010 VALVERDE ST EDINBURG, TX 78542",
   "owner_name": "SANCHEZ JAVIER & DIANA GARCIA",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 2491.22
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "V2380-00-000-0027-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30084,7 +30084,7 @@
   "total_due": 8537.44
  },
  "V3555-00-000-0051-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30134,7 +30134,7 @@
   "total_due": 0.0
  },
  "V3560-00-000-0040-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31402,7 +31402,7 @@
   "total_due": 512.77
  },
  "W3800-00-287-0000-07": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31442,7 +31442,7 @@
   "total_due": 10832.15
  },
  "W3800-00-473-0000-14": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31592,7 +31592,7 @@
   "total_due": 0.0
  },
  "W4400-00-000-0010-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31822,7 +31822,7 @@
   "total_due": 1019.13
  },
  "W7140-00-000-0064-00": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "exemptions": "None",
   "found": true,
   "homestead": false,
