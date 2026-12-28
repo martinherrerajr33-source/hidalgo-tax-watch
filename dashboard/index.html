@@ -94,6 +94,15 @@
     font-variant-numeric:tabular-nums;
   }
   .tally.is-delinquent .value{color:var(--stamp);}
+  .tally.is-new{border-top-color:var(--amber);}
+  .tally.is-new .value{color:var(--amber);}
+  .fresh{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-soft);
+    margin:-10px 0 20px; padding:8px 12px; border-left:3px solid var(--ledger); background:var(--paper-raised);
+  }
+  .fresh.stale{border-left-color:var(--stamp); background:var(--stamp-soft); color:var(--stamp); font-weight:600;}
+  .badge.new{background:var(--amber-soft); color:var(--amber); border:1px solid var(--amber); margin-left:6px;}
+  .badge.company{background:#eee; color:#555; border:1px solid #bbb; margin-left:6px;}
 
   /* ---- controls ---- */
   .controls{
@@ -257,11 +266,13 @@
   </header>
 
   <section class="tallies" id="tallies" aria-label="Summary">
-    <div class="tally"><div class="label">Properties Checked</div><div class="value" id="tCheck">0</div></div>
-    <div class="tally is-delinquent"><div class="label">Delinquent</div><div class="value" id="tDelinq">0</div></div>
-    <div class="tally is-delinquent"><div class="label">Total Delinquent Owed</div><div class="value" id="tOwed">$0</div></div>
-    <div class="tally"><div class="label">Not Found</div><div class="value" id="tMissing">0</div></div>
+    <div class="tally is-delinquent"><div class="label">Delinquent Properties</div><div class="value" id="tDelinq">0</div></div>
+    <div class="tally is-delinquent"><div class="label">Total Owed</div><div class="value" id="tOwed">$0</div></div>
+    <div class="tally is-new"><div class="label">New (last 24h)</div><div class="value" id="tNew">0</div></div>
+    <div class="tally"><div class="label">Properties Tracked</div><div class="value" id="tCheck">0</div></div>
   </section>
+
+  <div class="fresh" id="freshBar" role="status">Loading…</div>
 
   <div class="controls">
     <input type="search" id="searchBox" placeholder="Search owner or address…" aria-label="Search owner or address">
@@ -270,6 +281,7 @@
       <option value="total_desc">Sort: Total Due (high→low)</option>
       <option value="prior_desc">Sort: Prior Year Due (high→low)</option>
       <option value="owner_asc">Sort: Owner (A→Z)</option>
+      <option value="new_desc">Sort: Newest Delinquent First</option>
       <option value="checked_desc">Sort: Recently Checked</option>
     </select>
   </div>
@@ -300,12 +312,12 @@
       <tbody id="tbody"></tbody>
     </table>
     <div class="empty-state" id="emptyState" style="display:none;">
-      <strong>No properties checked yet</strong>
-      Drop a CSV of Geo IDs in <code>/input</code> and run <code>run_batch.py</code> — this dashboard updates from <code>data.json</code>.
+      <strong>No data yet</strong>
+      The first nightly refresh hasn't published. It runs automatically every night.
     </div>
   </div>
 
-  <footer class="note">Source: Hidalgo County Tax Office public lookup (actweb.acttax.com). Figures reflect the most recent automated check, not a live account balance — verify before acting on any single record.</footer>
+  <footer class="note">Source: Hidalgo County Tax Office public lookup (actweb.acttax.com). Every delinquent property is re-verified each night; government and public owners are excluded. "New" = first seen delinquent in the last day. Figures reflect the most recent automated check, not a live account balance — verify before acting on any single record.</footer>
 
 </div>
 
@@ -338,14 +350,18 @@ function updateContactCounter(){
   document.getElementById('contactCounter').textContent = `Contacted: ${done}/${total}`;
 }
 
-const STATUS_LABELS = {
-  all: 'All',
-  delinquent: 'Delinquent',
-  current_due: 'Current Due',
-  paid_up: 'Paid Up',
-  not_found: 'Not Found',
-  error: 'Errors',
+// Tabs: the data file only contains delinquent properties (public owners excluded).
+const TAB_LABELS = {
+  all: 'All Delinquent',
+  new: 'New (24h)',
+  person: 'Individuals',
+  company: 'Companies',
 };
+function tabMatch(p, key){
+  if(key === 'new') return !!p.is_new;
+  if(key === 'person' || key === 'company') return p.owner_type === key;
+  return true;
+}
 
 function fmtMoney(n){
   return '$' + Number(n||0).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
@@ -375,15 +391,33 @@ async function load(){
     return;
   }
 
-  ALL = data.properties || [];
+  // Only delinquent properties are shown (also keeps older data files compatible).
+  ALL = (data.properties || []).filter(p => baseStatus(p.status) === 'delinquent');
   document.getElementById('updatedAt').textContent = data.generated_at
     ? 'Last run: ' + fmtDate(data.generated_at) : '';
 
   const s = data.summary || {};
-  document.getElementById('tCheck').textContent = s.total_checked ?? ALL.length;
-  document.getElementById('tDelinq').textContent = s.delinquent_count ?? 0;
+  const n = v => Number(v||0).toLocaleString('en-US');
+  document.getElementById('tDelinq').textContent = n(s.delinquent_count ?? ALL.length);
   document.getElementById('tOwed').textContent = fmtMoneyShort(s.total_delinquent_amount ?? 0);
-  document.getElementById('tMissing').textContent = s.not_found_count ?? 0;
+  document.getElementById('tNew').textContent = n(s.new_count ?? 0);
+  document.getElementById('tCheck').textContent = n(s.tracked_count ?? 0);
+
+  // Freshness banner: turns red if the nightly refresh hasn't published in 30h.
+  const bar = document.getElementById('freshBar');
+  const gen = data.generated_at ? new Date(data.generated_at) : null;
+  const hrs = gen ? (Date.now() - gen.getTime()) / 3600000 : null;
+  const when = gen ? gen.toLocaleString('en-US', {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'}) : '—';
+  const run = data.run || {};
+  if(hrs === null || hrs > 30){
+    bar.classList.add('stale');
+    bar.textContent = `⚠ Data may be stale — last refresh ${when}${hrs ? ` (${Math.round(hrs)}h ago)` : ''}. The nightly refresh should publish every morning.`;
+  } else {
+    let t = `Last refresh: ${when} (${Math.max(0, Math.round(hrs))}h ago) · ${s.verified_36h_pct ?? '—'}% of delinquent properties verified in the last 36h`;
+    if(s.public_excluded) t += ` · ${n(s.public_excluded)} government/public owners excluded`;
+    if(run.error_rate > 0.2) t += ' · ⚠ tax site returned many errors in this run';
+    bar.textContent = t;
+  }
 
   buildStatusTabs();
   updateContactCounter();
@@ -391,15 +425,13 @@ async function load(){
 }
 
 function buildStatusTabs(){
-  const counts = {all: ALL.length, delinquent:0, current_due:0, paid_up:0, not_found:0, error:0};
-  ALL.forEach(p => { const b = baseStatus(p.status); if(counts[b] !== undefined) counts[b]++; });
-
   const container = document.getElementById('statusTabs');
   container.innerHTML = '';
-  Object.keys(STATUS_LABELS).forEach(key => {
+  Object.keys(TAB_LABELS).forEach(key => {
+    const count = ALL.reduce((c, p) => c + (tabMatch(p, key) ? 1 : 0), 0);
     const btn = document.createElement('button');
-    btn.textContent = `${STATUS_LABELS[key]} (${counts[key]||0})`;
-    btn.className = (key === currentStatus ? 'active' : '') + (key === 'delinquent' ? ' is-delinquent' : '');
+    btn.textContent = `${TAB_LABELS[key]} (${count.toLocaleString('en-US')})`;
+    btn.className = (key === currentStatus ? 'active' : '') + (key === 'all' ? ' is-delinquent' : '');
     btn.setAttribute('role','tab');
     btn.onclick = () => { currentStatus = key; buildStatusTabs(); render(); };
     container.appendChild(btn);
@@ -412,7 +444,7 @@ function getRows(){
   const q = document.getElementById('searchBox').value.trim().toLowerCase();
   const sortMode = document.getElementById('sortSelect').value;
 
-  let rows = ALL.filter(p => currentStatus === 'all' || baseStatus(p.status) === currentStatus);
+  let rows = ALL.filter(p => tabMatch(p, currentStatus));
 
   if(q){
     rows = rows.filter(p => {
@@ -430,6 +462,7 @@ function getRows(){
     if(sortMode === 'total_desc') return (b.total_amount_due||0) - (a.total_amount_due||0);
     if(sortMode === 'prior_desc') return (b.prior_year_amount_due||0) - (a.prior_year_amount_due||0);
     if(sortMode === 'owner_asc') return (a.owner_name||a.source_owner||'').localeCompare(b.owner_name||b.source_owner||'');
+    if(sortMode === 'new_desc') return (b.first_delinquent||'').localeCompare(a.first_delinquent||'') || (b.total_amount_due||0) - (a.total_amount_due||0);
     if(sortMode === 'checked_desc') return new Date(b.checked_at) - new Date(a.checked_at);
     return 0;
   });
@@ -446,7 +479,7 @@ function csvCell(v){
 function exportCsv(){
   const rows = getRows();
   if(!rows.length){ alert('Nothing to export with the current filters.'); return; }
-  const header = ['Property Address','City','State','Zip','Owner Name','Geo ID','Account #','Status','Total Due','Prior Year Due','Current Due'];
+  const header = ['Property Address','City','State','Zip','Owner Name','Owner Type','Geo ID','Account #','Status','Total Due','Prior Year Due','Current Due','First Seen Delinquent','Last Verified'];
   const lines = [header.map(csvCell).join(',')];
   rows.forEach(p => {
     lines.push([
@@ -455,12 +488,15 @@ function exportCsv(){
       'TX',
       '',
       p.owner_name || p.source_owner || '',
+      p.owner_type || '',
       p.cad_reference || '',
       p.account_number || '',
       baseStatus(p.status),
       (p.total_amount_due || 0).toFixed(2),
       (p.prior_year_amount_due || 0).toFixed(2),
       (p.current_amount_due || 0).toFixed(2),
+      p.first_delinquent || '',
+      (p.checked_at || '').slice(0,10),
     ].map(csvCell).join(','));
   });
   const blob = new Blob(['﻿' + lines.join('\r\n')], {type:'text/csv;charset=utf-8'});
@@ -502,7 +538,7 @@ function render(){
       <td data-label="Account #" class="mono">${escapeHtml(p.account_number||'—')}</td>
       <td data-label="Prior Yr Due" class="amount ${p.prior_year_amount_due ? 'owed' : 'zero'}">${fmtMoney(p.prior_year_amount_due)}</td>
       <td data-label="Total Due" class="amount ${p.total_amount_due ? 'owed' : 'zero'}">${fmtMoney(p.total_amount_due)}</td>
-      <td data-label="Status">${statusMarkup(p.status)}</td>
+      <td data-label="Status">${statusMarkup(p.status)}${p.is_new ? '<span class="badge new">New</span>' : ''}${p.owner_type === 'company' ? '<span class="badge company">Company</span>' : ''}</td>
       <td data-label="Checked" class="mono">${fmtDate(p.checked_at)}</td>
       <td data-label="Contacted"><input type="checkbox" class="contact-check" data-key="${escapeHtml(key)}" ${isContacted ? 'checked' : ''} aria-label="Mark ${escapeHtml(owner)} as contacted"></td>
     `;
