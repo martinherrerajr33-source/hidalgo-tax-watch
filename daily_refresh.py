@@ -39,7 +39,7 @@ import sys
 import threading
 import time
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -351,7 +351,6 @@ def main():
     ap.add_argument("--max-minutes", type=float, default=150)
     ap.add_argument("--delay", type=float, default=0.8)
     ap.add_argument("--delinquent-max-age-hours", type=float, default=18)
-    ap.add_argument("--min-hours-between-runs", type=float, default=18)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--dashboard-dir", default="dashboard")
     args = ap.parse_args()
@@ -364,8 +363,16 @@ def main():
         except ValueError:
             meta = {}
     last = ts(meta.get("last_finished_utc", ""))
-    if not args.force and last and (started - last) < args.min_hours_between_runs * 3600:
-        print(f"Already refreshed {(started - last) / 3600:.1f}h ago - skipping (use --force to override).")
+    # One refresh per night cycle. A cycle starts at 10pm Central, so a midday manual
+    # run never blocks the overnight one, but once tonight's run is done the other
+    # triggers skip.
+    now_c = datetime.now(CENTRAL)
+    cycle = now_c.replace(hour=22, minute=0, second=0, microsecond=0)
+    if now_c < cycle:
+        cycle -= timedelta(days=1)
+    if not args.force and last and last >= cycle.timestamp():
+        print(f"Already refreshed this cycle (finished {(started - last) / 3600:.1f}h ago) - skipping "
+              f"(use --force to override).")
         set_output("skipped", "true")
         return
     set_output("skipped", "false")
