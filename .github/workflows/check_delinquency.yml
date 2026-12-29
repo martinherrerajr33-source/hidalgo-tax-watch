@@ -6,9 +6,9 @@ name: Check Tax Delinquency
 # property, rotates through the rest of the county to catch properties that
 # newly turn delinquent, and publishes the dashboard's data.json.
 #
-# Why five schedules: GitHub often starts scheduled jobs hours late. Several
-# early triggers mean the first one that actually fires does the work; the
-# rest see "already refreshed in the last 18h" and exit in seconds.
+# Why several triggers: GitHub often starts scheduled jobs hours late. Whichever
+# trigger fires first (the crawl hand-off, or one of the five crons) does the
+# work; the rest see "already refreshed this night" and exit in seconds.
 #   05:17 UTC = 11:17pm CST     06:47 = 12:47am     08:17 = 2:17am
 #   09:47 UTC = 3:47am CST      11:17 = 5:17am
 # (one hour earlier on the clock during daylight time)
@@ -17,6 +17,12 @@ name: Check Tax Delinquency
 # night, so the repo never grows). Delete that branch to rebuild from scratch.
 
 on:
+  # Most reliable trigger: the Crawl workflow's ~2am Central run starts on time
+  # and finishes in seconds, and that kicks this off (same trick the Daily
+  # DealMachine Export uses). The cron lines below are backups.
+  workflow_run:
+    workflows: ["Crawl County Subdivisions"]
+    types: [completed]
   schedule:
     - cron: "17 5 * * *"
     - cron: "47 6 * * *"
@@ -26,7 +32,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if refreshed in the last 18h"
+        description: "Run even if already refreshed this night (cycle starts 10pm Central)"
         type: boolean
         default: true
       max_minutes:
