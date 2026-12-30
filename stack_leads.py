@@ -13,7 +13,7 @@ Reasons (each counts once, however many filings are behind it):
 
 Not counted: taxes under an over-65/disabled DEFERRAL (the owner is allowed to
 wait), tax suits where nothing is owed any more, mechanic's lien notes (normally
-a home-improvement loan the owner chose). They still show in Title Notes.
+a home-improvement loan the owner chose), government land-taking suits. They still show in Title Notes.
 
 Deceased owners / heirships go to a separate file. Companies, trusts, churches
 and government owners are left out.
@@ -54,6 +54,7 @@ WEIGHT = {"Pre-foreclosure": 40, "Behind on taxes": 25, "Lawsuit on property": 2
           "Bankruptcy": 15, "Owner lives elsewhere": 15, "Judgment or tax lien": 12, "Divorce": 10, "Other lien": 8}
 DEATH = {"heirship", "probate", "will_probate"}
 ESTATE = re.compile(r"\b(ESTATE|EST OF|ET ?AL HEIRS|HEIRS|DECEASED|DEC'?D|EXE?CUTOR|EXECUTRIX)\b")
+GOV_PLAINTIFF = re.compile(r"\b(STATE OF|COUNTY|CITY OF|DRAINAGE|DISTRICT|CITY|TOWN OF|ECONOMIC DEVELOPMENT)\b")
 ORG = re.compile(r"\b(HOA|HOMEOWNERS?|OWNERS ASS|IGLESIA|TEMPLO|TEMPLE|MINISTERIOS?|LIVING TR|REVOCABLE|"
                  r"REV TR|FAMILY TR|TR|LLP|PLLC|BUILDERS?|HOMES|CONSTRUCTION|MANAGEMENT|MORTGAGE|FEDERAL|"
                  r"CITY|COUNTY|AUTHORITY|HABITAT|SERVICES|RENTALS?|CAPITAL|INVESTORS?)\b|\bL\.? ?L\.? ?C\b")
@@ -227,6 +228,8 @@ def stack(p: dict, extra: dict, liens: dict) -> dict | None:
             reason("Behind on taxes")
         elif c == "mechanics_lien":
             notes.append(f"Mechanic's lien {ref}: needs release")
+        elif c == "lis_pendens" and GOV_PLAINTIFF.search(s.get("parties", "").split("→")[0]):
+            notes.append(f"Government land-taking case {ref}: ask title")   # road/drainage project, not distress
         elif c in REASON:
             reason(REASON[c])
             notes.append(f"{s['label']} {ref}")

@@ -323,7 +323,12 @@ class ClerkScraper:
         self.searches += 1
         label = f"{keyword} {start:%m/%d/%Y}-{end:%m/%d/%Y}"
         self._page.goto(BASE + "/", wait_until="domcontentloaded", timeout=60000)
-        self._page.wait_for_selector("#basicSearchInputBox, input[aria-label^='Search for']", timeout=30000)
+        try:
+            self._page.wait_for_selector("#basicSearchInputBox, input[aria-label^='Search for']", timeout=30000)
+        except Exception:
+            seen = " ".join(self._page.inner_text("body").split())[:300]
+            self.log(f"    search page did not load. Title: {self._page.title()!r} Text: {seen!r}")
+            raise
         self._page.wait_for_timeout(1500)
         self._dismiss_popups()
         if department != "RP":

@@ -34,3 +34,12 @@ def test_extra_list():
     x = {addr_key("10 Elm Street"): {"Code violations": "Pharr"}}
     assert stack(prop([]), x, {})["Why"].count("Code violations") == 1
     assert stack(prop([]), {addr_key("10 Elm St"): {"Code violations": "Donna"}}, {}) is None
+
+
+def test_government_taking_is_not_distress():
+    p = prop(["lis_pendens"])
+    assert stack(p, {}, {})["Reasons"] == 2
+    p["signals"][0]["parties"] = "HIDALGO COUNTY DRAINAGE DISTRICT NO 1 → GARZA JUAN"
+    assert stack(p, {}, {}) is None
+    p["signals"][0]["parties"] = "TEXAS STATE OF → GARZA JUAN"
+    assert stack(p, {}, {}) is None
