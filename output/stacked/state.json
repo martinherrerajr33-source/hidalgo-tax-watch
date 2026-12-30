@@ -1,0 +1,1745 @@
+{
+ "batch": "2026-12-31",
+ "counts": {
+  "heirship": 69,
+  "needs_address": 58,
+  "new_today": 431,
+  "priority_a": 74,
+  "stacked_ready": 431
+ },
+ "last_run": "2026-12-30T10:21-06:00",
+ "sent": {
+  "10038-00-000-0265-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "A2100-00-003-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "A2100-00-060-0010-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "A2100-00-079-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "A2454-00-000-0025-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "A2454-00-000-0059-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "A3100-00-009-0002-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "A4000-00-000-0046-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "A5708-00-000-0028-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "B0050-04-007-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "B0300-00-004-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "B1900-14-000-0030-00": {
+   "added": "2026-12-31",
+   "why": "Lawsuit on property + Owner lives elsewhere"
+  },
+  "B1900-16-000-0036-00": {
+   "added": "2026-12-31",
+   "why": "Lawsuit on property + Owner lives elsewhere"
+  },
+  "B2310-00-001-0102-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "B3520-04-000-0082-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "B4443-03-000-0009-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "B4600-01-003-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "B4650-00-000-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "B4965-03-000-0217-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "B5100-01-000-0022-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "B5185-00-000-0039-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "B5400-00-002-0003-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "B5400-00-003-0013-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "B5400-00-003-0014-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "B5400-00-003-0017-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C0300-00-197-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C0635-02-000-0095-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Other lien"
+  },
+  "C0950-00-000-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C1120-00-000-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C1150-02-000-0022-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C1400-00-039-0012-10": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C1520-01-000-0031-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "C1520-03-000-0071-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C1520-03-000-0098-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C1520-03-000-0106-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C2000-00-002-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C2200-00-002-0009-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C2750-00-003-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C2900-00-000-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "C2950-02-000-0034-00": {
+   "added": "2026-12-31",
+   "why": "Lawsuit on property + Owner lives elsewhere"
+  },
+  "C4550-00-001-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C4700-00-002-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C4700-00-011-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "C4700-00-022-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "C4700-95-020-0011-04": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C5800-00-000-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C6700-00-001-0007-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C6750-00-004-0001-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C6870-00-000-0052-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C6900-00-004-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C7000-00-006-0011-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C7000-00-006-0020-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C7130-03-000-0010-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C7250-00-002-0022-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "C7250-00-002-0030-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "C7650-00-006-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "C7886-95-000-0008-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "C8850-00-026-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C9050-00-002-0010-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C9100-00-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C9387-02-000-0037-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "C9450-00-000-0032-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "C9525-07-000-0061-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "C9538-02-000-0137-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "D0410-00-000-0002-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "D1000-03-001-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "D2600-00-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "D2949-02-000-0201-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "D2949-03-000-0313-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "D3010-01-000-0036-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "D3010-04-000-0081-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "D4340-00-000-0033-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "D4600-00-117-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "D5370-00-000-0001-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "D5370-00-000-0034-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "D6000-01-000-0103-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E0100-01-001-0000-02": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Judgment or tax lien"
+  },
+  "E0100-01-003-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E1300-00-006-0010-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E2450-02-000-0060-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E2600-00-00B-0011-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E3300-00-112-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E3300-00-112-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E3300-00-117-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E3300-00-123-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E3300-00-159-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E3300-00-249-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E3300-00-289-0002-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E3300-00-335-0006-01": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "E3300-00-346-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E3300-00-377-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E3345-10-000-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E4350-01-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E4560-00-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E4640-01-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E4700-00-002-0001-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "E4970-00-000-0072-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E5400-00-028-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E5400-00-029-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "E5600-00-002-0013-05": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "E6680-03-000-0232-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Divorce"
+  },
+  "E8000-00-112-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E8000-00-113-0007-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "E8000-00-114-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E8000-00-116-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E8000-00-128-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E8000-00-129-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "E8100-00-003-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "E8100-00-004-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Judgment or tax lien"
+  },
+  "E8100-00-006-0014-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "E8500-00-00C-0000-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "F1050-01-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "F1050-01-000-0050-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "F1580-00-000-0027-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "F1800-00-004-0010-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "F1800-00-006-0007-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "F2100-00-012-0005-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "F2100-00-021-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "F3450-00-145-0012-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "F3450-00-158-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "F3450-00-160-0013-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "F3750-00-000-0061-03": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "F3930-00-000-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "F5250-00-001-0013-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "F5270-00-000-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "F7200-00-102-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "G0800-00-001-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "G0800-00-018-0006-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "G0900-01-002-0004-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "G2500-00-002-0011-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "G4000-00-000-0010-00": {
+   "added": "2026-12-31",
+   "why": "Lawsuit on property + Owner lives elsewhere"
+  },
+  "G4599-00-000-0003-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "G4599-00-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "G5046-00-000-0031-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Judgment or tax lien"
+  },
+  "G5900-01-004-0049-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "G6770-01-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "G7000-02-000-0025-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "G8400-00-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "G9100-00-003-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "G9400-00-004-0033-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "G9700-00-003-0005-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere + Judgment or tax lien"
+  },
+  "H0300-00-000-0042-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "H0450-00-095-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "H0900-00-007-0010-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Other lien"
+  },
+  "H0900-00-009-0000-21": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H0900-00-011-0015-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "H1850-00-167-0016-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H1850-00-168-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "H1850-00-175-0016-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H1850-00-178-0018-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H1966-00-000-0020-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "H2400-00-000-0002-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H2500-00-060-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H2650-00-001-0045-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "H2650-00-004-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H2650-00-022-0009-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "H2650-00-022-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H3020-00-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H3055-00-007-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "H3450-00-000-0027-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H3830-00-000-0145-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H3944-00-000-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "H5000-00-009-0011-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "H5244-00-000-0014-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "I2000-02-000-0031-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "I4046-00-000-0022-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "I4046-00-000-0024-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "J0150-00-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "J2160-01-000-0011-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "J2355-00-000-0055-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "K2400-00-000-0026-31": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "K2400-00-000-0325-17": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "K2400-00-000-0340-21": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "K2750-03-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "K4800-00-001-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "K4800-00-004-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "K8600-00-000-0016-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L0650-02-006-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L0800-00-001-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L0800-00-032-0004-07": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L1066-02-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L1069-03-000-0074-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L1170-00-000-0086-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L1351-00-003-000E-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "L1600-00-002-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L2121-02-000-0086-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L2213-02-000-0055-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L2300-00-00A-0006-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L2490-01-002-0008-10": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L2500-00-000-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L2847-00-000-0056-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L2847-00-000-0073-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L2848-00-000-0027-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L3164-04-000-0035-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L3164-07-000-0033-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L3165-03-000-0045-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L3169-00-000-0088-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L3186-03-000-0307-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L3200-00-003-0018-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L3351-00-000-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L3352-03-000-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L3390-01-000-0056-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L3700-02-008-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L3840-00-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L4350-00-00E-0002-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L4700-00-000-0049-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L5250-00-002-0001-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L5250-00-006-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L5260-01-000-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L5840-00-000-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L6100-00-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L6150-00-000-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L6155-00-000-0013-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "L6220-00-000-0121-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L6225-5A-000-0068-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "L6225-5B-000-0127-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L6255-01-002-0022-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L6360-00-000-0065-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L6453-00-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L6453-00-000-0030-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "L6453-00-000-0046-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L6453-00-000-0080-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "L6550-00-001-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L6700-00-002-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "L6700-00-004-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L6700-00-006-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "L6700-00-008-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "L6700-00-021-0007-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "M0350-00-002-0025-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "M2150-00-001-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "M2558-01-000-0057-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "M2558-01-000-0100-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "M3050-02-006-0018-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "M3175-1B-006-0001-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "M3550-00-054-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M3550-00-065-0013-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "M3550-00-104-0019-10": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M3550-00-134-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M3550-00-146-0025-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M3550-00-153-1004-10": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure + Owner lives elsewhere"
+  },
+  "M3748-01-000-0008-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "M4660-00-000-0114-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "M4750-00-005-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M5200-00-081-0011-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "M5790-01-000-0077-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Divorce"
+  },
+  "M5942-02-000-0151-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "M5947-01-000-0050-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "M5947-02-000-0118-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "M5948-00-000-0028-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "M5948-00-000-0037-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "M7003-01-000-0069-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "N3025-01-000-0088-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "N4200-01-002-0004-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "N5400-00-018-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "N6720-02-000-0117-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "O2005-02-000-0054-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "O2700-03-000-0041-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "O2700-05-000-0045-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "O2700-05-000-0088-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "O7900-00-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P0070-00-000-0010-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P1000-04-000-0454-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P2150-02-000-0024-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P2750-01-000-0141-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P3000-03-000-000A-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P3112-02-000-0026-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Judgment or tax lien"
+  },
+  "P3900-02-000-0049-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P5200-00-004-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P5260-00-000-0094-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure + Behind on taxes"
+  },
+  "P6200-00-00Q-0000-13": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P6200-00-00R-0000-18": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "P6322-00-000-0002-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P6400-00-008-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "P6400-00-008-0015-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P6400-00-018-0013-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P6400-00-018-0014-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "P6400-00-019-0025-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P6400-00-069-0001-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P6451-01-000-0030-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P7170-01-011-0031-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "P7170-01-015-0016-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P7170-01-044-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P7170-02-010-0034-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P7170-02-011-0011-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P7170-02-011-0030-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "P7170-04-006-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P7170-06-001-0002-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P7170-08-037-0033-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P7170-13-035-0031-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P7170-13-051-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P7170-14-027-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P7170-14-027-0013-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P7170-14-027-0037-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "P7170-14-027-0045-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Divorce"
+  },
+  "P7170-15-029-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P8110-00-000-0060-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Judgment or tax lien"
+  },
+  "P8500-00-000-0245-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P8900-02-005-0009-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "P9276-02-000-0154-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "P9286-01-000-0045-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "Q2000-02-009-0025-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "Q3000-00-001-0006-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "Q7010-02-000-0093-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Lawsuit on property + City lien"
+  },
+  "R0212-00-000-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "R0410-01-000-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "R0700-00-005-0011-02": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "R0935-01-000-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "R1100-00-001-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "R1300-00-000-0024-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "R1321-01-000-0043-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "R1420-02-000-0038-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "R1420-03-000-0041-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "R3230-00-000-0138-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "R3750-01-002-000B-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "R4180-00-000-0043-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "R4300-02-000-0031-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "R5400-00-068-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S0353-01-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure + Owner lives elsewhere"
+  },
+  "S0353-02-000-0206-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S0558-02-000-0175-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S0610-01-000-0087-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S0669-10-002-0172-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "S1100-00-009-0017-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S1540-00-000-0001-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "S1545-00-000-0012-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S1545-00-000-0032-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S1650-02-000-0056-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S1650-02-000-0057-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S1810-03-000-0043-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S2150-00-004-0022-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S2353-01-000-0011-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Judgment or tax lien"
+  },
+  "S2370-00-000-0040-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S2450-00-000-0044-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S2462-01-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S2462-01-000-0010-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "S2548-00-000-0084-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S2650-01-000-0045-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S2950-00-000-0378-34": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Lawsuit on property"
+  },
+  "S2973-03-000-0090-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S3011-00-000-0062-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S3460-01-001-0005-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S3460-02-005-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S3974-01-000-0128-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S3974-02-000-0180-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S3974-02-000-0181-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S3975-01-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S3975-04-000-0414-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S3975-04-000-0462-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S3975-04-000-0497-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S4040-00-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S4080-00-000-0029-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "S4100-00-002-0016-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S4150-01-003-0019-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S4225-02-000-0051-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S4470-02-000-0037-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S4770-00-000-0194-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "S5250-01-45A-0017-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S5278-00-000-0018-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S5278-00-000-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S5447-00-000-0229-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "S5500-00-002-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S6000-00-005-0021-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S6350-00-00B-0026-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "S6830-00-000-0148-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "S6915-00-000-0052-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "S7679-00-000-0058-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T0108-00-000-0100-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T0940-02-000-0041-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T0940-02-000-0125-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T1300-00-005-0013-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T2000-00-000-0002-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T2000-00-000-0003-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T2100-00-254-0005-25": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "T2100-00-277-0012-15": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T2200-00-007-0019-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T2421-00-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T3055-02-000-0114-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T4755-00-000-0023-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T5200-00-002-0012-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T5250-02-017-0030-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "T5265-00-000-0015-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "T5270-00-000-0105-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T5438-02-006-0031-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T5800-00-000-0033-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T5900-02-022-0001-12": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T6010-01-000-0001-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Judgment or tax lien"
+  },
+  "T6075-01-000-0020-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T6250-02-000-0060-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T6800-00-000-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "T6840-00-000-0000-01": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "T6840-00-000-0000-02": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "T6840-00-000-0045-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Divorce"
+  },
+  "T6845-00-000-0010-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Divorce"
+  },
+  "T6863-01-000-0002-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "T7500-00-000-0032-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "T8250-00-096-0016-00": {
+   "added": "2026-12-31",
+   "why": "Lawsuit on property + Owner lives elsewhere"
+  },
+  "T8565-00-000-0009-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "T8565-00-000-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "U0500-01-002-0061-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "V0250-00-000-0036-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure + Owner lives elsewhere"
+  },
+  "V0355-01-000-0033-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "V0560-00-000-000B-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V0568-00-000-0035-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "V2322-00-000-0021-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V2500-00-003-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V2770-02-000-010A-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V3054-00-000-0054-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "V3220-00-000-0031-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V3314-00-000-0061-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V3440-04-000-0425-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "V3555-00-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "V3590-02-000-0032-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Divorce"
+  },
+  "V3690-01-000-0088-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "V3690-01-000-0097-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  },
+  "V3690-01-000-0110-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere + Other lien"
+  },
+  "V3812-00-000-0025-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "V3851-00-000-0037-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "V4335-01-000-0053-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "V4343-00-000-0035-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Judgment or tax lien"
+  },
+  "V4348-06-000-0618-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "W2400-00-002-0007-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien"
+  },
+  "W2760-00-000-0009-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "W2930-00-000-0042-00": {
+   "added": "2026-12-31",
+   "why": "Pre-foreclosure"
+  },
+  "W4270-02-000-0004-00": {
+   "added": "2026-12-31",
+   "why": "Owner lives elsewhere + Other lien"
+  },
+  "W4400-00-000-0035-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "W4600-01-004-0008-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "W5300-00-000-0006-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "W6600-00-000-0014-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "W7200-00-000-0003-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + Owner lives elsewhere"
+  },
+  "Y3000-00-001-0019-00": {
+   "added": "2026-12-31",
+   "why": "Behind on taxes + City lien + Owner lives elsewhere"
+  },
+  "Y4500-00-012-0009-00": {
+   "added": "2026-12-31",
+   "why": "City lien + Owner lives elsewhere"
+  }
+ },
+ "sources": {
+  "clerk_through": "2026-11-16",
+  "court_through": "2026-10-28"
+ },
+ "stale": [
+  "clerk records stop at 2026-11-16",
+  "court records stop at 2026-10-28"
+ ]
+}
