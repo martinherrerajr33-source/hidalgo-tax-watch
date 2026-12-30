@@ -758,6 +758,8 @@ def main() -> None:
             log(f"CLERK JOB FAILED: {exc!r}")
             st = store.load("state")
             st.setdefault("clerk", {})["last_error"] = traceback.format_exc()[-2500:]
+            st["clerk"]["last_error_at"] = datetime.now(timezone.utc).isoformat()
+            st["clerk"]["last_status"] = "failed"
             store.save("state", st)
             failed.append("clerk")
     if args.job in ("build", "all"):

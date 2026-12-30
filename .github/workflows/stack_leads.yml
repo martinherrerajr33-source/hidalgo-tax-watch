@@ -1,0 +1,51 @@
+name: Stacked Leads
+
+# Builds the high-priority stacked list (output/stacked/) from everything the
+# other jobs collected. Leads found after 7am, or on a weekend, land in the next
+# weekday morning's file.
+
+on:
+  workflow_run:
+    workflows: ["Distress Watch"]
+    types: [completed]
+  schedule:
+    - cron: "23 12 * * 1-5"   # ~6:23am Central on weekdays, in case Distress Watch ran late
+  push:
+    paths:
+      - "input/extra_lists/**"
+      - "stack_leads.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "stack-leads"
+  cancel-in-progress: false
+
+jobs:
+  stack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build the stacked list
+        run: python stack_leads.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/stacked
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Stacked leads: refresh"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          exit 1
