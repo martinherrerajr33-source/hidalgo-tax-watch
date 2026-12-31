@@ -23205,9 +23205,9 @@
  },
  "court:390286": {
   "candidates": [],
-  "confidence": "medium",
+  "confidence": "low",
   "geo_id": "L3140-00-000-0011-00",
-  "method": "name",
+  "method": "rejected-by-tax-office",
   "n_candidates": 1,
   "person": "LUGO LUIS",
   "tried": "2026-11-26"
