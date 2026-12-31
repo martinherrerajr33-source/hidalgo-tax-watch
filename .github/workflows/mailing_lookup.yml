@@ -1,0 +1,50 @@
+name: Mailing Lookup
+
+# Looks up owner mailing addresses for tax-delinquent parcels that have none on file, a few
+# hours a night at a slow pace, and builds output/stacked/absentee_tax_ready.csv
+# (Behind on taxes + Owner lives elsewhere). Stops doing lookups by itself once all are done.
+
+on:
+  schedule:
+    - cron: "41 6 * * *"   # ~12:41am Central
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "Minutes of lookups this run"
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "mailing-lookup"
+  cancel-in-progress: false
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Look up mailing addresses
+        run: python mailing_lookup.py --max-minutes "${{ github.event.inputs.max_minutes || '300' }}" --delay 2.0
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mailing_lookup.json
+          git add -f output/stacked/absentee_tax_ready.csv
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Mailing lookup: absentee tax leads"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          exit 1
