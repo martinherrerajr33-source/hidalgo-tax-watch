@@ -1,0 +1,56 @@
+name: Stacked Leads to ReadyMode
+
+# After each stacked list build, skip trace the new leads with DealMachine and
+# post them to the ReadyMode lead channel for the stacked campaign.
+# Dry run (no credits, nothing sent) until the repo variable STACKED_LIVE is "true".
+
+on:
+  workflow_run:
+    workflows: ["Stacked Leads"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      max_leads:
+        description: "Properties to send this run"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "push-stacked"
+  cancel-in-progress: false
+
+jobs:
+  push:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Skip trace and send to ReadyMode
+        env:
+          DEALMACHINE_API_KEY: ${{ secrets.DEALMACHINE_API_KEY }}
+          READYMODE_POST_URL: ${{ secrets.READYMODE_POST_URL }}
+          STACKED_LIVE: ${{ vars.STACKED_LIVE }}
+          STACKED_MAX_LEADS: ${{ github.event.inputs.max_leads || vars.STACKED_MAX_LEADS }}
+        run: python push_stacked.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f output/stacked
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Stacked leads: sent to ReadyMode"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          exit 1

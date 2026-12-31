@@ -148,3 +148,19 @@ it keeps between runs is in `data/distress/`. The clerk portal throttles bursts
 of searches, so the scraper goes slowly (~20 s per search, 120 searches per
 run by default) and stops cleanly when it detects throttling; the first
 90-day backfill takes a few daily runs to finish.
+
+## Stacked leads to ReadyMode (push_stacked.py)
+
+After each Stacked Leads build, `.github/workflows/push_stacked.yml` skip traces the
+new stacked leads through DealMachine's API and posts each mobile number (no
+landlines, no do-not-call) to a ReadyMode lead channel. Heirship leads are never sent.
+
+Setup, in the repo's Settings > Secrets and variables > Actions:
+- Secret `DEALMACHINE_API_KEY` (dealmachine.com/settings/developer)
+- Secret `READYMODE_POST_URL` (the lead channel's posting URL in ReadyMode)
+- Variable `STACKED_MAX_LEADS` (properties per run, default 150)
+- Variable `STACKED_LIVE` = `true` to really send. Until then every run is a dry run
+  that only writes `output/stacked/readymode_<date>_preview.csv`.
+
+What was sent: `output/stacked/readymode_<date>.csv`; traced with no callable number:
+`output/stacked/no_phone_<date>.csv`; credits used per run: `output/stacked/pushed.json`.
