@@ -287,7 +287,7 @@
   "total_due": 14452.28
  },
  "A0621-01-000-0097-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -296,9 +296,9 @@
   ],
   "owner_mailing": "12603 AVENIDA DULCE MISSION, TX 78574",
   "owner_name": "ZAMORA FRANCISCA MUNOZ & ANDRICK GESSEL",
-  "prior_year_due": 11987.05,
+  "prior_year_due": 12077.6,
   "status": "delinquent",
-  "total_due": 16015.62
+  "total_due": 16106.17
  },
  "A0621-2A-000-0226-00": {
   "checked": "2026-12-30",
@@ -325,7 +325,7 @@
   "total_due": 1651.31
  },
  "A0800-00-000-1076-04": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -413,7 +413,7 @@
   "total_due": 139.37
  },
  "A1200-00-000-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -422,9 +422,9 @@
   ],
   "owner_mailing": "464 UPLAND AVE PONTIAC, MI 48340",
   "owner_name": "SAUCEDA ELISEO",
-  "prior_year_due": 20037.08,
+  "prior_year_due": 20174.82,
   "status": "delinquent",
-  "total_due": 23422.71
+  "total_due": 23560.45
  },
  "A1295-01-000-0013-00": {
   "checked": "2026-12-28",
@@ -625,7 +625,7 @@
   "total_due": 0.0
  },
  "A1800-00-025-0003-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -675,7 +675,7 @@
   "total_due": 0.0
  },
  "A1800-00-032-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -763,7 +763,7 @@
   "total_due": 752.2
  },
  "A1800-00-043-0002-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DEFERRAL\nHOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -875,7 +875,7 @@
   "total_due": 8031.4
  },
  "A1800-00-061-0012-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -1157,7 +1157,7 @@
   "total_due": 17039.62
  },
  "A3100-00-009-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1166,9 +1166,9 @@
   ],
   "owner_mailing": "505 N MAYBERRY RD MISSION, TX 78572-5663",
   "owner_name": "VITAL BENITO RAMIREZ ET AL",
-  "prior_year_due": 11202.21,
+  "prior_year_due": 11286.68,
   "status": "delinquent",
-  "total_due": 14242.87
+  "total_due": 14327.34
  },
  "A3481-00-000-0004-00": {
   "checked": "2026-12-25",
@@ -1335,7 +1335,7 @@
   "total_due": 1144.78
  },
  "A4400-00-000-0004-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -1361,7 +1361,7 @@
   "total_due": 7397.32
  },
  "A5300-00-001-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -1540,7 +1540,7 @@
   "total_due": 0.0
  },
  "A6700-04-000-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -1670,7 +1670,7 @@
   "total_due": 2366.41
  },
  "B0300-00-012-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -1720,7 +1720,7 @@
   "total_due": 1826.94
  },
  "B0300-00-022-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -1756,7 +1756,7 @@
   "total_due": 1022.16
  },
  "B0300-00-027-0024-05": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -1765,9 +1765,9 @@
   ],
   "owner_mailing": "3310 ELMIRA AVE MCALLEN, TX 78503-7721",
   "owner_name": "SAENZ JOSE RAUL & ALICIA",
-  "prior_year_due": 1220.51,
+  "prior_year_due": 1229.56,
   "status": "delinquent",
-  "total_due": 2944.28
+  "total_due": 2953.33
  },
  "B0300-00-030-0016-00": {
   "checked": "2026-12-26",
@@ -1938,7 +1938,7 @@
   "total_due": 2339.75
  },
  "B1612-02-000-0043-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2024,7 +2024,7 @@
   "total_due": 1503.21
  },
  "B1900-18-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2033,9 +2033,9 @@
   ],
   "owner_mailing": "223 TIFFANY DR MISSION, TX 78574-2018",
   "owner_name": "ZAPATA JOB",
-  "prior_year_due": 10944.87,
+  "prior_year_due": 11030.88,
   "status": "delinquent",
-  "total_due": 16590.52
+  "total_due": 16676.53
  },
  "B1900-23-000-0004-00": {
   "checked": "2026-12-26",
@@ -2126,7 +2126,7 @@
   "total_due": 29728.75
  },
  "B2310-00-001-0102-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2216,16 +2216,16 @@
   "total_due": 1839.03
  },
  "B2400-02-004-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "PO BOX 532 SULLIVAN CITY, TX 78595-0532",
   "owner_name": "TRIMBLE STANTON G",
-  "prior_year_due": 5405.73,
+  "prior_year_due": 5445.88,
   "status": "delinquent",
-  "total_due": 6614.13
+  "total_due": 6654.28
  },
  "B2550-00-000-0346-00": {
   "checked": "2026-12-31",
@@ -2332,7 +2332,7 @@
   "total_due": 205.91
  },
  "B3150-02-005-0023-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2422,7 +2422,7 @@
   "total_due": 2174.28
  },
  "B3333-01-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2640,7 +2640,7 @@
   "total_due": 7056.64
  },
  "B4080-00-000-0036-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -2664,7 +2664,7 @@
   "total_due": 2110.05
  },
  "B4235-01-000-0023-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -2700,16 +2700,16 @@
   "total_due": 2678.56
  },
  "B4235-02-000-0031-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "1313 W POLK AVE STE 17 PHARR, TX 78577-2141",
   "owner_name": "RGV G-V DEVELOPMENT INC",
-  "prior_year_due": 2540.96,
+  "prior_year_due": 2555.05,
   "status": "delinquent",
-  "total_due": 2678.16
+  "total_due": 2692.25
  },
  "B4235-02-000-0032-00": {
   "checked": "2026-12-26",
@@ -2938,7 +2938,7 @@
   "total_due": 5302.79
  },
  "B5015-00-000-0069-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -2947,12 +2947,12 @@
   ],
   "owner_mailing": "88 BUEN CAMINO LN ALAMO, TX 78516-1382",
   "owner_name": "MONDRAGO JULIO & MIRIAM RAMIREZ",
-  "prior_year_due": 8225.91,
+  "prior_year_due": 8292.8,
   "status": "delinquent",
-  "total_due": 16287.19
+  "total_due": 16354.08
  },
  "B5025-00-000-0051-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3094,19 +3094,19 @@
   "total_due": 3949.08
  },
  "B5400-00-002-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "901 E POLK AVE PHARR, TX 78577-3317",
   "owner_name": "ENRIQUEZ JOSE S JR & JUANITA S",
-  "prior_year_due": 5322.84,
+  "prior_year_due": 5341.1,
   "status": "delinquent",
-  "total_due": 5882.03
+  "total_due": 5900.29
  },
  "B5400-00-002-0003-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -3115,24 +3115,24 @@
   ],
   "owner_mailing": "5940 N CYNTHIA ST MCALLEN, TX 78504-1807",
   "owner_name": "GARZA LORENA",
-  "prior_year_due": 21912.1,
+  "prior_year_due": 22069.12,
   "status": "delinquent",
-  "total_due": 26358.7
+  "total_due": 26515.72
  },
  "B5400-00-002-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1001 E POLK AVE PHARR, TX 78577-3315",
   "owner_name": "GARZA RICARDA & ISAURO",
-  "prior_year_due": 24259.28,
+  "prior_year_due": 24302.62,
   "status": "delinquent",
-  "total_due": 24677.49
+  "total_due": 24720.83
  },
  "B5400-00-002-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3141,9 +3141,9 @@
   ],
   "owner_mailing": "510 W BELMONT AVE APT 208 CHICAGO, IL 60657-4622",
   "owner_name": "PENA ANTONIO A ET AL",
-  "prior_year_due": 34251.53,
+  "prior_year_due": 34466.69,
   "status": "delinquent",
-  "total_due": 37570.29
+  "total_due": 37785.45
  },
  "B5400-00-002-0014-00": {
   "checked": "2026-12-26",
@@ -3244,7 +3244,7 @@
   "total_due": 17094.74
  },
  "C0300-00-189-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3268,7 +3268,7 @@
   "total_due": 724.45
  },
  "C0300-00-191-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3277,9 +3277,9 @@
   ],
   "owner_mailing": "101 E BRADY ST PHARR, TX 78577-1830",
   "owner_name": "MANCHA JOSE & CONSUELO",
-  "prior_year_due": 12368.13,
+  "prior_year_due": 12460.24,
   "status": "delinquent",
-  "total_due": 15687.76
+  "total_due": 15779.87
  },
  "C0300-00-192-0011-00": {
   "checked": "2026-12-26",
@@ -3306,7 +3306,7 @@
   "total_due": 2946.4
  },
  "C0348-00-000-0072-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3318,7 +3318,7 @@
   "total_due": 1365.44
  },
  "C0600-00-001-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3354,7 +3354,7 @@
   "total_due": 2331.76
  },
  "C0635-00-000-0063-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3366,16 +3366,16 @@
   "total_due": 1647.4
  },
  "C0635-02-000-0095-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "3401 LIMONEROS ST MISSION, TX 78572-1919",
   "owner_name": "GUEVARA VICTOR A VASQUEZ",
-  "prior_year_due": 2135.54,
+  "prior_year_due": 2152.45,
   "status": "delinquent",
-  "total_due": 3928.3
+  "total_due": 3945.21
  },
  "C0637-00-000-0041-00": {
   "checked": "2026-12-30",
@@ -3534,7 +3534,7 @@
   "total_due": 2190.03
  },
  "C0830-00-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3602,7 +3602,7 @@
   "total_due": 20240.18
  },
  "C1180-02-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3638,7 +3638,7 @@
   "total_due": 3345.9
  },
  "C1265-00-000-0023-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3674,7 +3674,7 @@
   "total_due": 0.0
  },
  "C1400-00-032-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -3840,7 +3840,7 @@
   "total_due": 2762.18
  },
  "C1535-03-000-0035-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -3852,7 +3852,7 @@
   "total_due": 1048.25
  },
  "C1613-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3864,7 +3864,7 @@
   "total_due": 0.0
  },
  "C1614-00-000-0053-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -3902,7 +3902,7 @@
   "total_due": 8885.8
  },
  "C1623-00-000-0021-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -3911,9 +3911,9 @@
   ],
   "owner_mailing": "5704 REDBIRD ST EDINBURG, TX 78542-6358",
   "owner_name": "GUARDIOLA CIRIACO",
-  "prior_year_due": 7784.64,
+  "prior_year_due": 7842.31,
   "status": "delinquent",
-  "total_due": 10703.49
+  "total_due": 10761.16
  },
  "C1626-02-000-0043-00": {
   "checked": "2026-12-31",
@@ -3992,7 +3992,7 @@
   "total_due": 1686.02
  },
  "C1825-04-000-0440-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4054,7 +4054,7 @@
   "total_due": 3760.42
  },
  "C2105-03-000-0022-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4063,9 +4063,9 @@
   ],
   "owner_mailing": "507 NORTH 5TH ST DONNA, TX 78537-4801",
   "owner_name": "ESQUIVEL ERIKA JEANNETTE",
-  "prior_year_due": 5661.93,
+  "prior_year_due": 5705.13,
   "status": "delinquent",
-  "total_due": 7563.18
+  "total_due": 7606.38
  },
  "C2200-00-002-0009-00": {
   "checked": "2026-12-30",
@@ -4104,7 +4104,7 @@
   "total_due": 0.0
  },
  "C2246-01-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4262,7 +4262,7 @@
   "total_due": 35359.01
  },
  "C2683-00-000-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4302,16 +4302,16 @@
   "total_due": 7706.3
  },
  "C2900-00-000-0020-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "828 NE 104TH ST SEATTLE, WA 98125-7428",
   "owner_name": "VAQUERA JULIA ETAL",
-  "prior_year_due": 9543.73,
+  "prior_year_due": 9612.09,
   "status": "delinquent",
-  "total_due": 11336.33
+  "total_due": 11404.69
  },
  "C2950-01-000-0029-00": {
   "checked": "2027-01-01",
@@ -4326,7 +4326,7 @@
   "total_due": 0.0
  },
  "C2950-02-000-0034-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4454,7 +4454,7 @@
   "total_due": 8311.46
  },
  "C4439-01-000-0085-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4592,7 +4592,7 @@
   "total_due": 2434.7
  },
  "C4700-00-019-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4642,7 +4642,7 @@
   "total_due": 0.0
  },
  "C4850-01-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4746,7 +4746,7 @@
   "total_due": 3032.89
  },
  "C6000-04-001-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -4770,7 +4770,7 @@
   "total_due": 1197.11
  },
  "C6160-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -4886,7 +4886,7 @@
   "total_due": 2588.57
  },
  "C6750-00-003-0016-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5002,7 +5002,7 @@
   "total_due": 56356.39
  },
  "C7000-00-006-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5014,7 +5014,7 @@
   "total_due": 185.44
  },
  "C7000-00-006-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5120,7 +5120,7 @@
   "total_due": 2975.73
  },
  "C7130-01-000-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5132,7 +5132,7 @@
   "total_due": 0.0
  },
  "C7130-02-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5258,7 +5258,7 @@
   "total_due": 1789.47
  },
  "C7500-00-001-0026-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5325,7 +5325,7 @@
   "total_due": 7843.09
  },
  "C7800-00-004-0019-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5511,7 +5511,7 @@
   "total_due": 19.46
  },
  "C9050-00-002-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5520,12 +5520,12 @@
   ],
   "owner_mailing": "1757 CINDY LN CONROE, TX 77304-5183",
   "owner_name": "ROSAS GLORIA ARACELI",
-  "prior_year_due": 16566.91,
+  "prior_year_due": 16690.87,
   "status": "delinquent",
-  "total_due": 20524.24
+  "total_due": 20648.2
  },
  "C9100-00-000-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5639,7 +5639,7 @@
   "total_due": 298.61
  },
  "C9450-00-000-0032-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -5717,7 +5717,7 @@
   "total_due": 4476.1
  },
  "C9600-01-002-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -5729,7 +5729,7 @@
   "total_due": 2061.89
  },
  "C9600-02-004-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -5753,16 +5753,16 @@
   "total_due": 520.66
  },
  "C9650-00-001-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "PO BOX 178 EDINBURG, TX 78540-0178",
   "owner_name": "HIDALGO COUNTY TRUSTEE",
-  "prior_year_due": 130012.16,
+  "prior_year_due": 130475.31,
   "status": "delinquent",
-  "total_due": 130012.16
+  "total_due": 130475.31
  },
  "C9800-00-002-0005-65": {
   "checked": "2027-01-01",
@@ -6021,7 +6021,7 @@
   "total_due": 13800.38
  },
  "D2949-02-000-0201-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6061,7 +6061,7 @@
   "total_due": 18427.63
  },
  "D2949-03-000-0313-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6111,7 +6111,7 @@
   "total_due": 3097.38
  },
  "D3010-04-000-0081-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6161,7 +6161,7 @@
   "total_due": 0.0
  },
  "D4000-00-004-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -6199,7 +6199,7 @@
   "total_due": 11086.12
  },
  "D4100-00-000-0031-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6584,7 +6584,7 @@
   "total_due": 42667.59
  },
  "E0100-03-00B-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -6715,7 +6715,7 @@
   "total_due": 1629.5
  },
  "E1700-02-000-0123-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -6791,7 +6791,7 @@
   "total_due": 5610.64
  },
  "E2600-00-00B-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -6800,9 +6800,9 @@
   ],
   "owner_mailing": "815 ORANGE AVE WESLACO, TX 78596-7118",
   "owner_name": "REYNA GUILLERMO & BRO",
-  "prior_year_due": 10779.63,
+  "prior_year_due": 10852.73,
   "status": "delinquent",
-  "total_due": 12560.18
+  "total_due": 12633.28
  },
  "E2600-00-00B-0012-00": {
   "checked": "2026-12-26",
@@ -6843,7 +6843,7 @@
   "total_due": 0.0
  },
  "E3000-00-000-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -6852,9 +6852,9 @@
   ],
   "owner_mailing": "PO BOX 442 EDCOUCH, TX 78538-0442",
   "owner_name": "VARGAS RUBY",
-  "prior_year_due": 3900.33,
+  "prior_year_due": 3929.1,
   "status": "delinquent",
-  "total_due": 5040.37
+  "total_due": 5069.14
  },
  "E3100-00-011-0009-00": {
   "checked": "2026-12-31",
@@ -6949,7 +6949,7 @@
   "total_due": 15712.77
  },
  "E3300-00-098-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7073,7 +7073,7 @@
   "total_due": 15633.27
  },
  "E3300-00-168-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7251,7 +7251,7 @@
   "total_due": 16149.58
  },
  "E3300-00-335-0006-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7384,7 +7384,7 @@
   "total_due": 1135.62
  },
  "E3345-95-000-0021-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7393,9 +7393,9 @@
   ],
   "owner_mailing": "610 E ELDORA LOT #140 PHARR, TX 78577-7529",
   "owner_name": "CHERETY VERONICA",
-  "prior_year_due": 2519.97,
+  "prior_year_due": 2537.55,
   "status": "delinquent",
-  "total_due": 2750.85
+  "total_due": 2768.43
  },
  "E3480-00-000-0025-00": {
   "checked": "2026-12-26",
@@ -7436,7 +7436,7 @@
   "total_due": 6661.85
  },
  "E4050-02-016-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7448,7 +7448,7 @@
   "total_due": 424.54
  },
  "E4135-00-000-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7596,7 +7596,7 @@
   "total_due": 3518.16
  },
  "E4395-01-000-0066-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7622,7 +7622,7 @@
   "total_due": 10066.81
  },
  "E4552-00-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7631,9 +7631,9 @@
   ],
   "owner_mailing": "725 E 27TH ST WESLACO, TX 78596-8103",
   "owner_name": "TURRUBRIATES HILDA",
-  "prior_year_due": 2053.63,
+  "prior_year_due": 2068.28,
   "status": "delinquent",
-  "total_due": 2413.72
+  "total_due": 2428.37
  },
  "E4560-00-000-0023-00": {
   "checked": "2027-01-01",
@@ -7734,7 +7734,7 @@
   "total_due": 784.45
  },
  "E4826-01-000-0089-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -7760,7 +7760,7 @@
   "total_due": 19778.46
  },
  "E4940-02-000-0024-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -7769,9 +7769,9 @@
   ],
   "owner_mailing": "1719 W 26TH 1/2 ST MISSION, TX 78574-8234",
   "owner_name": "MIRANDA-MORALES JUAN",
-  "prior_year_due": 4461.34,
+  "prior_year_due": 4494.83,
   "status": "delinquent",
-  "total_due": 6074.88
+  "total_due": 6108.37
  },
  "E4970-00-000-0072-00": {
   "checked": "2026-12-31",
@@ -7936,7 +7936,7 @@
   "total_due": 41841.35
  },
  "E5600-00-002-0013-05": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8032,19 +8032,19 @@
   "total_due": 0.0
  },
  "E6600-00-001-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "335 S HOLLAND AVE MISSION, TX 78572-6132",
   "owner_name": "SANCHEZ HERMELINDO & ELIZABETH",
-  "prior_year_due": 3472.1,
+  "prior_year_due": 3500.32,
   "status": "delinquent",
-  "total_due": 6838.7
+  "total_due": 6866.92
  },
  "E6600-00-005-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8058,7 +8058,7 @@
   "total_due": 2776.27
  },
  "E6600-00-005-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8132,7 +8132,7 @@
   "total_due": 0.0
  },
  "E7000-02-000-0022-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8306,16 +8306,16 @@
   "total_due": 1443.6
  },
  "E8000-00-112-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1103 S SUGAR RD PHARR, TX 78577-4442",
   "owner_name": "CARRANZA PETRA ET AL",
-  "prior_year_due": 3275.83,
+  "prior_year_due": 3301.36,
   "status": "delinquent",
-  "total_due": 4734.83
+  "total_due": 4760.36
  },
  "E8000-00-113-0007-00": {
   "checked": "2026-12-29",
@@ -8354,16 +8354,16 @@
   "total_due": 1822.31
  },
  "E8000-00-116-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "MARIA E LEAL 130 N FIR ST PHARR, TX 78577-4160",
   "owner_name": "DE LEON REYMUNDO & GUADALUPE LOPEZ",
-  "prior_year_due": 555.34,
+  "prior_year_due": 559.8,
   "status": "delinquent",
-  "total_due": 898.01
+  "total_due": 902.47
  },
  "E8000-00-128-0004-00": {
   "checked": "2026-12-31",
@@ -8380,16 +8380,16 @@
   "total_due": 12436.9
  },
  "E8000-00-129-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "PO BOX 477 PHARR, TX 78577-1608",
   "owner_name": "RIVERA LIDIA B",
-  "prior_year_due": 5730.62,
+  "prior_year_due": 5771.95,
   "status": "delinquent",
-  "total_due": 7214.03
+  "total_due": 7255.36
  },
  "E8000-00-129-0006-00": {
   "checked": "2026-12-26",
@@ -8404,7 +8404,7 @@
   "total_due": 782.51
  },
  "E8000-00-129-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8442,7 +8442,7 @@
   "total_due": 1557.2
  },
  "E8100-00-006-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8480,7 +8480,7 @@
   "total_due": 9298.07
  },
  "E8250-03-000-0004-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8770,7 +8770,7 @@
   "total_due": 44452.28
  },
  "F1800-00-006-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8896,7 +8896,7 @@
   "total_due": 0.0
  },
  "F3450-00-155-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -8934,7 +8934,7 @@
   "total_due": 0.0
  },
  "F3450-00-160-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -8972,7 +8972,7 @@
   "total_due": 15019.72
  },
  "F3930-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -8981,12 +8981,12 @@
   ],
   "owner_mailing": "815 E SAN DIEGO ST SAN JUAN, TX 78589-3962",
   "owner_name": "SALAZAR JAIME & AURELIA ESCOBEDO",
-  "prior_year_due": 3583.16,
+  "prior_year_due": 3237.89,
   "status": "delinquent",
-  "total_due": 6080.4
+  "total_due": 5735.13
  },
  "F4050-00-010-0000-30": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9062,7 +9062,7 @@
   "total_due": 90371.6
  },
  "F5250-00-001-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9184,7 +9184,7 @@
   "total_due": 1887.04
  },
  "F6900-00-000-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9193,9 +9193,9 @@
   ],
   "owner_mailing": "2019 W ZINNIA AVE ALTON, TX 78573-4203",
   "owner_name": "GUERRERO FRANCISCO & DORA",
-  "prior_year_due": 8521.42,
+  "prior_year_due": 8587.89,
   "status": "delinquent",
-  "total_due": 12356.19
+  "total_due": 12422.66
  },
  "F7050-05-025-0005-02": {
   "checked": "2026-12-31",
@@ -9224,28 +9224,28 @@
   "total_due": 1793.13
  },
  "F7200-00-101-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "611 W HAWK AVE PHARR, TX 78577-3763",
   "owner_name": "DEGOLLADO MATILDE & MARY JANE",
-  "prior_year_due": 18255.75,
+  "prior_year_due": 18298.0,
   "status": "delinquent",
-  "total_due": 18802.15
+  "total_due": 18844.4
  },
  "F7200-00-101-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "414 E 3RD ST SAN JUAN, TX 78589",
   "owner_name": "CASTILLO ERNESTINA ET AL",
-  "prior_year_due": 71.83,
+  "prior_year_due": 72.42,
   "status": "delinquent",
-  "total_due": 2429.93
+  "total_due": 2430.52
  },
  "F7200-00-102-0019-00": {
   "checked": "2026-12-26",
@@ -9338,7 +9338,7 @@
   "total_due": 4667.85
  },
  "G0030-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9450,7 +9450,7 @@
   "total_due": 66455.09
  },
  "G0900-02-007-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9459,9 +9459,9 @@
   ],
   "owner_mailing": "104 S MISSOURI AVE WESLACO, TX 78596-5926",
   "owner_name": "OLAGUE RAMON & ELOISA",
-  "prior_year_due": 1474.3,
+  "prior_year_due": 1291.36,
   "status": "delinquent",
-  "total_due": 2736.17
+  "total_due": 2553.23
  },
  "G0900-02-009-0004-00": {
   "checked": "2026-12-26",
@@ -9603,7 +9603,7 @@
   "total_due": 41219.68
  },
  "G2300-00-001-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9612,9 +9612,9 @@
   ],
   "owner_mailing": "905 W SMITH ST EDINBURG, TX 78541-2340",
   "owner_name": "JIMENEZ GERARDO ET AL",
-  "prior_year_due": 18613.5,
+  "prior_year_due": 18741.36,
   "status": "delinquent",
-  "total_due": 21541.32
+  "total_due": 21669.18
  },
  "G2300-00-002-0003-00": {
   "checked": "2026-12-31",
@@ -9631,7 +9631,7 @@
   "total_due": 37665.72
  },
  "G2400-00-000-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9640,12 +9640,12 @@
   ],
   "owner_mailing": "901 VISTA HERMOSA ST EDINBURG, TX 78539-6521",
   "owner_name": "PEREZ ONESIMO C",
-  "prior_year_due": 13152.37,
+  "prior_year_due": 13255.39,
   "status": "delinquent",
-  "total_due": 18935.18
+  "total_due": 19038.2
  },
  "G2500-00-002-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9654,9 +9654,9 @@
   ],
   "owner_mailing": "2308 ANACUA CIR EDINBURG, TX 78539-5912",
   "owner_name": "REYNA REYMUNDO",
-  "prior_year_due": 6189.0,
+  "prior_year_due": 6236.94,
   "status": "delinquent",
-  "total_due": 9378.02
+  "total_due": 9425.96
  },
  "G2900-00-000-0002-00": {
   "checked": "2026-12-26",
@@ -9735,7 +9735,7 @@
   "total_due": 11064.67
  },
  "G4100-00-006-0026-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -9847,7 +9847,7 @@
   "total_due": 5441.44
  },
  "G5046-00-000-0031-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -9895,16 +9895,16 @@
   "total_due": 0.0
  },
  "G5200-03-000-0036-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1115 E ELLER AVE PHARR, TX 78577-3309",
   "owner_name": "VELA LEONEL & OLIVIA",
-  "prior_year_due": 17711.45,
+  "prior_year_due": 17745.93,
   "status": "delinquent",
-  "total_due": 18246.39
+  "total_due": 18280.87
  },
  "G5700-00-001-0015-00": {
   "checked": "2026-12-31",
@@ -9987,7 +9987,7 @@
   "total_due": 7985.19
  },
  "G5975-02-000-0146-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -9996,12 +9996,12 @@
   ],
   "owner_mailing": "212 YASMIN ST DONNA, TX 78537-4624",
   "owner_name": "JURADO VICTOR M & ARACELI B",
-  "prior_year_due": 5243.41,
+  "prior_year_due": 5283.34,
   "status": "delinquent",
-  "total_due": 9153.9
+  "total_due": 9193.83
  },
  "G6770-01-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10040,7 +10040,7 @@
   "total_due": 23876.48
  },
  "G7010-01-000-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10114,7 +10114,7 @@
   "total_due": 0.0
  },
  "G7565-00-000-0287-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10202,7 +10202,7 @@
   "total_due": 1265.4
  },
  "G8050-00-000-0168-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10278,7 +10278,7 @@
   "total_due": 9139.02
  },
  "G8950-00-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10356,7 +10356,7 @@
   "total_due": 3305.3
  },
  "G9700-00-002-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10365,12 +10365,12 @@
   ],
   "owner_mailing": "211 SUNRISE LN MISSION, TX 78574-2335",
   "owner_name": "ATILANO YOSELIN Y ALCANTARA",
-  "prior_year_due": 6310.71,
+  "prior_year_due": 6360.1,
   "status": "delinquent",
-  "total_due": 8203.52
+  "total_due": 8252.91
  },
  "G9700-00-003-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10492,7 +10492,7 @@
   "total_due": 17095.57
  },
  "H0435-00-000-0039-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -10558,7 +10558,7 @@
   "total_due": 16428.45
  },
  "H0520-00-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10582,7 +10582,7 @@
   "total_due": 1298.11
  },
  "H0800-00-200-0000-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10594,7 +10594,7 @@
   "total_due": 0.0
  },
  "H0800-00-224-0000-16": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10716,7 +10716,7 @@
   "total_due": 455.89
  },
  "H1200-00-054-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -10927,7 +10927,7 @@
   "total_due": 0.0
  },
  "H2050-02-000-0051-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -10939,7 +10939,7 @@
   "total_due": 6203.35
  },
  "H2400-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -10948,9 +10948,9 @@
   ],
   "owner_mailing": "1002 E STONEGATE DR MISSION, TX 78574-1735",
   "owner_name": "ALVARADO ABIGAIL & MARIA DE LA LUZ TREVI",
-  "prior_year_due": 13302.93,
+  "prior_year_due": 13402.16,
   "status": "delinquent",
-  "total_due": 17249.03
+  "total_due": 17348.26
  },
  "H2457-00-000-0001-00": {
   "checked": "2027-01-01",
@@ -11003,7 +11003,7 @@
   "total_due": 0.0
  },
  "H2650-00-001-0045-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11143,7 +11143,7 @@
   "total_due": 12033.98
  },
  "H2661-00-000-0049-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11179,7 +11179,7 @@
   "total_due": 2279.4
  },
  "H2690-04-000-0457-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11229,7 +11229,7 @@
   "total_due": 1704.71
  },
  "H2900-00-000-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11279,7 +11279,7 @@
   "total_due": 0.0
  },
  "H3055-00-007-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11288,9 +11288,9 @@
   ],
   "owner_mailing": "C/O RAYMUNDO & ISELA SILVA 2605 SAN MARCOS DR ALAMO, TX 78516-9441",
   "owner_name": "BARRERA ANA MARIA",
-  "prior_year_due": 7363.88,
+  "prior_year_due": 7159.5,
   "status": "delinquent",
-  "total_due": 7812.58
+  "total_due": 7159.5
  },
  "H3055-00-008-0008-00": {
   "checked": "2026-12-24",
@@ -11329,7 +11329,7 @@
   "total_due": 4018.3
  },
  "H3450-00-000-0027-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -11367,7 +11367,7 @@
   "total_due": 1165.66
  },
  "H3475-00-018-0000-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11533,7 +11533,7 @@
   "total_due": 931.11
  },
  "H4220-00-000-0008-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11615,7 +11615,7 @@
   "total_due": 26352.26
  },
  "H5000-00-009-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11627,7 +11627,7 @@
   "total_due": 1493.91
  },
  "H5050-00-001-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11691,7 +11691,7 @@
   "total_due": 10883.24
  },
  "H5252-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11847,7 +11847,7 @@
   "total_due": 4911.8
  },
  "I4050-02-001-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -11885,7 +11885,7 @@
   "total_due": 0.0
  },
  "I7050-02-000-0053-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11965,7 +11965,7 @@
   "total_due": 1131.75
  },
  "J1835-03-000-0053-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -11977,7 +11977,7 @@
   "total_due": 2847.76
  },
  "J2001-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "PRORATED-EXXV",
   "found": true,
   "homestead": false,
@@ -11989,16 +11989,16 @@
   "total_due": 0.0
  },
  "J2160-01-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "C/O ANGELA GARZA 602 BALTIC AVE EDINBURG, TX 78539",
   "owner_name": "GARZA CORNELIO JR",
-  "prior_year_due": 4843.45,
+  "prior_year_due": 4881.33,
   "status": "delinquent",
-  "total_due": 9613.1
+  "total_due": 9650.98
  },
  "J2160-01-000-0018-00": {
   "checked": "2026-12-31",
@@ -12015,7 +12015,7 @@
   "total_due": 4163.35
  },
  "J2165-00-000-0046-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12041,7 +12041,7 @@
   "total_due": 30879.74
  },
  "J2400-00-016-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12053,7 +12053,7 @@
   "total_due": 0.0
  },
  "J2800-00-000-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12132,16 +12132,16 @@
   "total_due": 8372.41
  },
  "J5700-00-005-0002-02": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "FIDEL LOPEZ JR 218 FRESNO DR EDINBURG, TX 78542-7345",
   "owner_name": "LOPEZ FIDEL",
-  "prior_year_due": 1468.86,
+  "prior_year_due": 1480.82,
   "status": "delinquent",
-  "total_due": 6548.53
+  "total_due": 6560.49
  },
  "J5700-00-006-0004-25": {
   "checked": "2026-12-26",
@@ -12303,7 +12303,7 @@
   "total_due": 3590.57
  },
  "K0600-02-005-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12343,16 +12343,16 @@
   "total_due": 11956.2
  },
  "K2400-00-000-0053-11": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "4603 S BUSINESS HIGHWAY 281 EDINBURG, TX 78539-7837",
   "owner_name": "SANCHEZ AMALIA",
-  "prior_year_due": 52944.96,
+  "prior_year_due": 53048.09,
   "status": "delinquent",
-  "total_due": 54110.36
+  "total_due": 54213.49
  },
  "K2400-00-000-0073-13": {
   "checked": "2026-12-29",
@@ -12409,7 +12409,7 @@
   "total_due": 2860.06
  },
  "K2400-00-000-0221-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12609,7 +12609,7 @@
   "total_due": 6047.47
  },
  "K6240-00-000-0032-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -12621,7 +12621,7 @@
   "total_due": 1400.65
  },
  "K6400-00-000-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12763,7 +12763,7 @@
   "total_due": 15018.79
  },
  "L0250-00-063-0002-06": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -12905,7 +12905,7 @@
   "total_due": 1583.99
  },
  "L0750-02-000-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -12914,9 +12914,9 @@
   ],
   "owner_mailing": "313 S 5TH ST DONNA, TX 78537-3084",
   "owner_name": "TORRES JULIO C & JULIA E",
-  "prior_year_due": 13857.63,
+  "prior_year_due": 13965.11,
   "status": "delinquent",
-  "total_due": 17847.32
+  "total_due": 17954.8
  },
  "L0800-00-001-0004-00": {
   "checked": "2026-12-26",
@@ -13274,7 +13274,7 @@
   "total_due": 898.2
  },
  "L1150-00-000-0012-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13328,7 +13328,7 @@
   "total_due": 0.0
  },
  "L1300-00-000-0103-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -13366,7 +13366,7 @@
   "total_due": 0.0
  },
  "L1351-00-003-000E-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -13756,7 +13756,7 @@
   "total_due": 12274.0
  },
  "L2490-01-002-0008-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -13844,16 +13844,16 @@
   "total_due": 0.0
  },
  "L2700-02-001-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "22200 LANE RD EDINBURG, TX 78541-6582",
   "owner_name": "ROBLES MELQUIADES",
-  "prior_year_due": 371.11,
+  "prior_year_due": 374.28,
   "status": "delinquent",
-  "total_due": 803.69
+  "total_due": 806.86
  },
  "L2700-02-001-0006-00": {
   "checked": "2026-12-30",
@@ -13868,16 +13868,16 @@
   "total_due": 0.0
  },
  "L2800-00-002-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "905 N 27 1/2 ST MCALLEN, TX 78501",
   "owner_name": "SOZA RICARDO",
-  "prior_year_due": 1217.19,
+  "prior_year_due": 1227.1,
   "status": "delinquent",
-  "total_due": 2208.07
+  "total_due": 2217.98
  },
  "L2845-01-000-0012-00": {
   "checked": "2026-12-26",
@@ -13918,7 +13918,7 @@
   "total_due": 0.0
  },
  "L2847-00-000-0073-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14038,7 +14038,7 @@
   "total_due": 5347.94
  },
  "L3100-00-00A-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14158,7 +14158,7 @@
   "total_due": 1802.79
  },
  "L3164-07-000-0033-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14350,7 +14350,7 @@
   "total_due": 1139.05
  },
  "L3183-00-000-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14438,16 +14438,16 @@
   "total_due": 1401.63
  },
  "L3200-00-003-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "732 E 9TH ST MERCEDES, TX 78570-3248",
   "owner_name": "MARTINEZ MARIA",
-  "prior_year_due": 1818.0,
+  "prior_year_due": 1832.79,
   "status": "delinquent",
-  "total_due": 5160.13
+  "total_due": 5174.92
  },
  "L3200-00-005-0008-00": {
   "checked": "2027-01-01",
@@ -14512,7 +14512,7 @@
   "total_due": 0.0
  },
  "L3340-00-000-0043-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -14576,7 +14576,7 @@
   "total_due": 1941.14
  },
  "L3352-03-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14624,7 +14624,7 @@
   "total_due": 5779.1
  },
  "L3355-00-000-0087-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14688,7 +14688,7 @@
   "total_due": 10500.65
  },
  "L3387-00-000-0038-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -14836,7 +14836,7 @@
   "total_due": 0.0
  },
  "L3840-00-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -14950,16 +14950,16 @@
   "total_due": 10405.15
  },
  "L4700-00-000-0026-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "2532 LINDBERG AVE MCALLEN, TX 78501-7731",
   "owner_name": "GONZALEZ PEDRO & MA DE LOS ANGELES",
-  "prior_year_due": 391.29,
+  "prior_year_due": 392.86,
   "status": "delinquent",
-  "total_due": 774.64
+  "total_due": 776.21
  },
  "L4700-00-000-0049-00": {
   "checked": "2026-12-31",
@@ -15104,7 +15104,7 @@
   "total_due": 0.0
  },
  "L5190-00-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15128,7 +15128,7 @@
   "total_due": 0.0
  },
  "L5250-00-006-0012-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15137,9 +15137,9 @@
   ],
   "owner_mailing": "225 E BELL AVE PHARR, TX 78577-3924",
   "owner_name": "CASTELLANOS HILARIA L",
-  "prior_year_due": 8514.81,
+  "prior_year_due": 8578.1,
   "status": "delinquent",
-  "total_due": 10637.89
+  "total_due": 10701.18
  },
  "L5260-01-000-0002-00": {
   "checked": "2027-01-01",
@@ -15154,7 +15154,7 @@
   "total_due": 3723.15
  },
  "L5260-01-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -15230,7 +15230,7 @@
   "total_due": 5043.03
  },
  "L5550-00-000-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -15259,7 +15259,7 @@
   "total_due": 58490.03
  },
  "L5620-00-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15326,7 +15326,7 @@
   "total_due": 30636.13
  },
  "L5827-00-000-0012-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15442,7 +15442,7 @@
   "total_due": 11590.12
  },
  "L5965-02-000-0130-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15490,16 +15490,16 @@
   "total_due": 290.83
  },
  "L6050-00-000-0322-22": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "3106 N 46TH ST MCALLEN, TX 78501-6501",
   "owner_name": "MATA MANUEL JR & BEATRIZ C LIVING TRUST",
-  "prior_year_due": 19268.55,
+  "prior_year_due": 19421.25,
   "status": "delinquent",
-  "total_due": 28173.05
+  "total_due": 28325.75
  },
  "L6050-00-000-0354-75": {
   "active_lawsuits": "None\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n.pendingPayments { margin-left: 15px; }\r\n.pendingPayments th, .pendingPayments td { vertical-align: top; text-align: left; xfont-size: 12px; } \r\n.pendingPayments th { font-size: 11px; font-weight: normal; padding-top: 5px; font-style: italic; } \r\n.pendingPayments .date { width: 80px; min-width: 80px; } \r\n.pendingPayments .amount { width: 80px; min-width: 80px; text-align: right; padding-right: 10px; } \r\n.pendingPayments .hasPendingPayment {color: red} \r\n#scheduledPayments th.amount { padding-right: 4px; } \r\n\r\nPending\r\nCredit Card or eCheck\r\nPayments:\r\n\n\r\n\r\nNo Payment Pending\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nCredit/debit card payments will take 4-5 business days to post. A convenience fee will be added if you pay by credit card.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\n(Pay single or multiple accounts by eCheck. Pay now or schedule future payments without a convenience fee.) \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\n\n\r\n\r\n\r\n\r\n\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRegister for Certified Statements by E-mail\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nGross Value: $129,312 \r\nLand Value: $129,312 \r\nImprovement Value: $0 \r\n\r\nCapped Value: $0 \r\nAgricultural Value: $781 \r\n\r\nExemptions:\nNone \r\n\r\n\r\n\r\nExemption and Tax Rate Information \r\n\n\r\n\n\r\n\n\r\n\r\nTaxes Due Detail by Year and Jurisdiction \r\n\n\r\n\n\r\n\n\r\n\r\nPayment Information \r\n\r\n\n\r\n\n\r\n\n\r\n\r\nPrint a Current Tax Statement \r\n\n\r\n\n\r\n\n\r\nRegister to Receive Electronic Tax Statements \r\n-->\r\n\r\n\r\n\r\n\r\n\r\n\r\nClick \r\nHere to see your estimated amount due for a different date. You \r\ncan see this information by year and by both year and jurisdiction. \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\n\r\n\r\n\r\nTerms of Use \r\nPrivacy Policy \r\n\n\r\n\r\n\r\n\r\n\r\n\r\nThe Tax Office makes no representations as to the accuracy or reliability of any information accessed from its computer data base. The Tax Office, its officers, agents, employees and representatives shall not be liable for the information posted on the Tax Office Website in connection with any actions losses, damages, claims or liability in any way related to use of, distribution of or reliance upon such information.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHIDALGO COUNTY TAX OFFICE\n\r\nPO BOX 178\n\r\nEDINBURG, TEXAS 78540\n\r\n(956) 318-2157\n\r\nYou may also e-mail the office.\r\n\r\n\r\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n©Appraisal & Collection Technologies. \r\nAll rights reserved. \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTerms of Use:\r\nThis webpage is designed for individual taxpayers to research and pay their property taxes. ACT depends upon its own and third party computer systems to provide timely property tax information. As a condition of your use of this webpage and/or by submitting a query on this webpage, you agree and warrant to ACT that you will not use this webpage for any purpose that is unlawful or prohibited by these terms. You may not use this webpage in any manner which could damage, disable, overburden, or impair this webpage or interfere with any other party's use and enjoyment of this webpage. Occasionally, these computer systems are subjected to exceptional volumes of incoming data, service requests, processes, and electronic mail messages that result in significant degradation of system processing and response time. Regardless of the reason, in those instances when there is system performance degradation, ACT reserves the right, in its sole discretion, to filter or block electronic messages, data and/or processes originating from or traveling to the identified sources of the high volume, automated, electronic traffic. ACT further reserves the right to permanently filter or block repeated sources of high volume, automated, electronic traffic. The unauthorized use of this webpage may give rise to a claim for damages and/or injunctive relief. \r\n\r\n\r\n\r\n\r\n-->",
@@ -15542,7 +15542,7 @@
   "total_due": 9335.79
  },
  "L6115-00-000-0058-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15592,7 +15592,7 @@
   "total_due": 6224.71
  },
  "L6125-00-000-0060-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15628,19 +15628,19 @@
   "total_due": 1797.84
  },
  "L6150-00-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "5018 RETAMA ST EDINBURG, TX 78541-1917",
   "owner_name": "SANCHEZ OSCAR & MARIA SUSANA GONZALEZ DE",
-  "prior_year_due": 6772.96,
+  "prior_year_due": 6825.66,
   "status": "delinquent",
-  "total_due": 9730.47
+  "total_due": 9783.17
  },
  "L6155-00-000-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -15692,7 +15692,7 @@
   "total_due": 1752.95
  },
  "L6225-5A-000-0068-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15804,7 +15804,7 @@
   "total_due": 1147.48
  },
  "L6278-00-000-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15964,7 +15964,7 @@
   "total_due": 1530.09
  },
  "L6453-00-000-0046-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -15976,7 +15976,7 @@
   "total_due": 1380.63
  },
  "L6453-00-000-0080-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16000,16 +16000,16 @@
   "total_due": 6439.69
  },
  "L6700-00-002-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "205 S 20TH AVE EDINBURG, TX 78539-4903",
   "owner_name": "FARIAS VIDAL & CONSUELO L",
-  "prior_year_due": 851.98,
+  "prior_year_due": 858.93,
   "status": "delinquent",
-  "total_due": 1571.15
+  "total_due": 1578.1
  },
  "L6700-00-003-0006-00": {
   "checked": "2026-12-26",
@@ -16024,16 +16024,16 @@
   "total_due": 2217.99
  },
  "L6700-00-004-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "PO BOX 3085 MISSION, TX 78573-0052",
   "owner_name": "TAGLE ALFREDO JR & ELIZABETH",
-  "prior_year_due": 2486.58,
+  "prior_year_due": 2505.13,
   "status": "delinquent",
-  "total_due": 3205.75
+  "total_due": 3224.3
  },
  "L6700-00-004-0034-00": {
   "checked": "2026-12-26",
@@ -16088,16 +16088,16 @@
   "total_due": 6897.67
  },
  "L6700-00-010-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DEFERRAL\nHOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "4106 TAGLE ST EDINBURG, TX 78541-6820",
   "owner_name": "GOMEZ MARIA D A/K/A MARIA AMBRIZ & JUAN",
-  "prior_year_due": 993.59,
+  "prior_year_due": 997.36,
   "status": "delinquent",
-  "total_due": 1305.27
+  "total_due": 1309.04
  },
  "L6700-00-021-0007-00": {
   "checked": "2027-01-01",
@@ -16278,7 +16278,7 @@
   "total_due": 0.0
  },
  "M0547-00-000-0067-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -16302,7 +16302,7 @@
   "total_due": 152.02
  },
  "M0619-00-000-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16378,7 +16378,7 @@
   "total_due": 0.0
  },
  "M1430-00-008-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -16390,16 +16390,16 @@
   "total_due": 0.0
  },
  "M1550-00-000-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1220 S 17TH ST DONNA, TX 78537-4013",
   "owner_name": "HERNANDEZ REY & YESICA L",
-  "prior_year_due": 4871.43,
+  "prior_year_due": 4906.4,
   "status": "delinquent",
-  "total_due": 5466.56
+  "total_due": 5501.53
  },
  "M1550-00-000-0051-00": {
   "checked": "2026-12-31",
@@ -16482,7 +16482,7 @@
   "total_due": 6850.95
  },
  "M1883-00-000-0093-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16506,7 +16506,7 @@
   "total_due": 4022.51
  },
  "M2050-00-000-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16515,9 +16515,9 @@
   ],
   "owner_mailing": "2117 S 32ND ST MCALLEN, TX 78503-8382",
   "owner_name": "SALINAS LORENZO & MARIA G",
-  "prior_year_due": 3131.11,
+  "prior_year_due": 3156.4,
   "status": "delinquent",
-  "total_due": 6039.78
+  "total_due": 6065.07
  },
  "M2050-00-000-0017-00": {
   "checked": "2026-12-31",
@@ -16573,7 +16573,7 @@
   "total_due": 17083.03
  },
  "M2225-00-00A-0108-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16691,7 +16691,7 @@
   "total_due": 0.0
  },
  "M3050-02-006-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -16700,9 +16700,9 @@
   ],
   "owner_mailing": "205 N 19TH AVE EDINBURG, TX 78541-3647",
   "owner_name": "REGALADO JUAN DE DIOS & MARIBEL",
-  "prior_year_due": 5222.8,
+  "prior_year_due": 5263.71,
   "status": "delinquent",
-  "total_due": 7377.71
+  "total_due": 7418.62
  },
  "M3175-1A-019-0022-00": {
   "checked": "2026-12-26",
@@ -16859,7 +16859,7 @@
   "total_due": 0.0
  },
  "M3225-00-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -16961,16 +16961,16 @@
   "total_due": 197154.9
  },
  "M3550-00-028-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "256 LAS PALMAS DR MERCEDES, TX 78570-4301",
   "owner_name": "ARTEAGA CARMEN N",
-  "prior_year_due": 11077.59,
+  "prior_year_due": 11158.02,
   "status": "delinquent",
-  "total_due": 13610.42
+  "total_due": 13690.85
  },
  "M3550-00-039-0008-00": {
   "checked": "2026-12-26",
@@ -17037,28 +17037,28 @@
   "total_due": 10421.59
  },
  "M3550-00-054-0017-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "611 HIDALGO ST MERCEDES, TX 78570",
   "owner_name": "HERNANDEZ ARIEL DANIELLE",
-  "prior_year_due": 5434.95,
+  "prior_year_due": 5477.13,
   "status": "delinquent",
-  "total_due": 7312.57
+  "total_due": 7354.75
  },
  "M3550-00-065-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "2606 N SHARY RD MISSION, TX 78574-9760",
   "owner_name": "RAMON ALBERT",
-  "prior_year_due": 2961.97,
+  "prior_year_due": 2982.46,
   "status": "delinquent",
-  "total_due": 4001.45
+  "total_due": 4021.94
  },
  "M3550-00-065-0013-00": {
   "checked": "2027-01-01",
@@ -17137,16 +17137,16 @@
   "total_due": 0.0
  },
  "M3550-00-146-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1020 S GEORGIA ST MERCEDES, TX 78570",
   "owner_name": "ALVARADO ARNOLDO",
-  "prior_year_due": 2653.77,
+  "prior_year_due": 2675.36,
   "status": "delinquent",
-  "total_due": 5142.53
+  "total_due": 5164.12
  },
  "M3550-00-151-0008-00": {
   "checked": "2027-01-01",
@@ -17161,7 +17161,7 @@
   "total_due": 1741.1
  },
  "M3550-00-153-1004-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17263,7 +17263,7 @@
   "total_due": 8701.21
  },
  "M3576-01-000-0042-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17335,7 +17335,7 @@
   "total_due": 562.72
  },
  "M3852-00-000-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17344,9 +17344,9 @@
   ],
   "owner_mailing": "PO BOX 664 PROGRESO, TX 78579-0664",
   "owner_name": "VARGAS ARNULFO & GLORIA",
-  "prior_year_due": 6587.11,
+  "prior_year_due": 6632.03,
   "status": "delinquent",
-  "total_due": 7595.47
+  "total_due": 7640.39
  },
  "M3852-00-000-0013-00": {
   "checked": "2026-12-31",
@@ -17377,7 +17377,7 @@
   "total_due": 16703.27
  },
  "M3920-00-002-0039-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -17506,16 +17506,16 @@
   "total_due": 2443.33
  },
  "M4658-00-000-0020-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "4409 MARSHALL ST MISSION, TX 78574-6608",
   "owner_name": "VARGAS ESTANISLADO",
-  "prior_year_due": 181.01,
+  "prior_year_due": 182.48,
   "status": "delinquent",
-  "total_due": 477.17
+  "total_due": 478.64
  },
  "M4659-00-000-0030-00": {
   "checked": "2026-12-31",
@@ -17582,7 +17582,7 @@
   "total_due": 0.0
  },
  "M4735-00-002-0036-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -17594,16 +17594,16 @@
   "total_due": 6251.27
  },
  "M4750-00-002-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1123 MONTERREY ST EDINBURG, TX 78539",
   "owner_name": "CASTILLO FERMIN & MARIA EVA",
-  "prior_year_due": 17037.95,
+  "prior_year_due": 17135.94,
   "status": "delinquent",
-  "total_due": 17991.09
+  "total_due": 18089.08
  },
  "M4750-00-004-0016-00": {
   "checked": "2026-12-31",
@@ -17692,16 +17692,16 @@
   "total_due": 0.0
  },
  "M4900-00-000-0055-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "424 S COUNTY ROAD 1140 RIVIERA, TX 78379-3526",
   "owner_name": "YBARRA JOSE DAVID",
-  "prior_year_due": 3674.82,
+  "prior_year_due": 3701.52,
   "status": "delinquent",
-  "total_due": 4607.76
+  "total_due": 4634.46
  },
  "M4900-00-000-0086-01": {
   "checked": "2027-01-01",
@@ -17988,7 +17988,7 @@
   "total_due": 285.23
  },
  "M5679-01-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -18024,19 +18024,19 @@
   "total_due": 28922.03
  },
  "M5679-01-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "2213 VILLAGE DR MISSION, TX 78572-3281",
   "owner_name": "RANCHO LA LIBERTAD LLC",
-  "prior_year_due": 11064.74,
+  "prior_year_due": 11154.72,
   "status": "delinquent",
-  "total_due": 20432.0
+  "total_due": 20521.98
  },
  "M5679-01-000-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18112,7 +18112,7 @@
   "total_due": 0.0
  },
  "M5790-01-000-0145-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18150,7 +18150,7 @@
   "total_due": 14180.95
  },
  "M5942-02-000-0151-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -18236,7 +18236,7 @@
   "total_due": 2137.44
  },
  "M5948-00-000-0037-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18424,7 +18424,7 @@
   "total_due": 1143.06
  },
  "M7003-01-000-0069-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18756,7 +18756,7 @@
   "total_due": 9156.83
  },
  "N2960-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -18768,7 +18768,7 @@
   "total_due": 0.0
  },
  "N3025-01-000-0088-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -18777,9 +18777,9 @@
   ],
   "owner_mailing": "627 SUNDANCE LN SAN JUAN, TX 78589-4575",
   "owner_name": "MUNOZ LAURO E & MARTINA GARZA HERNANDEZ",
-  "prior_year_due": 10398.77,
+  "prior_year_due": 10479.73,
   "status": "delinquent",
-  "total_due": 14943.13
+  "total_due": 15024.09
  },
  "N3250-00-000-0060-00": {
   "checked": "2026-12-31",
@@ -18832,7 +18832,7 @@
   "total_due": 12173.54
  },
  "N3400-00-000-2120-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19129,7 +19129,7 @@
   "total_due": 3938.85
  },
  "N5020-00-000-0022-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19153,7 +19153,7 @@
   "total_due": 364.87
  },
  "N5400-00-018-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19165,7 +19165,7 @@
   "total_due": 3709.78
  },
  "N6400-00-000-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19177,7 +19177,7 @@
   "total_due": 1920.89
  },
  "N6600-00-000-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19189,7 +19189,7 @@
   "total_due": 833.92
  },
  "N6610-02-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19315,7 +19315,7 @@
   "total_due": 730.35
  },
  "N7800-00-000-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19339,7 +19339,7 @@
   "total_due": 3909.92
  },
  "N8000-02-003-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19377,7 +19377,7 @@
   "total_due": 525.14
  },
  "N8400-00-001-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19401,7 +19401,7 @@
   "total_due": 824.99
  },
  "N8400-00-005-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19413,7 +19413,7 @@
   "total_due": 0.0
  },
  "N8400-00-007-0021-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -19422,12 +19422,12 @@
   ],
   "owner_mailing": "PO BOX 5004 BROWNSVILLE, TX 78523-5004",
   "owner_name": "GARZA OSCAR",
-  "prior_year_due": 13503.57,
+  "prior_year_due": 13600.92,
   "status": "delinquent",
-  "total_due": 16773.79
+  "total_due": 16871.14
  },
  "N8540-00-001-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19491,7 +19491,7 @@
   "total_due": 0.0
  },
  "O0557-01-000-0034-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -19503,7 +19503,7 @@
   "total_due": 48.58
  },
  "O0557-02-000-0107-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19697,7 +19697,7 @@
   "total_due": 14388.24
  },
  "O3000-06-000-0004-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -19840,7 +19840,7 @@
   "total_due": 5353.04
  },
  "O7760-02-000-0070-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -19850,9 +19850,9 @@
   ],
   "owner_mailing": "PO BOX 1968 DONNA, TX 78537-1968",
   "owner_name": "YANEZ CATALINA",
-  "prior_year_due": 10122.93,
+  "prior_year_due": 10192.69,
   "status": "delinquent",
-  "total_due": 11819.31
+  "total_due": 11889.07
  },
  "O7800-02-001-0007-00": {
   "checked": "2026-12-26",
@@ -19981,7 +19981,7 @@
   "total_due": 1215.59
  },
  "P0070-00-000-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20005,7 +20005,7 @@
   "total_due": 0.0
  },
  "P0070-00-000-0113-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20045,16 +20045,16 @@
   "total_due": 17216.17
  },
  "P0335-00-000-0017-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "1709 PALM CREEK BLVD PALMVIEW, TX 78574-0326",
   "owner_name": "VIEZCA BENJAMIN & NANCY",
-  "prior_year_due": 30262.87,
+  "prior_year_due": 30355.8,
   "status": "delinquent",
-  "total_due": 32489.76
+  "total_due": 32582.69
  },
  "P0600-00-001-0001-01": {
   "checked": "2026-12-26",
@@ -20123,7 +20123,7 @@
   "total_due": 7376.32
  },
  "P1000-02-000-0208-03": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20211,19 +20211,19 @@
   "total_due": 4240.7
  },
  "P1400-00-005-0025-02": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "1219 S CANNA ST PHARR, TX 78577-5813",
   "owner_name": "ATTWOOD JUANITA",
-  "prior_year_due": 6172.6,
+  "prior_year_due": 6221.89,
   "status": "delinquent",
-  "total_due": 10197.03
+  "total_due": 10246.32
  },
  "P1750-00-000-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -20392,16 +20392,16 @@
   "total_due": 5960.09
  },
  "P3000-03-000-000A-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "7508 PALO VERDE CIR PHARR, TX 78577-9291",
   "owner_name": "MACIAS MARIA LUCILA",
-  "prior_year_due": 689.86,
+  "prior_year_due": 695.47,
   "status": "delinquent",
-  "total_due": 1816.37
+  "total_due": 1821.98
  },
  "P3111-00-000-0022-00": {
   "checked": "2027-01-01",
@@ -20430,7 +20430,7 @@
   "total_due": 2400.76
  },
  "P3112-01-000-0026-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20456,7 +20456,7 @@
   "total_due": 8962.93
  },
  "P3112-03-000-0211-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -20622,7 +20622,7 @@
   "total_due": 46991.25
  },
  "P4408-00-000-0048-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20686,7 +20686,7 @@
   "total_due": 0.0
  },
  "P5000-04-000-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20738,7 +20738,7 @@
   "total_due": 44512.52
  },
  "P5260-00-000-0036-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20747,9 +20747,9 @@
   ],
   "owner_mailing": "7801 E PECAN PLANTATION CIR PHARR, TX 78577-7055",
   "owner_name": "ALPERIZ JOSE FRANCISCO QUINONES",
-  "prior_year_due": 875.42,
+  "prior_year_due": 881.38,
   "status": "delinquent",
-  "total_due": 4986.29
+  "total_due": 4992.25
  },
  "P5260-00-000-0094-00": {
   "checked": "2027-01-01",
@@ -20816,7 +20816,7 @@
   "total_due": 5800.0
  },
  "P6000-00-000-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -20840,7 +20840,7 @@
   "total_due": 26649.96
  },
  "P6190-00-000-0023-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -20953,7 +20953,7 @@
   "total_due": 5359.93
  },
  "P6400-00-008-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21013,7 +21013,7 @@
   "total_due": 29113.95
  },
  "P6400-00-018-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21065,7 +21065,7 @@
   "total_due": 17560.37
  },
  "P6400-00-064-0016-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21103,7 +21103,7 @@
   "total_due": 1260.27
  },
  "P6451-01-000-0030-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21217,16 +21217,16 @@
   "total_due": 4269.72
  },
  "P7170-01-011-0031-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "3311 SAN FABIAN MISSION, TX 78572-7361",
   "owner_name": "OSTOS EDUARDO",
-  "prior_year_due": 2833.67,
+  "prior_year_due": 2848.23,
   "status": "delinquent",
-  "total_due": 4104.28
+  "total_due": 4118.84
  },
  "P7170-01-015-0016-00": {
   "checked": "2027-01-01",
@@ -21241,7 +21241,7 @@
   "total_due": 5589.31
  },
  "P7170-01-044-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21265,7 +21265,7 @@
   "total_due": 4492.86
  },
  "P7170-02-011-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21349,7 +21349,7 @@
   "total_due": 0.0
  },
  "P7170-06-014-0004-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21361,7 +21361,7 @@
   "total_due": 0.0
  },
  "P7170-06-014-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21385,7 +21385,7 @@
   "total_due": 2329.77
  },
  "P7170-07-016-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21449,7 +21449,7 @@
   "total_due": 2813.96
  },
  "P7170-14-027-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -21458,9 +21458,9 @@
   ],
   "owner_mailing": "2604 RHETT DR PHARR, TX 78577-6959",
   "owner_name": "BERMEO IRMA P & AMADO H VICTORINO",
-  "prior_year_due": 2467.51,
+  "prior_year_due": 2487.54,
   "status": "delinquent",
-  "total_due": 4189.53
+  "total_due": 4209.56
  },
  "P7170-14-027-0009-00": {
   "checked": "2026-12-26",
@@ -21651,7 +21651,7 @@
   "total_due": 0.0
  },
  "P8060-07-000-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21660,12 +21660,12 @@
   ],
   "owner_mailing": "3109 N 36TH ST MCALLEN, TX 78501-6585",
   "owner_name": "PERALES SERGIO A & AMELIA",
-  "prior_year_due": 6699.5,
+  "prior_year_due": 6750.25,
   "status": "delinquent",
-  "total_due": 9840.25
+  "total_due": 9891.0
  },
  "P8110-00-000-0036-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21689,7 +21689,7 @@
   "total_due": 0.0
  },
  "P8115-02-000-0086-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -21777,7 +21777,7 @@
   "total_due": 0.0
  },
  "P8500-00-000-0211-06": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22201,7 +22201,7 @@
   "total_due": 0.0
  },
  "Q1060-00-000-002A-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22253,7 +22253,7 @@
   "total_due": 11017.0
  },
  "Q3000-00-001-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22261,8 +22261,8 @@
   "owner_mailing": "1806 ANACUA CIR WESLACO, TX 78599",
   "owner_name": "JIMINEZ PEDRO RUIZ",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 1082.14
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "Q3000-00-003-0006-00": {
   "checked": "2026-12-26",
@@ -22315,7 +22315,7 @@
   "total_due": 937.45
  },
  "Q4010-02-001-0215-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22341,7 +22341,7 @@
   "total_due": 4783.98
  },
  "Q4010-02-003-0013-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22353,16 +22353,16 @@
   "total_due": 711.22
  },
  "Q7010-02-000-0093-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "2702 SANTA ERICA MISSION, TX 78572-7184",
   "owner_name": "ANTU EDOARDO & SILVIA A",
-  "prior_year_due": 6456.93,
+  "prior_year_due": 6512.11,
   "status": "delinquent",
-  "total_due": 17381.53
+  "total_due": 17436.71
  },
  "Q7010-02-000-0105-00": {
   "checked": "2026-12-26",
@@ -22391,7 +22391,7 @@
   "total_due": 15813.0
  },
  "R0212-00-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22457,7 +22457,7 @@
   "total_due": 3407.53
  },
  "R0550-01-000-0019-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22507,7 +22507,7 @@
   "total_due": 15562.01
  },
  "R0800-01-000-0050-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22533,7 +22533,7 @@
   "total_due": 11126.16
  },
  "R0940-01-000-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22583,7 +22583,7 @@
   "total_due": 7097.59
  },
  "R1000-00-000-0017-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22621,7 +22621,7 @@
   "total_due": 728.37
  },
  "R1148-00-000-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22633,7 +22633,7 @@
   "total_due": 1385.42
  },
  "R1148-00-000-0040-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22735,7 +22735,7 @@
   "total_due": 0.0
  },
  "R1400-02-000-0058-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\n100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22747,7 +22747,7 @@
   "total_due": 0.0
  },
  "R1420-01-003-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22783,7 +22783,7 @@
   "total_due": 8761.22
  },
  "R1420-03-000-0039-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22807,7 +22807,7 @@
   "total_due": 2604.0
  },
  "R1650-00-000-2005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -22931,7 +22931,7 @@
   "total_due": 11902.04
  },
  "R2250-01-003-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -22939,8 +22939,8 @@
   "owner_mailing": "905 N 27TH ST MCALLEN, TX 78501-7409",
   "owner_name": "RODRIGUEZ ROBERTO M & MARIA L",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 429.4
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "R2250-01-003-0013-00": {
   "checked": "2026-12-31",
@@ -23043,7 +23043,7 @@
   "total_due": 3317.64
  },
  "R2846-00-000-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23052,9 +23052,9 @@
   ],
   "owner_mailing": "8603 BAMBOO AVE DONNA, TX 78537-7314",
   "owner_name": "LEIJA ARTURO PERALES",
-  "prior_year_due": 4419.71,
+  "prior_year_due": 4452.38,
   "status": "delinquent",
-  "total_due": 5531.45
+  "total_due": 5564.12
  },
  "R2846-00-000-0050-00": {
   "checked": "2026-12-31",
@@ -23113,7 +23113,7 @@
   "total_due": 8262.47
  },
  "R3114-04-000-0236-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23137,7 +23137,7 @@
   "total_due": 0.0
  },
  "R3200-03-142-0016-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23301,7 +23301,7 @@
   "total_due": 0.0
  },
  "R3825-00-003-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23339,7 +23339,7 @@
   "total_due": 17361.22
  },
  "R4050-00-001-0014-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23477,16 +23477,16 @@
   "total_due": 0.0
  },
  "R4530-00-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "4220 ROYAL PALM ST MISSION, TX 78572-1185",
   "owner_name": "ESTRADA JOSE L & MARIA L",
-  "prior_year_due": 12382.81,
+  "prior_year_due": 12455.31,
   "status": "delinquent",
-  "total_due": 13601.3
+  "total_due": 13673.8
  },
  "R4570-03-000-0020-00": {
   "checked": "2026-12-31",
@@ -23503,7 +23503,7 @@
   "total_due": 11502.05
  },
  "R4570-03-000-0047-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -23553,7 +23553,7 @@
   "total_due": 6939.26
  },
  "R4700-00-010-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23562,9 +23562,9 @@
   ],
   "owner_mailing": "714 S 23RD ST DONNA, TX 78537-3724",
   "owner_name": "AGUILAR OSBALDO VILLALON",
-  "prior_year_due": 7791.56,
+  "prior_year_due": 7850.13,
   "status": "delinquent",
-  "total_due": 9714.29
+  "total_due": 9772.86
  },
  "R4800-00-00L-0007-00": {
   "checked": "2026-12-31",
@@ -23593,7 +23593,7 @@
   "total_due": 2485.84
  },
  "R5150-00-000-0032-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -23602,9 +23602,9 @@
   ],
   "owner_mailing": "1213 W DENNY DR PHARR, TX 78577-9568",
   "owner_name": "HOYUELA CESAR HUMBERTO",
-  "prior_year_due": 16884.94,
+  "prior_year_due": 17013.5,
   "status": "delinquent",
-  "total_due": 22985.34
+  "total_due": 23113.9
  },
  "R5400-00-068-0020-00": {
   "checked": "2027-01-01",
@@ -23643,7 +23643,7 @@
   "total_due": 7201.92
  },
  "S0017-02-000-0115-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -23795,16 +23795,16 @@
   "total_due": 1823.18
  },
  "S0353-01-000-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "433 DULCE DR ALAMO, TX 78516-7212",
   "owner_name": "NUNEZ DIANA",
-  "prior_year_due": 6615.41,
+  "prior_year_due": 6669.19,
   "status": "delinquent",
-  "total_due": 11583.91
+  "total_due": 11637.69
  },
  "S0353-01-000-0062-00": {
   "checked": "2026-12-30",
@@ -23899,7 +23899,7 @@
   "total_due": 3164.08
  },
  "S0558-02-000-0175-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -23937,7 +23937,7 @@
   "total_due": 1686.16
  },
  "S0610-01-000-0133-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -23961,7 +23961,7 @@
   "total_due": 0.0
  },
  "S0669-10-002-0172-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24183,7 +24183,7 @@
   "total_due": 157.94
  },
  "S1300-00-004-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24355,7 +24355,7 @@
   "total_due": 2094.34
  },
  "S1600-00-000-0049-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24367,16 +24367,16 @@
   "total_due": 1358.99
  },
  "S1650-02-000-0056-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "4300 RODRIGUEZ ST SAN JUAN, TX 78589-9740",
   "owner_name": "GONZALEZ OLGA E",
-  "prior_year_due": 3319.19,
+  "prior_year_due": 3343.21,
   "status": "delinquent",
-  "total_due": 3923.3
+  "total_due": 3947.32
  },
  "S1650-02-000-0057-00": {
   "checked": "2027-01-01",
@@ -24465,7 +24465,7 @@
   "total_due": 4817.42
  },
  "S1700-02-037-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DEFERRAL\nHOMESTEAD\nSURVIVING SPOUSE OVER 65",
   "found": true,
   "homestead": true,
@@ -24581,7 +24581,7 @@
   "total_due": 79899.44
  },
  "S2150-00-003-0012-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24659,16 +24659,16 @@
   "total_due": 29555.69
  },
  "S2353-01-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "2205 YELLOW ROSE DR EDINBURG, TX 78539-6431",
   "owner_name": "SANCHEZ AGAPITO",
-  "prior_year_due": 51.85,
+  "prior_year_due": 52.28,
   "status": "delinquent",
-  "total_due": 467.42
+  "total_due": 467.85
  },
  "S2370-00-000-0039-00": {
   "checked": "2026-12-31",
@@ -24911,7 +24911,7 @@
   "total_due": 1649.15
  },
  "S2755-01-000-0073-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -24959,7 +24959,7 @@
   "total_due": 0.0
  },
  "S2950-00-000-0092-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -24971,7 +24971,7 @@
   "total_due": 1893.9
  },
  "S2950-00-000-0214-10": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -25019,7 +25019,7 @@
   "total_due": 1727.7
  },
  "S2950-00-000-0398-03": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25028,9 +25028,9 @@
   ],
   "owner_mailing": "1409 N MAIN ST MCALLEN, TX 78501-4335",
   "owner_name": "GRANDE VALLEY HOMES LLC",
-  "prior_year_due": 9754.87,
+  "prior_year_due": 9818.34,
   "status": "delinquent",
-  "total_due": 10727.0
+  "total_due": 10790.47
  },
  "S2950-00-000-0408-23": {
   "checked": "2027-01-01",
@@ -25147,7 +25147,7 @@
   "total_due": 8902.24
  },
  "S3006-00-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25156,9 +25156,9 @@
   ],
   "owner_mailing": "723 RENNEE DR KATY, TX 77450-2122",
   "owner_name": "DUAL ELECTRICAL SERVICES LLC",
-  "prior_year_due": 16606.48,
+  "prior_year_due": 16734.73,
   "status": "delinquent",
-  "total_due": 21649.81
+  "total_due": 21778.06
  },
  "S3010-00-000-022A-00": {
   "checked": "2027-01-01",
@@ -25173,7 +25173,7 @@
   "total_due": 0.0
  },
  "S3011-00-000-0062-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25247,7 +25247,7 @@
   "total_due": 3212.28
  },
  "S3230-02-000-0064-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25361,7 +25361,7 @@
   "total_due": 1043.37
  },
  "S3450-95-007-0028-03": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -25373,16 +25373,16 @@
   "total_due": 0.0
  },
  "S3460-01-001-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "PO BOX NO 1523 PHARR, TX 78577",
   "owner_name": "SALINAS CARLOS ALBERTO JR",
-  "prior_year_due": 1602.92,
+  "prior_year_due": 1615.95,
   "status": "delinquent",
-  "total_due": 3096.07
+  "total_due": 3109.1
  },
  "S3460-01-002-0003-00": {
   "checked": "2026-12-26",
@@ -25525,7 +25525,7 @@
   "total_due": 0.0
  },
  "S3593-02-000-0100-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -25793,16 +25793,16 @@
   "total_due": 1537.38
  },
  "S3975-04-000-0462-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "826 E MARION ST PHARR, TX 78577-5008",
   "owner_name": "CAMACHO ALBERTO & SANDRA",
-  "prior_year_due": 37936.09,
+  "prior_year_due": 38100.15,
   "status": "delinquent",
-  "total_due": 39337.78
+  "total_due": 39501.84
  },
  "S3975-04-000-0497-00": {
   "checked": "2027-01-01",
@@ -25925,7 +25925,7 @@
   "total_due": 7584.94
  },
  "S4050-00-000-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -25989,7 +25989,7 @@
   "total_due": 3429.77
  },
  "S4150-01-003-0019-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -26250,7 +26250,7 @@
   "total_due": 8323.91
  },
  "S4843-00-000-0065-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -26350,16 +26350,16 @@
   "total_due": 0.0
  },
  "S5278-00-000-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "2400 HIGHLAND DR MISSION, TX 78574-2475",
   "owner_name": "MIGUEL ROSIE C",
-  "prior_year_due": 8171.18,
+  "prior_year_due": 8229.95,
   "status": "delinquent",
-  "total_due": 10200.79
+  "total_due": 10259.56
  },
  "S5278-00-000-0019-00": {
   "checked": "2026-12-26",
@@ -26400,7 +26400,7 @@
   "total_due": 5751.23
  },
  "S5300-02-000-0029-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26556,7 +26556,7 @@
   "total_due": 31213.02
  },
  "S5950-00-001-0003-04": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26565,9 +26565,9 @@
   ],
   "owner_mailing": "4401 N MCCOLL RD MCALLEN, TX 78504-2464",
   "owner_name": "GARCIA JOSE E & MARY A",
-  "prior_year_due": 150706.9,
+  "prior_year_due": 151835.11,
   "status": "delinquent",
-  "total_due": 186671.15
+  "total_due": 187799.36
  },
  "S5950-00-017-0001-16": {
   "checked": "2026-12-31",
@@ -26726,7 +26726,7 @@
   "total_due": 0.0
  },
  "S6812-02-000-0018-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -26734,8 +26734,8 @@
   "owner_mailing": "2308 N CARNATION LN PHARR, TX 78577",
   "owner_name": "LOREDO-CHAPA ELIAS III",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 3901.59
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "S6830-00-000-0148-00": {
   "checked": "2027-01-01",
@@ -26880,7 +26880,7 @@
   "total_due": 29387.58
  },
  "S7280-02-000-0050-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27178,7 +27178,7 @@
   "total_due": 0.0
  },
  "T0945-12-00B-0061-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27342,7 +27342,7 @@
   "total_due": 649.69
  },
  "T2000-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27378,7 +27378,7 @@
   "total_due": 4769.3
  },
  "T2100-00-234-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27496,16 +27496,16 @@
   "total_due": 6569.25
  },
  "T2100-00-248-0005-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "1013 CIMARRON DR MISSION, TX 78572",
   "owner_name": "SORRENTO ESTATES LLC",
-  "prior_year_due": 0.0,
-  "status": "paid_up",
-  "total_due": 0.0
+  "prior_year_due": 7861.78,
+  "status": "delinquent",
+  "total_due": 7861.78
  },
  "T2100-00-249-0010-19": {
   "checked": "2026-11-26",
@@ -27522,7 +27522,7 @@
   "total_due": 17066.17
  },
  "T2100-00-251-0004-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27530,8 +27530,8 @@
   "owner_mailing": "6257 E STATE HIGHWAY 107 EDINBURG, TX 78542-7292",
   "owner_name": "MALDONADO LYDIA R REVOCABLE LIVING TRUST",
   "prior_year_due": 0.0,
-  "status": "current_due",
-  "total_due": 90.71
+  "status": "paid_up",
+  "total_due": 0.0
  },
  "T2100-00-254-0005-16": {
   "checked": "2026-12-30",
@@ -27676,7 +27676,7 @@
   "total_due": 6634.75
  },
  "T2200-00-016-0000-15": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -27688,7 +27688,7 @@
   "total_due": 0.0
  },
  "T2200-00-021-0008-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27700,7 +27700,7 @@
   "total_due": 202.63
  },
  "T2200-00-022-0033-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27709,9 +27709,9 @@
   ],
   "owner_mailing": "9844 CYPRESSWOOD DR APT 401 HOUSTON, TX 77070-3848",
   "owner_name": "LOZANO BENIGNO JR",
-  "prior_year_due": 33255.16,
+  "prior_year_due": 33525.49,
   "status": "delinquent",
-  "total_due": 56584.42
+  "total_due": 56854.75
  },
  "T2200-00-031-0030-00": {
   "checked": "2026-12-30",
@@ -27868,7 +27868,7 @@
   "total_due": 70232.02
  },
  "T3137-00-000-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -27966,7 +27966,7 @@
   "total_due": 0.0
  },
  "T3610-00-002-0042-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28002,7 +28002,7 @@
   "total_due": 1398.56
  },
  "T3663-01-000-001A-05": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28050,7 +28050,7 @@
   "total_due": 0.0
  },
  "T4063-00-000-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28059,12 +28059,12 @@
   ],
   "owner_mailing": "2214 WINDCREST LN MISSION, TX 78573-8513",
   "owner_name": "FLORES DAMASO & GAIL SMITH",
-  "prior_year_due": 4384.67,
+  "prior_year_due": 4420.31,
   "status": "delinquent",
-  "total_due": 20294.1
+  "total_due": 20329.74
  },
  "T4065-00-000-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28202,7 +28202,7 @@
   "total_due": 1931.87
  },
  "T4900-03-000-0001-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -28400,7 +28400,7 @@
   "total_due": 932.87
  },
  "T5438-02-003-0060-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28464,7 +28464,7 @@
   "total_due": 2965.14
  },
  "T5800-00-000-0033-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -28473,9 +28473,9 @@
   ],
   "owner_mailing": "MARIA A & ROMONA GONZALEZ 1817 E 2 1/2 ST MISSION, TX 78572-7052",
   "owner_name": "GONZALEZ JACINTO",
-  "prior_year_due": 6571.11,
+  "prior_year_due": 6616.52,
   "status": "delinquent",
-  "total_due": 7730.22
+  "total_due": 7775.63
  },
  "T5800-00-000-0034-00": {
   "checked": "2026-12-26",
@@ -28758,7 +28758,7 @@
   "total_due": 7818.12
  },
  "T6840-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28767,9 +28767,9 @@
   ],
   "owner_mailing": "1819 CRISTOBAL DR EDINBURG, TX 78542-5582",
   "owner_name": "GARCIA ERADIO B & ESMERALDA",
-  "prior_year_due": 10269.14,
+  "prior_year_due": 10345.95,
   "status": "delinquent",
-  "total_due": 13318.44
+  "total_due": 13395.25
  },
  "T6840-00-000-0045-00": {
   "checked": "2026-12-26",
@@ -28848,7 +28848,7 @@
   "total_due": 2123.89
  },
  "T6863-02-000-0064-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -28998,7 +28998,7 @@
   "total_due": 0.0
  },
  "T7920-00-000-0041-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29007,9 +29007,9 @@
   ],
   "owner_mailing": "PO BOX 1787 DONNA, TX 78537-1787",
   "owner_name": "RODRIGUEZ VICENTE JR & OFELIA",
-  "prior_year_due": 5454.07,
+  "prior_year_due": 5494.98,
   "status": "delinquent",
-  "total_due": 7049.53
+  "total_due": 7090.44
  },
  "T7940-00-000-0065-00": {
   "checked": "2027-01-01",
@@ -29024,7 +29024,7 @@
   "total_due": 1150.11
  },
  "T7940-00-000-0108-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29075,7 +29075,7 @@
   "total_due": 0.0
  },
  "T8300-00-000-0010-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -29187,7 +29187,7 @@
   "total_due": 0.0
  },
  "U3000-02-000-0089-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29315,16 +29315,16 @@
   "total_due": 826.48
  },
  "V0355-01-000-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
   "lawsuits": [],
   "owner_mailing": "ERIKA PALACIOS 8832 SKYHAWK DR EDINBURG, TX 78542-7160",
   "owner_name": "RODRIGUEZ DAVID",
-  "prior_year_due": 1319.61,
+  "prior_year_due": 1330.13,
   "status": "delinquent",
-  "total_due": 2257.98
+  "total_due": 2268.5
  },
  "V0355-01-000-0033-00": {
   "checked": "2027-01-01",
@@ -29458,7 +29458,7 @@
   "total_due": 9260.03
  },
  "V0560-02-000-0227-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\n100% EXEMPT VET\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29524,7 +29524,7 @@
   "total_due": 1930.7
  },
  "V0563-08-000-0431-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29574,7 +29574,7 @@
   "total_due": 5266.83
  },
  "V0569-00-000-0009-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29600,7 +29600,7 @@
   "total_due": 23365.01
  },
  "V0630-02-000-0011-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29652,7 +29652,7 @@
   "total_due": 1842.81
  },
  "V0890-00-000-0096-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29688,7 +29688,7 @@
   "total_due": 2612.86
  },
  "V1520-04-000-0092-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -29697,9 +29697,9 @@
   ],
   "owner_mailing": "PO BOX 5583 MCALLEN, TX 78502-5583",
   "owner_name": "PENA HUGO A & ERIKA B",
-  "prior_year_due": 6827.99,
+  "prior_year_due": 6881.29,
   "status": "delinquent",
-  "total_due": 9452.34
+  "total_due": 9505.64
  },
  "V1525-02-000-0023-00": {
   "checked": "2026-12-26",
@@ -29818,7 +29818,7 @@
   "total_due": 6478.08
  },
  "V3053-02-000-0153-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -29854,7 +29854,7 @@
   "total_due": 1050.93
  },
  "V3220-00-000-0031-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30070,7 +30070,7 @@
   "total_due": 11359.24
  },
  "V3555-00-000-0047-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "IMMED RESIDENTIAL HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30079,9 +30079,9 @@
   ],
   "owner_mailing": "6706 S AMARILLO LN PHARR, TX 78577",
   "owner_name": "CORTEZ CAROL YAMILETH GARZA",
-  "prior_year_due": 6182.61,
+  "prior_year_due": 6230.9,
   "status": "delinquent",
-  "total_due": 8537.44
+  "total_due": 8585.73
  },
  "V3555-00-000-0051-00": {
   "checked": "2026-12-26",
@@ -30096,7 +30096,7 @@
   "total_due": 1431.03
  },
  "V3555-00-000-0057-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30234,7 +30234,7 @@
   "total_due": 575.52
  },
  "V3630-02-000-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30322,7 +30322,7 @@
   "total_due": 1588.19
  },
  "V3690-01-000-0097-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30400,7 +30400,7 @@
   "total_due": 8325.34
  },
  "V3808-00-000-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30436,7 +30436,7 @@
   "total_due": 2047.16
  },
  "V3815-00-000-0025-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30490,7 +30490,7 @@
   "total_due": 48713.48
  },
  "V3820-00-000-0135-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30502,7 +30502,7 @@
   "total_due": 484.96
  },
  "V3820-00-000-0174-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30526,7 +30526,7 @@
   "total_due": 0.0
  },
  "V3845-03-000-0124-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30588,7 +30588,7 @@
   "total_due": 0.0
  },
  "V3933-00-000-0111-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "DISABLED\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30624,7 +30624,7 @@
   "total_due": 7901.72
  },
  "V4335-01-000-0053-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30714,7 +30714,7 @@
   "total_due": 19876.33
  },
  "V4345-03-000-0116-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30876,7 +30876,7 @@
   "total_due": 2030.84
  },
  "W0100-00-033-0006-02": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -30888,7 +30888,7 @@
   "total_due": 203.91
  },
  "W0100-00-037-0010-20": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30897,9 +30897,9 @@
   ],
   "owner_mailing": "8409 BARKLEY ST HOUSTON, TX 77017-4723",
   "owner_name": "FLORES ROGELIO & REMIG",
-  "prior_year_due": 9788.94,
+  "prior_year_due": 9864.97,
   "status": "delinquent",
-  "total_due": 13202.96
+  "total_due": 13278.99
  },
  "W0100-00-038-0003-18": {
   "checked": "2026-12-31",
@@ -30970,7 +30970,7 @@
   "total_due": 4818.2
  },
  "W0100-00-047-0006-15": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -30982,7 +30982,7 @@
   "total_due": 970.16
  },
  "W0100-00-053-0006-23": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31020,7 +31020,7 @@
   "total_due": 0.0
  },
  "W0200-02-00E-0003-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31029,12 +31029,12 @@
   ],
   "owner_mailing": "2905 N CONWAY BOX 46 MISSION, TX 78574-2128",
   "owner_name": "SCHEIMANN JOHN A",
-  "prior_year_due": 2756.14,
+  "prior_year_due": 2776.73,
   "status": "delinquent",
-  "total_due": 3603.71
+  "total_due": 3624.3
  },
  "W0200-02-00E-0029-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31174,7 +31174,7 @@
   "total_due": 26970.6
  },
  "W2247-00-000-0061-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
@@ -31250,7 +31250,7 @@
   "total_due": 3852.92
  },
  "W2400-00-002-0015-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nDEFERRAL\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31286,7 +31286,7 @@
   "total_due": 2792.15
  },
  "W2600-00-267-0007-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31352,7 +31352,7 @@
   "total_due": 13325.84
  },
  "W3800-00-000-1507-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31378,7 +31378,7 @@
   "total_due": 3095.09
  },
  "W3800-00-232-0000-01": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31580,7 +31580,7 @@
   "total_due": 14860.83
  },
  "W4295-00-000-0045-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31694,7 +31694,7 @@
   "total_due": 3704.06
  },
  "W5100-00-004-0019-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31734,7 +31734,7 @@
   "total_due": 2392.93
  },
  "W5300-00-000-0006-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "None",
   "found": true,
   "homestead": false,
@@ -31860,7 +31860,7 @@
   "total_due": 2378.53
  },
  "W7360-06-000-0221-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31898,7 +31898,7 @@
   "total_due": 4956.48
  },
  "W7384-01-000-0072-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "HOMESTEAD",
   "found": true,
   "homestead": true,
@@ -31922,7 +31922,7 @@
   "total_due": 0.0
  },
  "W7400-00-11B-0002-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "OVER 65\nHOMESTEAD\nVETERAN",
   "found": true,
   "homestead": true,
@@ -31960,16 +31960,16 @@
   "total_due": 2000.03
  },
  "Y3000-00-001-0019-00": {
-  "checked": "2026-12-25",
+  "checked": "2027-01-01",
   "exemptions": "NHS CAP LOSS",
   "found": true,
   "homestead": false,
   "lawsuits": [],
   "owner_mailing": "603 W BUSINESS 83 PHARR, TX 78577",
   "owner_name": "ESPINO HECTOR",
-  "prior_year_due": 1955.62,
+  "prior_year_due": 1968.96,
   "status": "delinquent",
-  "total_due": 3304.37
+  "total_due": 3317.71
  },
  "Y4500-00-012-0009-00": {
   "checked": "2026-12-30",
