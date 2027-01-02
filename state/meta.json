@@ -1,0 +1,30 @@
+{
+ "last_finished_utc": "2027-01-02T11:09:04.361066+00:00",
+ "last_run": {
+  "checked": 37705,
+  "errors": 9,
+  "newly_delinquent": 18,
+  "cured": 22,
+  "aborted": false,
+  "queue_total": 231022,
+  "queue_remaining": 193308,
+  "q_stale_delinquent": 27380,
+  "q_unchecked": 15311,
+  "q_current_due": 158281,
+  "q_other": 30050,
+  "error_rate": 0.0,
+  "minutes": 150.2
+ },
+ "summary": {
+  "delinquent_count": 27022,
+  "total_delinquent_amount": 216534306.95,
+  "new_count": 430,
+  "tracked_count": 231022,
+  "public_excluded": 354,
+  "current_due_count": 165006,
+  "paid_up_count": 33651,
+  "unchecked_count": 4985,
+  "verified_36h_pct": 100.0,
+  "oldest_delinquent_check_hours": 24.7
+ }
+}
