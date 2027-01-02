@@ -1,5 +1,7 @@
 """
-court.py - Hidalgo County Odyssey public access (pa.co.hidalgo.tx.us) scraper.
+court.py - Hidalgo County Odyssey public access scraper.
+(Moved from pa.co.hidalgo.tx.us to portal-txhidalgo.tylertech.cloud/HidalgoPA in late 2026;
+the old host answers every search with 405.)
 
 HOW THE PORTAL WORKS (confirmed live, Oct 2026)
 ------------------------------------------------
@@ -45,7 +47,7 @@ import requests
 
 from .names import person_from_first_last, split_case_parties, norm_space, is_entity
 
-BASE = "https://pa.co.hidalgo.tx.us"
+BASE = "https://portal-txhidalgo.tylertech.cloud/HidalgoPA"
 ALL_COURTS_NODES = ("100,110,120,130,140,150,155,157,160,161,165,166,200,210,220,230,240,250,"
                     "260,270,280,222,290,295,296,297,215,216,217,218,221,224,227,228,229")
 
@@ -58,6 +60,7 @@ _ROW_RE = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S | re.I)
 _CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S | re.I)
 _DIV_RE = re.compile(r"<div[^>]*>(.*?)</div>", re.S | re.I)
 _CASEID_RE = re.compile(r'CaseDetail\.aspx\?CaseID=(\d+)[^>]*>(.*?)</a>', re.S | re.I)
+_ALLCOURTS_RE = re.compile(r'<option[^>]*value="([^"]+)"[^>]*>\s*All Courts\s*<', re.I)
 _HIDDEN_RE = re.compile(r'<input[^>]+type="hidden"[^>]*>', re.I)
 
 
@@ -218,6 +221,7 @@ class OdysseyClient:
         self.timeout = timeout
         self.max_retries = max_retries
         self._ready = False
+        self.nodes = ALL_COURTS_NODES
 
     def _wait(self):
         time.sleep(self.delay + random.uniform(0, 0.8))
@@ -241,12 +245,17 @@ class OdysseyClient:
     def _open_session(self):
         self.s.cookies.clear()
         try:
-            self.s.get(f"{BASE}/default.aspx", timeout=self.timeout)
+            home = self.s.get(f"{BASE}/default.aspx", timeout=self.timeout)
         except requests.exceptions.SSLError:
-            self.s.verify = ca_bundle_with_missing_intermediates("pa.co.hidalgo.tx.us")
-            self.s.get(f"{BASE}/default.aspx", timeout=self.timeout)
+            self.s.verify = ca_bundle_with_missing_intermediates(BASE.split("/")[2])
+            home = self.s.get(f"{BASE}/default.aspx", timeout=self.timeout)
+        # Court node ids can change with a portal move; read them off the
+        # location picker instead of trusting the hard-coded list.
+        m = _ALLCOURTS_RE.search(home.text or "")
+        if m:
+            self.nodes = html_module.unescape(m.group(1))
         self.s.post(f"{BASE}/Search.aspx?ID=200",
-                    data={"NodeID": ALL_COURTS_NODES, "NodeDesc": "All Courts"}, timeout=self.timeout)
+                    data={"NodeID": self.nodes, "NodeDesc": "All Courts"}, timeout=self.timeout)
         self._ready = True
 
     def _search(self, fields: dict) -> str:
@@ -259,7 +268,7 @@ class OdysseyClient:
             val = re.search(r'value="([^"]*)"', tag)
             if name:
                 data[name.group(1)] = html_module.unescape(val.group(1)) if val else ""
-        data.setdefault("NodeID", ALL_COURTS_NODES)
+        data.setdefault("NodeID", self.nodes)
         data.setdefault("NodeDesc", "All Courts")
         data.update(fields)
         data["SearchSubmit"] = "Search"

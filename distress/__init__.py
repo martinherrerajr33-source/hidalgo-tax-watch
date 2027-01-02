@@ -2,7 +2,7 @@
 Hidalgo Distress Watch - public-records signals that point at motivated sellers.
 
 Pulls recorded documents (County Clerk, hidalgo.tx.publicsearch.us) and court
-cases (Odyssey, pa.co.hidalgo.tx.us), matches each one to an HCAD parcel, and
+cases (Odyssey, portal-txhidalgo.tylertech.cloud/HidalgoPA), matches each one to an HCAD parcel, and
 ranks parcels 0-100 by how many distress signals are stacked on them.
 
 Modules:
